@@ -1,0 +1,424 @@
+desc:Accessible Loop and Chord Builder (MIDI FX)
+tags:accessible midi loop beat drum chord tala rhythm arpeggio strum pattern
+author:Accessible JS Plugins
+version:5.1
+about:
+  LOOP AND CHORD BUILDER - two lists: %%NB%% drum patterns and %%NC%% chord patterns.
+  Every name starts with the time signature, for example "8/4 Keherwa - Theka" or "7/8 3+2+2 - Rock".
+
+  QUICK START
+    1. Put it on a track with a drum plugin (or a GM sound plugin). Arm the track for MIDI input.
+    2. Choose Drums and/or Chords. Play or record in REAPER.
+    3. Press any key: the pattern starts at once, in time with REAPER's grid.
+       Chords: hold one key for a major chord, add the minor third for minor, add the 7th for a seventh chord.
+       The chord changes as soon as you play a new one. Letting go keeps it playing.
+    4. Stop REAPER to stop.
+  Drums play on MIDI channel 10 with GM notes (kick 36, snare 38, hi-hat 42). If a sound is wrong,
+  use Learn sound: choose the sound, then press the key that plays it on your drum plugin.
+
+%%SLIDERS%%
+
+@init
+  ext_noinit=1;
+  NBS=%%NBS%%; NCS=%%NCS%%; NG=%%NG%%;
+  // ---------------- memory map ----------------
+  grp_num=200; grp_den=400; grp_np=600; grp_parts=800;
+  bs_sub=2500; cs_sub=2600; cs_flag=2700; p4=2800;
+  e_sub=2900; e_n=2910; e_sq=2920; e_last=2930; e_off=2940; e_w=2950; e_on=2960; e_k=2970;
+  tmask=3300; gm=3330; fixed=3340; vtab=3360;
+  b_off=4000; c_off=8000; bl_g=11000; bl_s=15000; cl_g=19000; cl_s=23000;
+  bdata=%%BDATA%%; cdata=%%CDATA%%;
+  inset=400000; kvel=400200; phys=400400; cons=400600; kn=401000; cn=401100;
+  snd=401500; snd_g=402000; last_on=402500;
+  QN=2048; q_t=410000; q_ty=412100; q_n=414200; q_ch=416300; q_v=418400; q_e=420500; q_g=422600;
+
+%%TABLES%%
+
+%%DATA%%
+
+  i=0; v=1; loop(26, p4[i]=v; v*=4; i+=1;);
+  acc=0; g=0;
+  loop(NG, s=0; loop(NBS, b_off[g*NBS+s]=acc; acc+=6*ceil(grp_num[g]*bs_sub[s]/26); s+=1;); g+=1;);
+  acc=0; g=0;
+  loop(NG, s=0; loop(NCS, c_off[g*NCS+s]=acc; acc+=6*ceil(grp_num[g]*cs_sub[s]/26); s+=1;); g+=1;);
+
+  mem_set_values(gm, 36, 38, 42, 46, 39, 49);          // GM: kick, snare, closed hat, open hat, clap, crash
+  mem_set_values(vtab, 0, 34, 54, 74,  0, 46, 76, 100,  0, 62, 96, 122);    // Feel x level -> velocity (Normal tops at 100)
+  // chord names: pitch-class masks above the root, in the order of the "Chord now" list
+  mem_set_values(tmask+1, 145,137,1169,2193,1161,161,133,129,149,657,649,73,273,1097,585,1173);
+
+  i=0; loop(QN, q_ty[i]=-1; i+=1;);
+  i=0; loop(256, snd[i]=0; snd_g[i]=0; last_on[i]=-1000000; i+=1;);
+  i=0; loop(128, inset[i]=0; kvel[i]=100; phys[i]=0; cons[i]=0; i+=1;);
+  e_last[0]=-1; e_last[1]=-1; e_k[0]=0; e_k[1]=0;
+  loop_on=0; start_pending=0; start_key_t=0; loop_start_t=0; start_cyc=0;
+  set_n=0; cn_n=0; set_dirty=0; set_change_t=0; last_on_clk=-1000000000; clk=0;
+  gid_c=0; late_d=0; in_ch=0; last_vel=100; c_bass=36; chord_disp=0; last_disp=-1; last_c_k=-1; last_c_t=0; em=0;
+  prev_act=0; prev_bp0=0; prev_bl=0; bp0=0; bp1=0;
+  matra_qn=1; cycle_qn=4; num=4; den=4; gidx=0; qps=2; win_beats=0;
+
+  // ---------------- functions ----------------
+  function lev_at(base, s) local(w, sh, q) (
+    w=floor(s/26); sh=s-w*26;
+    q=floor(base[w]/p4[sh]);
+    q-4*floor(q/4);
+  );
+
+  function step_t(e, k) local(sq) (
+    sq=e_sq[e];
+    k*sq + ((swing>0 && (e_sub[e]%2)==0 && (k%2)==1) ? swing*sq : 0);
+  );
+
+  function qpush(t, ty, nt, ch, v, e, gd) local(i, fi) (
+    fi=-1; i=0;
+    while(fi<0 && i<QN) ( q_ty[i]<0 ? (fi=i;); i+=1; );
+    fi>=0 ? ( q_t[fi]=t; q_ty[fi]=ty; q_n[fi]=nt; q_ch[fi]=ch; q_v[fi]=v; q_e[fi]=e; q_g[fi]=gd; );
+    0;
+  );
+
+  // a note-on and its note-off share an id, so an old note-off never cuts a newer note
+  function hit(e, nt, v, t, dur, ch) local(si) (
+    (nt>=0 && nt<=127) ? (
+      si=e*128+nt;
+      abs(last_on[si]-t)>0.0000001 ? (
+        last_on[si]=t;
+        gid_c+=1;
+        qpush(t, 1, nt, ch, v, e, gid_c);
+        qpush(t+dur, 0, nt, ch, 0, e, gid_c);
+      );
+    );
+    0;
+  );
+
+  function velo(lev, e) local(r) (
+    r=vtab[feel*4+lev];
+    e==1 ? r*=0.55+0.45*last_vel/127;
+    hum>0 ? r+=(rand(2)-1)*hum*14;
+    min(127, max(1, floor(r+0.5)));
+  );
+
+  function next_gap(base, s, nn) local(j, f) (
+    j=1; f=0;
+    while(f==0 && j<=nn) ( lev_at(base, (s+j)%nn)>0 ? (f=j;) : (j+=1;); );
+    f>0 ? f : nn;
+  );
+
+  function sort_cn() local(i, j, x) (
+    i=1;
+    loop(max(0, cn_n-1),
+      x=cn[i]; j=i-1;
+      while(j>=0 && cn[j]>x) ( cn[j+1]=cn[j]; j-=1; );
+      cn[j+1]=x;
+      i+=1;
+    );
+    0;
+  );
+
+  function name_chord(root) local(m, j, i, r, rm, t, found, fr) (
+    m=0; j=0;
+    loop(cn_n, m |= 2^(cn[j]%12); j+=1;);
+    found=0; fr=root%12; i=0;
+    while(found==0 && i<12) (
+      r=(root+i)%12;
+      (m & 2^r) ? (
+        rm=((m >> r) | (m << (12-r))) & 4095;
+        t=1;
+        while(found==0 && t<=16) ( rm==tmask[t] ? (found=t; fr=r;) : (t+=1;); );
+      );
+      i+=1;
+    );
+    chord_disp = found>0 ? 1+fr*16+found-1 : 193;
+    0;
+  );
+
+  // the keys I hold -> the chord. One key = major. Missing third: major third (unless sus). Missing fifth: fifth.
+  function apply_set() local(i, j, vs, root, m, has3, sus, hasf) (
+    set_n=0; vs=0; i=0;
+    loop(128, (inset[i] && set_n<24) ? ( kn[set_n]=i; vs+=kvel[i]; set_n+=1; ); i+=1;);
+    set_n>0 ? (
+      last_vel=vs/set_n; root=kn[0];
+      m=0; j=0; loop(set_n, m |= 2^((kn[j]-root)%12); j+=1;);
+      has3=(m & 24)>0; sus=(has3==0 && (m & 36)>0); hasf=(m & 448)>0;
+      cn_n=0; j=0; loop(set_n, cn[cn_n]=kn[j]; cn_n+=1; j+=1;);
+      (has3==0 && sus==0) ? ( cn[cn_n]=root+4; cn_n+=1; );
+      hasf==0 ? ( cn[cn_n]=root+7; cn_n+=1; );
+      sort_cn();
+      c_bass=root-12;
+      name_chord(root);
+    );
+    0;
+  );
+
+  function stop_loop() local(i) (
+    loop_on=0; start_pending=0; set_n=0; cn_n=0; set_dirty=0; last_c_k=-1; chord_disp=0;
+    i=0; loop(128, inset[i]=0; i+=1;);
+    i=0;
+    loop(QN,
+      q_ty[i]==1 ? (q_ty[i]=-1;) : ( q_ty[i]==0 ? (q_t[i]=min(q_t[i], bp0);); );
+      i+=1;
+    );
+    0;
+  );
+
+  function emit_lane(e, lane, lev, ts, s, base) local(dur, dt, nt, j, sp, v) (
+    (e==1 && (cflag & 1)) ? (
+      dur = next_gap(base, s, e_n[1]) * e_sq[1] * 0.97 - late_d;
+      dur = max(e_sq[1]*0.5, dur);
+    ) : (
+      dur = e_sq[e]*0.8;
+    );
+    dt = hum>0 ? rand(1)*hum*0.012*qps : 0;
+    e==0 ? (
+      nt = kit ? fixed[lane-1] : gm[lane-1];
+      hit(0, nt, velo(lev, 0), ts+dt, dur, 9);              // drums: MIDI channel 10
+    ) : (
+      cn_n>0 ? (
+        em=1; v=velo(lev, 1);
+        lane==1 ? (
+          hit(1, c_bass, v, ts+dt, dur, in_ch);
+        ) : (lane<=5 ? (
+          j=lane-2;
+          hit(1, cn[j%cn_n]+12*floor(j/cn_n), v, ts+dt, dur, in_ch);
+        ) : (
+          sp = ((cflag & 2) ? 0.025 : 0.004)*qps;               // strum: 25 ms between strings
+          j=0;
+          loop(cn_n, hit(1, cn[j], v, ts+dt+j*sp, dur, in_ch); j+=1;);
+        ));
+      );
+    );
+    0;
+  );
+
+  function gen_step(e, k, ts) local(nn, s, cy, base, w, lane, lev, fz, zs, infill, rel, crash_now) (
+    nn=e_n[e]; s=k-nn*floor(k/nn); cy=floor(k/nn);
+    base=e_off[e]; w=e_w[e];
+    infill=0; zs=nn; fz=0; crash_now=0;
+    (e==0 && fill_every>0) ? (
+      rel=cy-start_cyc;
+      rel<0 ? (rel=cy;);
+      fz = e_sub[0]>=2 ? e_sub[0] : 2*e_sub[0];
+      fz = min(fz, floor(nn/2));
+      zs = nn-fz;
+      (fz>0 && rel>=0 && ((rel+1)%fill_every)==0 && s>=zs) ? (infill=1;);
+      (s==0 && rel>0 && (rel%fill_every)==0) ? (crash_now=1;);
+    );
+    em=0; late_d=max(0, ts-step_t(e, k));     // a replayed step: long notes still end where they would have
+    lane=1;
+    loop(6,
+      lev=lev_at(base+(lane-1)*w, s);
+      e==0 ? (
+        // the crash on sam: only in the first cycle and after a fill (a crash in every cycle sounds unnatural)
+        (lane==6 && s==0 && cy!=start_cyc && crash_now==0) ? (lev=0;);
+        (crash_now && lane==6) ? (lev=3;);
+        infill ? (
+          lane==2 ? (lev=min(3, 1+floor(3*(s-zs)/fz));) : (
+            lane==1 ? (lev = s==zs ? 2 : 0;) : (lev=0;);
+          );
+        );
+      );
+      lev>0 ? emit_lane(e, lane, lev, ts, s, base+(lane-1)*w);
+      lane+=1;
+    );
+    (e==1 && em) ? ( last_c_k=k; last_c_t=ts; );
+    0;
+  );
+
+  // the last chord-pattern step with notes at or before time t (searches back one cycle; -1 = none)
+  function prev_chord_step(t) local(k, n, f, s, lane, has) (
+    k=floor(t/e_sq[1]+0.000001); n=0; f=-1;
+    while(f<0 && n<=e_n[1]) (
+      step_t(1, k)<=t+0.000001 ? (
+        s=k-e_n[1]*floor(k/e_n[1]); has=0; lane=1;
+        loop(6, lev_at(e_off[1]+(lane-1)*e_w[1], s)>0 ? has=1; lane+=1;);
+        has ? f=k;
+      );
+      k-=1; n+=1;
+    );
+    f;
+  );
+
+  // a new chord while the loop plays: end the old chord now; play the new chord at once
+  // for long chords (pads), or when the last chord step went by only a moment ago
+  function chord_changed(ta) local(i, k) (
+    i=0;
+    loop(QN,
+      q_e[i]==1 ? (
+        q_ty[i]==1 ? ( q_t[i]>ta+0.000001 ? q_ty[i]=-1; ) : ( q_ty[i]==0 ? q_t[i]=min(q_t[i], ta); );
+      );
+      i+=1;
+    );
+    e_on[1] ? (
+      k=prev_chord_step(ta);
+      (k>=0 && ((cflag & 1) || ta-step_t(1, k)<=0.25)) ? gen_step(1, k, ta);
+    );
+    0;
+  );
+
+  // the held keys have settled (a short window, so all keys of a chord count): use them
+  function check_set(t) local(tr) (
+    (set_dirty && t>=set_change_t+win_beats-0.000001) ? (
+      set_dirty=0; tr=set_change_t+win_beats;
+      apply_set();
+      (loop_on && cn_n>0) ? chord_changed(tr);
+    );
+    0;
+  );
+
+  function do_start(t0) (
+    start_pending=0; loop_on=1; loop_start_t=t0;
+    start_cyc=floor(t0/cycle_qn+0.000001);
+    e_last[0]=t0-0.000001; e_last[1]=t0-0.000001;
+    0;
+  );
+
+@slider
+  dsel=min(max(floor(slider1),0),%%NB%%); csel=min(max(floor(slider2),0),%%NC%%);
+  drum_on=(dsel>0); chord_on=(csel>0);
+  drum_on ? ( bstyle=bl_s[dsel-1]; );
+  chord_on ? ( cstyle=cl_s[csel-1]; );
+  // the drums decide the time signature; chords alone use their own
+  gidx = drum_on ? bl_g[dsel-1] : (chord_on ? cl_g[csel-1] : gidx);
+  start_mode=floor(slider3);
+  fill_every = slider4>0.5 ? 2^floor(slider4) : 0;
+  feel=min(max(floor(slider5),0),2);
+  swing=slider6*0.01*0.333;
+  hum=slider7*0.01;
+  split=floor(slider8);
+  kit=floor(slider9);
+  learn=floor(slider10);
+  fixed[0]=slider12; fixed[1]=slider13; fixed[2]=slider14; fixed[3]=slider15; fixed[4]=slider16; fixed[5]=slider17;
+
+@block
+  tempo>0 ? pbs=srate*60/tempo : pbs=srate*0.5;
+  bl=samplesblock/pbs;
+  running=(play_state & 1)>0 || (play_state & 4)>0;
+  act_on = running && (drum_on || chord_on);
+  // beat_position counts beats of the project's bottom number (eighths in 7/8); here everything is in quarter notes
+  bp0=beat_position*4/(ts_denom>0 ? ts_denom : 4); bp1=bp0+bl;
+  jumped = act_on && prev_act && abs(bp0-(prev_bp0+prev_bl))>0.25;
+  qps=(tempo>0 ? tempo : 120)/60;
+  win_beats = chord_on ? 0.03*qps : 0;
+
+  // ---- pattern timing (both share the same cycle) ----
+  num=grp_num[gidx]; den=grp_den[gidx];
+  matra_qn=4/den; cycle_qn=num*matra_qn;
+  e_on[0]=drum_on; e_on[1]=chord_on;
+  e_sub[0]=bs_sub[bstyle]; e_n[0]=num*e_sub[0]; e_sq[0]=matra_qn/e_sub[0]; e_w[0]=ceil(e_n[0]/26);
+  e_off[0]=bdata+b_off[gidx*NBS+bstyle];
+  e_sub[1]=cs_sub[cstyle]; e_n[1]=num*e_sub[1]; e_sq[1]=matra_qn/e_sub[1]; e_w[1]=ceil(e_n[1]/26);
+  e_off[1]=cdata+c_off[gidx*NCS+cstyle]; cflag=cs_flag[cstyle];
+  min_sq = e_on[0] ? (e_on[1] ? min(e_sq[0], e_sq[1]) : e_sq[0]) : e_sq[1];
+
+  // ---- REAPER stopped or the play cursor jumped: silence ----
+  (act_on==0 || jumped) ? (
+    i=0; loop(256, snd[i]>0 ? ( midisend(0, 128+snd[i]-1, i&127, 0); snd[i]=0; ); last_on[i]=-1000000; i+=1;);
+    i=0; loop(QN, q_ty[i]=-1; i+=1;);
+    (act_on==0 && (loop_on || start_pending || set_n>0 || cn_n>0 || set_dirty)) ? stop_loop();
+    e_last[0]=bp0-0.000001; e_last[1]=e_last[0];
+    last_c_k=-1;
+  );
+
+  // ================= MIDI input =================
+  while(midirecv(offset,msg1,msg2,msg3)) (
+    status=msg1 & 240; channel=msg1 & 15; note=msg2;
+    is_on=(status==144 && msg3>0); is_off=(status==128 || (status==144 && msg3==0));
+    (is_on && learn>0) ? (
+      // Learn sound: this key becomes the chosen drum sound
+      fixed[learn-1]=note;
+      learn==1 ? (slider12=note; sliderchange(slider12););
+      learn==2 ? (slider13=note; sliderchange(slider13););
+      learn==3 ? (slider14=note; sliderchange(slider14););
+      learn==4 ? (slider15=note; sliderchange(slider15););
+      learn==5 ? (slider16=note; sliderchange(slider16););
+      learn==6 ? (slider17=note; sliderchange(slider17););
+      kit=1; slider9=1; sliderchange(slider9);
+      learn=0; slider10=0; sliderchange(slider10);
+      midisend(offset, 144+9, note, msg3);
+      cons[note]=2;
+    ) : (is_on && split>0 && note>=split) ? (
+      midisend(offset,msg1,msg2,msg3);                       // from the split key up: plays normally
+    ) : (is_on && act_on) ? (
+      tnow=bp0+offset/pbs; tclk=clk+offset;
+      chord_on ? (
+        pc=0; i=0; loop(128, pc+=phys[i]; i+=1;);
+        (pc==0 && (tclk-last_on_clk)>0.08*srate) ? ( memset(inset,0,128); );   // a new chord replaces the old one
+        inset[note]=1; kvel[note]=msg3; phys[note]=1;
+        set_dirty=1; set_change_t=tnow;
+      );
+      cons[note]=1; last_on_clk=tclk; in_ch=channel;
+      (loop_on==0 && start_pending==0) ? ( start_pending=1; start_key_t=tnow; );
+    ) : is_on ? (
+      midisend(offset,msg1,msg2,msg3);                       // REAPER stopped: the key plays normally
+    ) : is_off ? (
+      cons[note]==2 ? ( midisend(offset, 128+9, note, 0); cons[note]=0; ) :
+      cons[note] ? ( cons[note]=0; phys[note]=0; ) :
+      midisend(offset,msg1,msg2,msg3);
+    ) : (
+      midisend(offset,msg1,msg2,msg3);
+    );
+  );
+
+  // ---- start ----
+  (act_on && loop_on==0 && start_pending==0 && start_mode==1) ? do_start(ceil(bp0/min_sq-0.000001)*min_sq);
+  // the pattern starts at once (the chord joins a moment later, when all keys of the chord are in)
+  (act_on && start_pending) ? do_start(floor(start_key_t/min_sq+0.5)*min_sq);
+  check_set(bp0);
+
+  // ================= make the steps that fall in this block =================
+  (act_on && loop_on) ? (
+    e=0;
+    loop(2,
+      e_on[e] ? (
+        e_last[e]=max(e_last[e], bp0-e_sq[e]*1.01);
+        k=max(0, floor(e_last[e]/e_sq[e])-1);
+        guard=0;
+        while(step_t(e,k)<=e_last[e]+0.0000001 && guard<8) ( k+=1; guard+=1; );
+        e_k[e]=k;
+      );
+      e+=1;
+    );
+    go=1; guard=0;
+    while(go && guard<1500) (
+      be=-1; bt=bp1;
+      e=0; loop(2, e_on[e] ? ( t=step_t(e,e_k[e]); t<bt ? (bt=t; be=e;); ); e+=1;);
+      be<0 ? (go=0;) : (
+        ts=bt;
+        check_set(ts);
+        ts>=loop_start_t-0.000001 ? gen_step(be, e_k[be], ts);
+        e_last[be]=ts; e_k[be]+=1;
+        guard+=1;
+      );
+    );
+  );
+
+  // ================= send the notes of this block, earliest first =================
+  go=1; iter=0;
+  while(go && iter<600) (
+    bi=-1; bkey=1000000000; k=0;
+    loop(QN,
+      (q_ty[k]>=0 && q_t[k]<bp1) ? (
+        kk=q_t[k]+(q_ty[k]==1 ? 0.0000001 : 0);     // a note-off goes before a note-on at the same time
+        kk<bkey ? (bkey=kk; bi=k;);
+      );
+      k+=1;
+    );
+    bi>=0 ? (
+      off_s=floor(max(0, min(samplesblock-1, (q_t[bi]-bp0)*pbs)));
+      nn=q_n[bi]; cc=q_ch[bi]; si=q_e[bi]*128+nn;
+      q_ty[bi]==1 ? (
+        snd[si]>0 ? midisend(off_s, 128+snd[si]-1, nn, 0);
+        midisend(off_s, 144+cc, nn, q_v[bi]);
+        snd[si]=cc+1; snd_g[si]=q_g[bi];
+      ) : (
+        (snd[si]>0 && snd_g[si]==q_g[bi]) ? ( midisend(off_s, 128+snd[si]-1, nn, 0); snd[si]=0; );
+      );
+      q_ty[bi]=-1;
+      iter+=1;
+    ) : (go=0;);
+  );
+
+  // ================= readout =================
+  (chord_disp!=last_disp) ? ( slider11=chord_disp; sliderchange(slider11); last_disp=chord_disp; );
+
+  prev_bp0=bp0; prev_bl=bl; prev_act=act_on;
+  clk+=samplesblock;

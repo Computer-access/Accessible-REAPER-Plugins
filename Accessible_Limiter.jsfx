@@ -1,0 +1,116 @@
+desc:Accessible Limiter
+tags:accessible dynamics limiter mastering
+author:Accessible JS Plugins
+version:5.1
+
+slider1:0<0,14,1{Safety - Ceiling -1 dB,Safety - Ceiling -3 dB,Vocal Safety,Speech Safety,Podcast - Loudness Boost,Narration - Audiobook Peak -3 dB,Streaming Safe,Broadcast Standard,Gentle Master - Boost 3 dB,Loud Master - Boost 6 dB,Very Loud - Boost 9 dB,Fast and Transparent,Smooth and Slow,Drum Bus Catch,Custom}>Preset
+slider2:-1<-12,0,0.1>Ceiling (dB)
+slider3:0<0,24,0.5>Input gain (dB)
+slider4:100<10,1000,1:log>Release (ms)
+slider5:0<0,40,0.1>Gain reduction readout (dB)
+
+@init
+ext_noinit = 1;
+prs = 4000000;
+prs[0] = -1;
+prs[1] = 0;
+prs[2] = 100;
+prs[3] = -3;
+prs[4] = 0;
+prs[5] = 100;
+prs[6] = -2;
+prs[7] = 0;
+prs[8] = 120;
+prs[9] = -3;
+prs[10] = 0;
+prs[11] = 200;
+prs[12] = -1;
+prs[13] = 4;
+prs[14] = 100;
+prs[15] = -3;
+prs[16] = 2;
+prs[17] = 150;
+prs[18] = -1.5;
+prs[19] = 0;
+prs[20] = 120;
+prs[21] = -1;
+prs[22] = 3;
+prs[23] = 100;
+prs[24] = -0.5;
+prs[25] = 3;
+prs[26] = 150;
+prs[27] = -0.3;
+prs[28] = 6;
+prs[29] = 80;
+prs[30] = -0.3;
+prs[31] = 9;
+prs[32] = 60;
+prs[33] = -1;
+prs[34] = 2;
+prs[35] = 40;
+prs[36] = -1;
+prs[37] = 2;
+prs[38] = 400;
+prs[39] = -1.5;
+prs[40] = 3;
+prs[41] = 50;
+function load_preset(m) local(i) (
+  i = m*3;
+  slider2 = prs[i+0];
+  slider3 = prs[i+1];
+  slider4 = prs[i+2];
+  sliderchange(14);
+);
+
+dL = 0; dR = 2048;
+g = 1; gmin = 1;
+
+
+@slider
+loaded ? (
+  slider1 != last_mode ? (
+    slider1 < 14 ? load_preset(slider1);
+    last_mode = slider1;
+  );
+) : (
+  last_mode = slider1;
+  loaded = 1;
+);
+
+ceil_ = exp(slider2*0.115129254649702);
+ing = exp(slider3*0.115129254649702);
+rel_c = exp(-1/(slider4*0.001*srate));
+att_c = exp(-1/(0.0006*srate));
+la = floor(0.003*srate);
+la > 2000 ? la = 2000;
+pdc_delay = la; pdc_bot_ch = 0; pdc_top_ch = 2;
+
+
+@block
+
+cnt += samplesblock;
+cnt > srate*0.2 ? (
+  slider5 = -20*log10(max(gmin, 0.0001));
+  sliderchange(16);
+  cnt = 0;
+  gmin = 1;
+);
+
+
+@sample
+
+xl = spl0*ing;
+xr = spl1*ing;
+pk = max(abs(xl), abs(xr));
+gt = pk > ceil_ ? ceil_/pk : 1;
+g = gt < g ? gt + att_c*(g - gt) : gt + rel_c*(g - gt);
+g < gmin ? gmin = g;
+dL[wp] = xl;
+dR[wp] = xr;
+rp = wp - la; rp < 0 ? rp += 2048;
+ol = dL[rp]*g;
+orr = dR[rp]*g;
+spl0 = min(max(ol, -ceil_), ceil_);
+spl1 = min(max(orr, -ceil_), ceil_);
+wp += 1; wp >= 2048 ? wp = 0;
+

@@ -1,0 +1,1122 @@
+ACCESSIBLE JS PLUGINS FOR REAPER - USER MANUAL
+==================================================
+
+CONTENTS
+1. What this is
+2. Installing
+3. Using a plugin for the first time
+4. How presets work
+5. Display-only sliders (readouts)
+6. Plugin guide (20 plugins and 1 script)
+7. Suggested chains
+8. Troubleshooting
+9. Short glossary
+
+1. WHAT THIS IS
+--------------------------------------------------
+This is a set of 20 plugins (JSFX) for REAPER: 17 audio effects and 3 music tools for Indian and Western music (Raga AutoTune pitch correction, Swarmandal arpeggiator, and the Loop and Chord Builder: drum and chord patterns). One small Lua script is included for the Loop and Chord Builder. They are designed to be easy to use with a screen reader:
+- There are no pictures, graphs or knobs to look at. Every control is a normal slider with a clear name and a unit.
+- Every plugin starts with a Preset list. Choose a preset first and the sliders below it are set for you. Then you can adjust them.
+- Choices such as On/Off or Peak/RMS are shown as words, not numbers.
+- Some sliders are readouts. They tell you what the plugin is doing, for example how much it is compressing.
+- Every plugin name begins with "Accessible", and every file name begins with "Accessible_". Type "Accessible" in the REAPER FX search box to see all 20.
+- Slider names are short: a name and a unit, for example "Threshold (dB)". This manual explains each slider.
+
+2. INSTALLING
+--------------------------------------------------
+1. In REAPER open the Options menu and choose "Show REAPER resource path in explorer/finder".
+2. Open the folder called "Effects".
+3. Copy the whole folder "AccessibleJSPlugins" (the one that contains the .jsfx files and the .lua script) into the Effects folder.
+4. Go back to REAPER. If the plugins do not appear, close and reopen REAPER (or press F5 in the FX browser).
+5. When you add an effect to a track, type "Accessible" in the search box. All 20 plugins will be listed.
+6. For the Loop and Chord Builder time signature script: see section 6.18.
+7. Upgrading from an older version: delete these old files from the AccessibleJSPlugins folder if they are still there:
+   Indian_Swarmandal_Arp_Sequencer.jsfx and Raga_AutoTune.jsfx (now Accessible_SwarmandalArp.jsfx and Accessible_RagaAutoTune.jsfx),
+   Indian_Beat_Chord_Builder.jsfx, Accessible_RealtimeLoopBuilder.jsfx and Accessible_LoopBuilder_TimeSignature_Sync.lua.
+   A project saved with an old Swarmandal or Raga AutoTune shows that effect as missing: add the new one and set it again.
+   Projects that used the old plugins keep their recorded MIDI and audio items.
+
+3. USING A PLUGIN FOR THE FIRST TIME
+--------------------------------------------------
+1. Add the plugin to a track or an item (Add FX).
+2. The first control is always "Preset". Choose the preset that is closest to your sound.
+3. Play your audio and listen.
+4. Adjust the sliders below the preset one at a time. Change a slider by a small amount, listen, then decide.
+5. Use your normal way of changing FX parameters in REAPER (for example, the FX window, or the parameter list if you use a screen reader extension such as OSARA).
+6. Use REAPER's bypass to compare the sound with and without the plugin. Decisions are easier when you compare.
+
+4. HOW PRESETS WORK
+--------------------------------------------------
+- Choosing a preset moves the main sliders to ready-made values. You will hear the sliders change.
+- After that you can move any slider. The preset name stays selected, but your own changes are kept and saved with the project.
+- The last choice in every Preset list is "Custom". It does nothing by itself. Use it to remember that you have your own settings.
+- To go back to the original values of a preset, choose another preset and then choose the first one again.
+- Preset names tell you what they are for. For example: "Vocal - Natural", "Narration - Audiobook Smooth", "Drums - Punchy".
+- Presets are starting points. Every voice and room is different, so fine tune by listening.
+
+5. DISPLAY-ONLY SLIDERS (READOUTS)
+--------------------------------------------------
+Sliders whose name ends with "readout" (and "Chord now" in the Loop and Chord Builder) are updated by the plugin itself. Reading their value tells you what is happening. Changing them has no effect.
+- Compressor, Limiter, De-esser, Hiss Reducer, Plosive Tamer, Breath Reducer: reduction readout in dB. 0 means nothing is happening.
+- Noise Gate: Input level and Gate state (Open or Closed).
+- Stereo Widener: Stereo correlation.
+- Delay: current delay time in milliseconds.
+- Transient Shaper: largest change in dB. Auto Leveler: current gain change in dB.
+- Loop and Chord Builder: the chord now playing.
+
+6. PLUGIN GUIDE
+--------------------------------------------------
+
+6.1  ACCESSIBLE COMPRESSOR
+File: Accessible_Compressor.jsfx
+
+What it does: Evens out loud and quiet parts so a voice or instrument sounds steadier.
+Pick the preset that matches your sound, then fine tune.
+
+When to use it: Use it on voices and instruments whose volume jumps around. Quiet and loud
+parts come closer together, so the sound feels steady and professional.
+
+Sliders (in order):
+  Preset - choose a ready-made setting, then adjust.
+  Threshold (dB) - sound louder than this is compressed
+  Ratio (to 1) - higher squeezes more
+  Attack (ms) - how fast compression starts
+  Release (ms) - how fast compression lets go
+  Knee (dB) - 0 is hard, higher is smoother
+  Makeup gain (dB) - brings the level back up
+  Auto makeup - adds extra gain automatically [choices: Off, On]
+  Mix (percent) - 100 is normal, lower blends in the original
+  Detector low cut (Hz) - ignore deep bass when listening
+  Detector type [choices: Peak, RMS]
+  Gain reduction readout (dB) - display only
+
+Tips:
+  - Start with the preset closest to your sound, then listen.
+  - Watch the Gain reduction readout. For natural results, 2 to 6 dB is typical on a
+    voice. Above 10 dB is heavy.
+  - If the sound gets pumpy or dull, raise Attack or Release, or lower Ratio.
+  - Mix below 100 percent blends in the original sound (parallel compression) for a
+    natural but thicker result.
+
+Presets (24):
+  - Vocal - Natural
+  - Vocal - Gentle Smooth
+  - Vocal - Tight Pop
+  - Vocal - Loud Radio
+  - Vocal - Parallel Thickness
+  - Vocal - Classical Singing Gentle
+  - Vocal - Rap Controlled
+  - Drums - Punchy
+  - Drums - Tight Snappy
+  - Drums - Parallel Smash
+  - Tabla or Mridangam - Even
+  - Speech - Natural
+  - Speech - Strong Clarity
+  - Podcast - Standard
+  - Podcast - Heavy Broadcast
+  - Narration - Audiobook Smooth
+  - Narration - Even Phrases
+  - Guitar or Sitar - Gentle
+  - Guitar or Sitar - Long Sustain
+  - Bass Guitar - Even
+  - Piano - Natural
+  - Piano - Even Out
+  - Flute or Violin - Smooth
+  - Mix Bus - Gentle Glue
+  - Custom
+
+6.2  ACCESSIBLE EQUALIZER (7 BAND)
+File: Accessible_EQ.jsfx
+
+What it does: Shapes the tone from bass to high frequencies using seven bands. Positive
+numbers boost, negative numbers cut.
+
+When to use it: Use it to fix tone. Each band raises or lowers one part of the sound, from
+deep bass to high air.
+
+Sliders (in order):
+  Preset - choose a ready-made setting, then adjust.
+  Sub bass 60 Hz (dB)
+  Bass 150 Hz (dB)
+  Low mid 400 Hz (dB)
+  Mid 1 kHz (dB)
+  Upper mid 3 kHz (dB)
+  Presence 6 kHz (dB)
+  High 10 kHz (dB)
+  Band width (Q) - for the bass to presence bands; higher is narrower
+  Output gain (dB)
+
+Tips:
+  - Cuts are usually safer than boosts. Try cutting 2 to 3 dB first.
+  - Muddy voice: lower Low mid 400 Hz. Dull voice: raise Presence 6 kHz or High 10 kHz.
+    Boomy voice: lower Bass 150 Hz.
+  - Band width (Q): a low number affects a wide area, a high number only a narrow area.
+
+Presets (28):
+  - Flat - No Change
+  - Vocal - Clarity
+  - Vocal - Warm and Full
+  - Vocal - Bright and Airy
+  - Vocal - Remove Mud
+  - Vocal - Thin Voice Fuller
+  - Vocal - Radio Voice
+  - Vocal - Reduce Harshness
+  - Vocal - Reduce Nasal Sound
+  - Vocal - Soften Sibilance Broad
+  - Narration - Clarity
+  - Narration - Warm Audiobook
+  - Narration - Crisp and Bright
+  - Podcast - Standard
+  - Podcast - Rich Deep Voice
+  - Speech - Intelligibility
+  - Speech - Telephone
+  - Reduce Boxiness
+  - Add Air
+  - Bass Boost
+  - Bass Cut for Rumble
+  - Loudness Smile
+  - Acoustic Guitar - Body and Shine
+  - Sitar - Brightness
+  - Tabla - Body and Snap
+  - Piano - Natural Bright
+  - Drums - Punch and Snap
+  - Mix - Gentle Cleanup
+  - Custom
+
+6.3  ACCESSIBLE REVERB
+File: Accessible_Reverb.jsfx
+
+What it does: Adds a sense of space. This version uses a modern network of eight delay
+lines with slow movement, so the tail is smooth and natural instead of metallic.
+
+When to use it: Use it to place a voice or instrument in a room, hall or plate. The sound
+is made by eight moving delay lines, which keeps the tail smooth and natural.
+
+Sliders (in order):
+  Preset - choose a ready-made setting, then adjust.
+  Room size (percent)
+  Sustain level (percent) - how long the reverb rings
+  Ambience level (percent) - early reflections from the walls
+  Stereo level (percent) - 0 mono, 100 natural, 200 extra wide
+  Bass level (dB) - low frequencies in the reverb
+  Mid level (dB) - middle frequencies in the reverb
+  High level (dB) - high frequencies in the reverb
+  Damping (percent) - high frequency damping; higher is darker and softer
+  Pre-delay (ms) - gap before the reverb starts
+  Reverb mix (percent)
+  Movement (percent) - slow shimmer that removes ringing
+  Smoothness (percent) - higher gives a smoother, denser start
+  Reverb output trim (dB)
+
+Tips:
+  - Less is more. For speech and narration keep the Reverb mix low (5 to 15 percent).
+  - Room size and Sustain level together decide how big the space feels.
+  - If the tail sounds too bright, raise Damping or lower High level. If it
+    sounds boomy, lower Bass level.
+  - Pre-delay keeps the voice clear: a longer gap before the reverb helps words stay
+    understandable.
+  - Movement adds a slow, gentle shimmer that stops any ringing. Smoothness makes the
+    beginning of the reverb denser.
+  - Natural by design: the wall reflections come after the pre-delay and are a little darker
+    (they follow Damping), and deep bass (below about 90 Hz) does not build
+    up in the reverb tail, so voices stay clear.
+
+Presets (34):
+  - Vocal - Natural Room
+  - Vocal - Small Booth
+  - Vocal - Intimate Close
+  - Vocal - Warm Plate
+  - Vocal - Bright Plate
+  - Vocal - Studio Hall
+  - Vocal - Large Hall
+  - Vocal - Cathedral
+  - Narration - Subtle Warmth
+  - Narration - Studio Air
+  - Narration - Audiobook Light
+  - Podcast - Light Room
+  - Podcast - Broadcast Studio
+  - Drums - Tight Room
+  - Drums - Big Room
+  - Drums - Snare Plate
+  - Guitar - Warm Hall
+  - Sitar - Temple Hall
+  - Tabla or Percussion - Small Hall
+  - Flute or Violin - Concert Space
+  - Piano - Concert Hall
+  - Piano - Intimate Room
+  - Choir - Church
+  - Ambient Wash
+  - Slapback Room
+  - Tiled Bathroom
+  - Cave
+  - Bhajan - Temple Hall
+  - Carnatic - Concert Hall
+  - Ghazal - Warm Room
+  - Film Song - Lush Plate
+  - Voice Over - Dry Room
+  - Harmonium or Keys - Room
+  - Natural - Small Studio
+  - Custom
+
+6.4  ACCESSIBLE DELAY
+File: Accessible_Delay.jsfx
+
+What it does: Repeats the sound as echoes. Works in normal time (milliseconds) or locked
+to the song tempo, with optional ping-pong between left and right.
+
+When to use it: Use it for echoes. Normal mode uses milliseconds. Tempo sync mode follows
+your project tempo, so echoes stay in time with the music.
+
+Sliders (in order):
+  Preset - choose a ready-made setting, then adjust.
+  Mode [choices: Normal time in ms, Tempo sync]
+  Delay time (ms) - used in Normal mode
+  Note length - used in Tempo sync mode [choices: 1/16 note, 1/16 triplet, 1/16 dotted, 1/8 note, 1/8 triplet, 1/8 dotted, 1/4 note, 1/4 triplet, 1/4 dotted, 1/2 note, 1/2 dotted, 1 bar]
+  Ping-pong - echoes bounce between left and right [choices: Off, On]
+  Feedback (percent) - more means more repeats
+  Right extra delay (percent) - extra delay on the right channel; 0 is the same as left
+  Repeats low cut (Hz) - removes bass from echoes
+  Repeats high cut (Hz) - lower makes echoes darker
+  Delay mix (percent)
+  Ducking (percent) - echoes get quieter while you sing or speak
+  Delay time readout (ms) - the current left delay time - display only
+  Tape feel (percent) - gentle wobble and warmth on the echoes (0 = clean digital echo)
+
+Tips:
+  - For a tight vocal echo that does not clutter, use Ducking so the echoes get quieter
+    while the singer is singing.
+  - Ping-pong makes echoes bounce between left and right.
+  - The Current left delay time readout tells you the exact time in milliseconds, even in
+    Tempo sync mode.
+  - Lower Repeats high cut for darker, softer echoes. Every echo, also the first one, uses the
+    low cut and high cut, like a real echo.
+  - Tape feel 20 to 40 percent makes echoes warm and alive; loud repeats are gently rounded
+    instead of building up harshly.
+
+Presets (24):
+  - Vocal - Short Slapback
+  - Vocal - Classic Slapback 120 ms
+  - Vocal - Subtle Echo Eighth Note
+  - Vocal - Quarter Note Echo
+  - Vocal - Dotted Eighth Echo
+  - Vocal - Triplet Echo
+  - Vocal - Ping-Pong Eighth
+  - Vocal - Ping-Pong Quarter
+  - Vocal - Long Ambient Echo
+  - Vocal - Warm Tape Echo
+  - Narration - Very Light Echo
+  - Wide Stereo Doubler
+  - Quick Thickener
+  - Guitar - Rhythmic Echo
+  - Sitar - Gentle Echo
+  - Drums - Snare Echo
+  - Dub Echo
+  - Wide Ping-Pong Long
+  - Robot Echo
+  - Bhajan - Hall Echo
+  - Film Song - Lush Stereo Echo
+  - Ghazal - Soft Echo
+  - Flute - Airy Echo
+  - Speech - Room Thickener
+  - Custom
+
+6.5  ACCESSIBLE FILTER (HIGH-PASS AND LOW-PASS)
+File: Accessible_Filter.jsfx
+
+What it does: Removes everything below a chosen frequency (high-pass) and/or above a
+chosen frequency (low-pass). Useful for rumble, wind, hiss, and special effects.
+
+When to use it: Use it to remove everything below or above a chosen frequency.
+
+Sliders (in order):
+  Preset - choose a ready-made setting, then adjust.
+  Mode [choices: High-pass only, Low-pass only, Both high-pass and low-pass]
+  High-pass cutoff (Hz) - removes sound below this
+  Low-pass cutoff (Hz) - removes sound above this
+  Slope - how steeply the filter cuts [choices: 12 dB per octave gentle, 24 dB per octave medium, 36 dB per octave steep, 48 dB per octave very steep]
+  Resonance (dB) - boost at the cutoff frequency
+  Output gain (dB)
+
+Tips:
+  - Low cut (high-pass) at 70 to 100 Hz removes rumble from most voices.
+  - Slope: higher dB per octave is a steeper, more obvious cut.
+  - Resonance adds a boost right at the cutoff. Keep it at 0 for clean filtering, raise it
+    only for special effects.
+
+Presets (22):
+  - Vocal - Low Cut 80 Hz
+  - Vocal - Low Cut and Soft Top
+  - Speech - Low Cut 100 Hz
+  - Narration - Rumble Cut 70 Hz
+  - Podcast - Low Cut 120 Hz
+  - Gentle Low Cut 60 Hz
+  - Remove Deep Rumble 40 Hz Steep
+  - Remove Plosives 150 Hz
+  - Remove Wind Noise 200 Hz
+  - Remove Hiss Above 10 kHz
+  - Soften Harshness Above 8 kHz
+  - Warm and Dark Above 5 kHz
+  - Voice Band Focus
+  - Telephone Voice
+  - Old Radio
+  - Walkie Talkie
+  - Lo-Fi Muffled
+  - Mid Band Only
+  - Keep Only Bass Below 150 Hz
+  - Keep Only Highs Above 5 kHz
+  - Resonant Low-Pass Sweep Sound
+  - Resonant High-Pass Sweep Sound
+  - Custom
+
+6.6  ACCESSIBLE STEREO WIDENER
+File: Accessible_StereoWidener.jsfx
+
+What it does: Makes a stereo sound wider or narrower, keeps bass in the center, checks
+mono, and shows how well left and right agree.
+
+When to use it: Use it to make a stereo recording wider or narrower, or to check it in
+mono.
+
+Sliders (in order):
+  Preset - choose a ready-made setting, then adjust.
+  Width (percent) - 0 is mono, 100 is original, 200 is extra wide
+  Mid level (dB) - the center
+  Side level (dB) - the width
+  Mono bass below (Hz) - keeps the bass in the center below this; 0 is off
+  Balance (percent) - -100 full left, 0 center, 100 full right
+  Mono check - listen in mono [choices: Off, On]
+  Swap left and right [choices: Off, On]
+  Polarity invert [choices: None, Invert left, Invert right, Invert both]
+  Output gain (dB)
+  Stereo correlation readout - 1 mono-like, 0 wide, below 0 phase problem - display only
+
+Tips:
+  - Mono bass below keeps the low end solid when you make the sound wide.
+  - Stereo correlation readout: near 1 means almost mono, around 0 means wide, below 0
+    means a phase problem and the sound may weaken in mono.
+  - Mono check lets you hear what listeners with a mono speaker will hear.
+
+Presets (17):
+  - Natural - No Change
+  - Subtle Wide
+  - Wide
+  - Very Wide
+  - Extra Wide Careful
+  - Narrower
+  - Almost Mono
+  - Mono
+  - Vocal Focus - Strong Center
+  - Center Boost for Voice
+  - Mix Bus - Safe Bass
+  - Keep Bass Mono Only
+  - Wide Pads and Strings
+  - Wide Guitar or Sitar
+  - Tighten Low End Wide Top
+  - Reduce Center Karaoke Style
+  - Sides Only Ambience
+  - Custom
+
+6.7  ACCESSIBLE NOISE GATE
+File: Accessible_NoiseGate.jsfx
+
+What it does: Quiets the recording when nobody is playing or speaking, so background noise
+between phrases goes away. It can learn your noise level for you.
+
+When to use it: Use it to silence background noise when nobody is speaking or playing.
+
+Sliders (in order):
+  Preset - choose a ready-made setting, then adjust.
+  Threshold (dB) - gate opens when sound is louder than this
+  Hysteresis (dB) - gate closes this much below the threshold
+  Attack (ms) - how fast the gate opens
+  Hold (ms) - how long the gate stays open
+  Release (ms) - how slowly the gate closes
+  Range (dB) - how much quieter the sound gets when closed
+  Detector low cut (Hz) - ignore rumble when listening
+  Lookahead - gate opens slightly early to keep word starts [choices: Off, 2 ms, 5 ms, 10 ms]
+  Learn noise floor - turn On while only noise plays, wait, turn Off [choices: Off, Learning - play only the background noise]
+  Input level readout (dB) - display only
+  Gate state readout - display only [choices: Closed, Open]
+
+Tips:
+  - Easy setup: turn Learn noise floor On while only the background noise plays, wait 3 to
+    5 seconds, then turn it Off. The threshold is set for you.
+  - Watch the Input level readout and the Gate state readout. If the gate is Open while
+    only noise plays, the threshold is too low.
+  - If word endings are cut off, raise Hold or Release. If word starts are cut off, use
+    Lookahead.
+  - Range controls how quiet the gate makes the noise. A smaller range sounds more
+    natural.
+  - The gate closes in decibels, so it fades out like a natural decay instead of cutting
+    off suddenly at the end.
+
+Presets (23):
+  - Voice - Speech Standard
+  - Voice - Gentle
+  - Voice - Strong Cleanup
+  - Singing - Natural
+  - Singing - Between Phrases
+  - Singing - Classical Soft Tails
+  - Podcast - Standard
+  - Podcast - Strong
+  - Narration - Studio Quiet
+  - Narration - Noisy Room
+  - Drums - Kick
+  - Drums - Snare
+  - Drums - Toms
+  - Drums - Tight General
+  - Guitar - Noise Between Notes
+  - Guitar - Amp Hiss Cleanup
+  - Sitar or Strings - Long Sustain
+  - Fan or AC Noise Cleanup
+  - Room Noise Light
+  - Live Recording Bleed Reduction
+  - Voice - Natural Soft Close
+  - Tabla or Percussion
+  - Harmonium Bleed Reduction
+  - Custom
+
+6.8  ACCESSIBLE DE-ESSER
+File: Accessible_DeEsser.jsfx
+
+What it does: Reduces sharp, whistly S and SH sounds in voices without dulling the whole
+recording.
+
+When to use it: Use it on voices with sharp S sounds. It lowers only the harsh part, only
+when it is too loud.
+
+Sliders (in order):
+  Preset - choose a ready-made setting, then adjust.
+  Sibilance frequency (Hz) - center frequency of the S sounds
+  Threshold (dB) - S sounds louder than this are reduced
+  Ratio (to 1) - higher reduces more
+  Band width (Q) - higher is narrower
+  Maximum reduction (dB)
+  Listen to the detected band - hear only the S sounds being found [choices: Off, On]
+  Reduction readout (dB) - display only
+
+Tips:
+  - Turn on Listen to the detected band to hear exactly what is being found, then adjust
+    the frequency until you hear the S sounds clearly.
+  - Lower the Threshold until the Reduction readout moves on S sounds. 3 to 8 dB is a good
+    amount.
+  - Turn Listen off again when done.
+
+Presets (15):
+  - Male Voice - Medium
+  - Male Voice - Light
+  - Male Voice - Strong
+  - Female Voice - Medium
+  - Female Voice - Light
+  - Female Voice - Strong
+  - Child or Bright Voice
+  - Narration - Gentle
+  - Podcast - Standard
+  - Singing - Smooth
+  - Harsh Sibilance Rescue
+  - Wide Band Soft De-Ess
+  - Reduce SH Sounds
+  - Air and Sizzle Control
+  - Close Mic Aggressive
+  - Custom
+
+6.9  ACCESSIBLE HUM REMOVER
+File: Accessible_HumRemover.jsfx
+
+What it does: Removes steady electrical hum and buzz (mains frequency and its higher
+harmonics) from recordings.
+
+When to use it: Use it to remove steady electrical hum or buzz.
+
+Sliders (in order):
+  Preset - choose a ready-made setting, then adjust.
+  Mains frequency [choices: 50 Hz mains, 60 Hz mains, Custom frequency]
+  Custom hum frequency (Hz) - used only in Custom mode
+  Harmonics - how many hum harmonics to remove; 1 removes only the base hum
+  Notch sharpness (Q) - higher is narrower
+  Notch depth (dB) - how much hum is removed
+  Listen to the removed hum - hear only what is taken out [choices: Off, On]
+
+Tips:
+  - Choose the Mains frequency for your country. In many countries it is 50 Hz, in others
+    60 Hz.
+  - Raise Harmonics if the buzz has a harsh edge.
+  - Turn on Listen to the removed hum to confirm you are removing hum and not voice.
+
+Presets (12):
+  - 50 Hz - Standard
+  - 50 Hz - Gentle
+  - 50 Hz - Strong
+  - 50 Hz - Heavy Buzz Wide
+  - 50 Hz - Base Hum Only Narrow
+  - 60 Hz - Standard
+  - 60 Hz - Gentle
+  - 60 Hz - Strong
+  - 60 Hz - Heavy Buzz Wide
+  - 60 Hz - Base Hum Only Narrow
+  - Custom Frequency - Single Tone
+  - Custom Frequency - With Harmonics
+  - Custom
+
+6.10  ACCESSIBLE HISS REDUCER
+File: Accessible_HissReducer.jsfx
+
+What it does: Lowers the high-frequency hiss that is heard between words and phrases,
+while leaving speech and singing alone.
+
+When to use it: Use it to reduce high-frequency hiss between words and phrases. It works
+best when the hiss is steady and quiet.
+
+Sliders (in order):
+  Preset - choose a ready-made setting, then adjust.
+  Hiss band from (Hz) - sound above this is checked for hiss
+  Threshold (dB) - when the high band is quieter than this it is reduced
+  Maximum reduction (dB)
+  Release (ms) - how slowly the hiss comes back after speech
+  Listen to the removed hiss - hear only what is taken out [choices: Off, On]
+  Reduction readout (dB) - display only
+  Learn hiss - turn On while only hiss plays, wait, turn Off [choices: Off, Learning - play only the hiss]
+
+Tips:
+  - Easy setup: turn Learn hiss On while only the hiss plays (no voice), wait 3 to 5 seconds,
+    then turn it Off. The Threshold is set for you, a little above the hiss.
+  - Or set Threshold just above the hiss level by hand. Watch the Reduction readout. It
+    should move between words and stay near zero while speaking.
+  - The reduction fades in gently around the threshold (soft knee), and the detector is
+    steady, so the background does not "breathe".
+  - Turn on Listen to the removed hiss to check that you are not removing voice sparkle.
+  - Combine with the Noise Gate for very noisy recordings.
+
+Presets (15):
+  - Light Hiss
+  - Medium Hiss
+  - Strong Hiss
+  - Narration - Quiet Room Hiss
+  - Podcast - Fan Hiss
+  - Old Recording Cleanup
+  - Tape Hiss
+  - Preserve Air - Gentle
+  - Between Words - Aggressive
+  - Microphone Self-Noise
+  - Vocal - Subtle
+  - Heavy Cleanup
+  - Phone Recording
+  - Laptop Microphone
+  - Natural - Very Gentle
+  - Custom
+
+6.11  ACCESSIBLE LIMITER
+File: Accessible_Limiter.jsfx
+
+What it does: A safety limiter for the end of your chain. It stops the sound from going
+above the ceiling so it never clips.
+
+When to use it: Use it last in your chain. It stops peaks from going above the ceiling, so
+the sound never clips.
+
+Sliders (in order):
+  Preset - choose a ready-made setting, then adjust.
+  Ceiling (dB) - output never goes above this
+  Input gain (dB) - pushes the sound louder into the limiter
+  Release (ms) - how fast the volume recovers
+  Gain reduction readout (dB) - display only
+
+Tips:
+  - Ceiling of -1 dB is a safe value for most releases.
+  - Input gain makes everything louder before limiting. Watch the Gain reduction readout.
+    Over 6 dB of limiting can sound squashed.
+  - Plugin delay compensation is automatic.
+
+Presets (14):
+  - Safety - Ceiling -1 dB
+  - Safety - Ceiling -3 dB
+  - Vocal Safety
+  - Speech Safety
+  - Podcast - Loudness Boost
+  - Narration - Audiobook Peak -3 dB
+  - Streaming Safe
+  - Broadcast Standard
+  - Gentle Master - Boost 3 dB
+  - Loud Master - Boost 6 dB
+  - Very Loud - Boost 9 dB
+  - Fast and Transparent
+  - Smooth and Slow
+  - Drum Bus Catch
+  - Custom
+
+6.12  ACCESSIBLE TRANSIENT SHAPER
+File: Accessible_TransientShaper.jsfx
+
+What it does: Changes the punch at the start of sounds (attack) and the tail that follows
+(sustain). For voices it can add crisp consonants, soften harsh starts, or reduce room
+echo.
+
+When to use it: Use it to control the punch at the start of sounds (attack) and the tail
+after it (sustain). On voices it brings out or softens consonants and reduces room echo.
+
+Sliders (in order):
+  Preset - choose a ready-made setting, then adjust.
+  Attack gain (dB) - positive adds punch, negative softens starts
+  Sustain gain (dB) - positive lengthens the tail, negative tightens it
+  Sensitivity range (dB) - lower reacts to smaller starts
+  Output gain (dB)
+  Largest change readout (dB) - display only
+
+Tips:
+  - Crisper speech: Attack +3 to +5 dB. Softer, smoother voice: Attack -3 to -5 dB.
+  - Room echo on speech: lower Sustain by 4 to 8 dB.
+  - Sustain also changes the level of quiet noise between phrases, so avoid large sustain
+    boosts on noisy recordings.
+  - The Largest change readout shows how much the plugin is changing the sound.
+
+Presets (20):
+  - Neutral - No Change
+  - Vocal - Add Presence
+  - Vocal - Soften Harsh Starts
+  - Vocal - Soften Plosive Pops
+  - Narration - Crisp Consonants
+  - Narration - Smooth and Calm
+  - Podcast - Clear and Present
+  - Speech - Reduce Room Echo
+  - Drums - Punchy
+  - Drums - Snappy
+  - Drums - More Room Sustain
+  - Drums - Tighten Up
+  - Guitar or Sitar - Pluck Emphasis
+  - Guitar or Sitar - Longer Sustain
+  - Piano - Soft Hammers
+  - Piano - Bright Attack
+  - Tabla or Percussion - Crisp
+  - Bass - Clearer Notes
+  - Reduce Reverb Tail
+  - Soften Mouth Clicks
+  - Custom
+
+6.13  ACCESSIBLE AUTO LEVELER (VOICE RIDER)
+File: Accessible_AutoLeveler.jsfx
+
+What it does: Slowly turns the volume up when a speaker is quiet and down when they are
+loud, like an engineer riding the fader. Great for narration, podcasts and interviews.
+
+When to use it: Use it on narration, podcasts, lectures and interviews where some speakers
+or phrases are much quieter than others. It rides the volume slowly and smoothly.
+
+Sliders (in order):
+  Preset - choose a ready-made setting, then adjust.
+  Target level (dB) - the loudness it aims for
+  Maximum boost (dB) - most it will turn up
+  Maximum cut (dB) - most it will turn down
+  Response time (ms) - higher is slower and smoother
+  Hold below (dB) - holds the gain when quieter than this; stops it boosting silence and noise
+  Gain change readout (dB) - display only
+
+Tips:
+  - The Current gain change readout shows how many dB it is turning up or down.
+  - It holds its gain during silence (below the Hold level) so it never boosts room noise.
+  - It works slowly on purpose. Follow it with a Compressor and a Limiter to catch fast
+    peaks.
+
+Presets (13):
+  - Voice - Gentle
+  - Voice - Medium
+  - Voice - Strong Even
+  - Narration - Audiobook Smooth
+  - Narration - Even Phrases
+  - Podcast - Single Speaker
+  - Podcast - Multiple Speakers
+  - Interview - Quiet and Loud Guests
+  - Lecture - Distance Changes
+  - Presentation - Fast Leveler
+  - Singing - Very Gentle
+  - Quiet Recording Lift
+  - Loud Recording Tame
+  - Custom
+
+6.14  ACCESSIBLE PLOSIVE TAMER (POP REDUCER)
+File: Accessible_PlosiveTamer.jsfx
+
+What it does: Softens the low thump of P and B sounds and small wind bursts, but only at
+the moment they happen, so the normal depth of the voice stays.
+
+When to use it: Use it on close-mic voices to soften the low thump of P and B sounds, and
+short wind bursts.
+
+Sliders (in order):
+  Preset - choose a ready-made setting, then adjust.
+  Pop frequency (Hz) - bursts below this are controlled
+  Threshold (dB) - bass louder than this is reduced
+  Strength (ratio) - higher reduces more
+  Maximum reduction (dB)
+  Release (ms) - how fast the bass returns
+  Listen to the removed pops - hear only what is taken out [choices: Off, On]
+  Reduction readout (dB) - display only
+
+Tips:
+  - Turn on Listen to the removed pops to hear what is taken out. You should hear thumps,
+    not the voice.
+  - If the voice sounds thin, raise the Threshold so only the strongest pops are reduced.
+  - Male voices usually need a lower Pop frequency than female voices.
+
+Presets (11):
+  - Vocal - Light Pop Control
+  - Vocal - Medium Pop Control
+  - Vocal - Strong Pop Control
+  - Podcast - Close Mic
+  - Narration - Close Mic
+  - Male Deep Voice
+  - Female Voice
+  - Singing - Gentle
+  - Wind Gust Reduction
+  - Mic Handling Thump
+  - Extreme Pops Rescue
+  - Custom
+
+6.15  ACCESSIBLE BREATH REDUCER
+File: Accessible_BreathReducer.jsfx
+
+What it does: Turns down quiet, airy breath sounds between words and phrases. It only acts
+on quiet, noisy, high-pitched sounds, so spoken words are left alone. Use gently.
+
+When to use it: Use it to turn down quiet breaths between words and phrases. It only acts
+on quiet, airy, high-pitched sounds.
+
+Sliders (in order):
+  Preset - choose a ready-made setting, then adjust.
+  Breath ceiling (dB) - sounds louder than this are never touched
+  Sensitivity (percent) - higher catches more breath-like sounds
+  Airy sound from (Hz) - where the breath band starts
+  Reduction amount (dB)
+  Listen to the removed breaths - hear only what is taken out [choices: Off, On]
+  Reduction readout (dB) - display only
+
+Tips:
+  - Do not remove breaths completely. Natural speech sounds odd without them. 6 to 12 dB
+    of reduction is plenty.
+  - Turn on Listen to the removed breaths to check that only breaths are being found.
+  - If soft consonants such as F or S are dipping, lower the Sensitivity or lower the
+    Breath ceiling.
+
+Presets (9):
+  - Natural - Light Breath Reduction
+  - Medium Breath Reduction
+  - Strong Breath Reduction
+  - Narration - Subtle
+  - Audiobook - Quiet Breaths
+  - Podcast - Standard
+  - Close Mic Heavy Breathing
+  - Singing - Very Gentle
+  - Aggressive Cleanup
+  - Custom
+
+6.16  ACCESSIBLE VOICE CLARITY (PRESENCE AND AIR)
+File: Accessible_VoiceClarity.jsfx
+
+What it does: Adds presence and sparkle so a dull or distant voice sounds clearer and
+closer. It adds a little gentle harmonic content on top of the original sound.
+
+When to use it: Use it to make a dull, distant, or phone-quality voice sound clearer and
+closer by adding presence and air.
+
+Sliders (in order):
+  Preset - choose a ready-made setting, then adjust.
+  Presence frequency (Hz) - where clarity is added
+  Presence amount (percent)
+  Air frequency (Hz) - where sparkle is added
+  Air amount (percent)
+  Character - Soft is smooth, Bright is more forward [choices: Soft, Bright]
+  Output gain (dB)
+
+Tips:
+  - Start low. Presence 20 to 40 percent is usually enough.
+  - Choose Soft for a smooth result. Choose Bright for a more forward result.
+  - If S sounds become harsh, place a De-esser after this plugin.
+
+Presets (14):
+  - Vocal - Gentle Presence
+  - Vocal - Clear and Forward
+  - Vocal - Airy Shine
+  - Vocal - Radio Presence
+  - Narration - Crisp Clarity
+  - Narration - Audiobook Subtle
+  - Podcast - Intelligibility
+  - Dull Recording Rescue
+  - Phone Recording Enhance
+  - Subtle Sparkle
+  - Acoustic Guitar Shine
+  - Sitar Sparkle
+  - Flute or Violin Air
+  - Strong Enhance
+  - Custom
+
+6.17  ACCESSIBLE WARMTH SATURATOR
+File: Accessible_WarmthSaturator.jsfx
+
+What it does: Adds gentle analog-style warmth and thickness by softly rounding off the
+peaks. Good for thin voices, dull instruments, and glue on a mix.
+
+When to use it: Use it to add warmth, thickness and a gentle analog feel. It slightly
+rounds the peaks of the sound.
+
+Sliders (in order):
+  Preset - choose a ready-made setting, then adjust.
+  Type [choices: Soft tube, Tape, Warm even harmonics]
+  Drive (dB) - more is warmer and dirtier
+  Tone (Hz) - high cut on the warmth, lower is darker
+  Mix (percent) - 100 is fully saturated
+  Output trim (dB)
+
+Tips:
+  - Type: Soft tube is smooth, Tape is rounded and glued, Warm even harmonics sounds rich
+    like a tube amp.
+  - Use Mix to blend the warmth in. Start around 30 to 50 percent.
+  - Lower Tone (Hz) to keep the added warmth away from harsh high frequencies.
+
+Presets (15):
+  - Subtle Warmth
+  - Vocal - Gentle Warmth
+  - Vocal - Tape Glow
+  - Vocal - Tube Presence
+  - Narration - Slight Warmth
+  - Podcast - Rich Voice
+  - Drums - Tape Punch
+  - Drums - Crunch
+  - Guitar - Warm Break-up
+  - Sitar - Rich Overtones
+  - Bass - Thickener
+  - Piano - Soft Warmth
+  - Mix - Tape Glue
+  - Heavy Saturation
+  - Lo-Fi Dirty
+  - Custom
+
+6.18  ACCESSIBLE LOOP AND CHORD BUILDER (MIDI) - DRUM AND CHORD PATTERNS
+Files: Accessible_LoopChordBuilder.jsfx, Accessible_LoopChordBuilder_TimeSignature_Sync.lua and PATTERN_LIST.txt
+
+What it does: Plays drum patterns and chord patterns for you. There are two lists: Drums (3086 patterns) and
+Chords (2613 patterns). Every name starts with the time signature, then the tala or grouping, then the style:
+  "4/4 - Rock", "8/4 Keherwa - Theka", "16/4 Teentaal / Tilwada - Theka fast", "7/8 3+2+2 - Rock",
+  "6/8 Dadra - Garba", "10/4 Jhaptal - Tala claps", "3/4 - Arp up", "8/4 Keherwa - Strum DDU".
+The lists are in time signature order, so first find your tala, then step through the styles.
+PATTERN_LIST.txt has both lists with their numbers (you can type the number into the slider).
+
+Drum styles (43): Pulse, Rock, Rock push, Pop, Disco, Funk, Hip-hop, Trap, Reggae, Shuffle, Blues, Jazz, Half time,
+  Fast hats, Open hats, Tresillo, Clave, Bossa, Ballad, Breakbeat, Dance, Samba, Reggaeton, Afrobeat, Country, Metal,
+  Lo-fi, Theka, Theka fast, Dholak, Bhangra, Dhol tasha, Garba, Bhajan, Qawwali, Tala claps, Tisra nadai,
+  Chatusra nadai, Khanda nadai, Misra nadai, Mridangam, Sparse, Percussion.
+Chord styles (37): Pad, Pad groups, Harmonium, Block, Oom-pah, Pulse, Pump, Skank, Arp up, Arp down, Arp up-down,
+  Arp 1-5-8, Arp fast, Arp fast up-down, Arp triplet, Alberti, Alberti fast, Rolling, Strum, Strum DDU, Folk strum,
+  Tanpura, Veena, Root-fifth, Gospel, Funk stabs, Ballad arp, Piano ballad, Bossa, Charleston, Tresillo, Reggaeton,
+  Sync pop, Sparkle, Pedal, Bass only, Octave bass.
+
+WHERE TO PUT IT: on a track with your drum plugin (drums play on MIDI channel 10 with GM notes) or a GM sound
+plugin that plays drums on channel 10 and chords on channel 1. Put it in the Input FX chain if you want REAPER to
+record the pattern notes. Arm the track for MIDI input.
+Drums and chords on two different sound plugins: use two tracks, each with its own copy of this plugin -
+Drums only on the drum track, Chords only on the piano track. Both follow REAPER's grid, so they stay together.
+
+QUICK START
+  1. Drums: choose a pattern (default "4/4 - Rock"). Chords: Off, or choose a pattern.
+  2. Play or record in REAPER.
+  3. Press any key: the pattern starts at once, in time with REAPER's grid.
+  4. Chords: hold one key for a major chord. Add the minor third for minor (C and E flat = C minor),
+     add the seventh for a seventh chord (C and B flat = C7). The chord changes as soon as you play a new one.
+     Letting go of the keys keeps the chord playing.
+  5. Stop REAPER to stop.
+
+SETTINGS (in order)
+  Drums - the drum pattern list (Off = no drums). The drums decide the time signature.
+  Chords - the chord pattern list (Off = no chords). With drums, the chord style follows the drum time signature.
+  Start [On key, With play] - On key (default): the pattern starts when you press a key. With play: it starts
+    with REAPER.
+  Fill [Off, Every 2, Every 4, Every 8] - a drum fill at the end of every 2, 4 or 8 cycles, with a crash after it.
+  Feel [Soft, Normal, Strong] - how hard the pattern plays.
+  Swing [0 to 100] - 0 straight, 100 full triplet swing (patterns with 2 or 4 steps per beat).
+  Humanize [0 to 100] - small changes of timing and loudness, so it sounds played by a person (default 20).
+  Split key [0 to 127] - 0 = off. Keys from this note up play normally (for example 60: left hand chords,
+    right hand melody).
+  Drum sounds [GM kit, My sounds] - GM kit: kick 36, snare 38, hi-hat 42, open hat 46, clap 39, crash 49.
+  Learn sound [Off, Kick or bayan, Snare or dayan, Hi-hat, Open hat, Clap, Crash] - if a drum sound is wrong:
+    choose the sound here, then press the key that plays the right sound on your drum or tabla plugin.
+    You hear it, Drum sounds switches to My sounds, and Learn sound goes back to Off. Do it for each wrong sound.
+  Chord now (display only) - the chord that is playing, for example "C", "A minor", "G 7".
+
+GOOD TO KNOW
+  - The crash on the first beat plays when the pattern starts and after a fill, not in every cycle.
+  - When REAPER is stopped, the keys play normally.
+  - The Tabla style names: Theka = Dha (kick / bayan) and Ta (snare / dayan) with khali; Theka fast adds Tirakita.
+
+PROJECT TIME SIGNATURE
+  A JSFX plugin cannot change REAPER's time signature by itself. The script does it:
+    1. Actions > Show action list > New action > Load ReaScript, choose Accessible_LoopChordBuilder_TimeSignature_Sync.lua.
+       Do this once.
+    2. Run the action to start it. Run it again to stop it. OSARA speaks a short message when the time signature changes.
+  It reads the time signature from the start of the Drums name (or the Chords name when Drums is Off).
+
+KANNADA QUICK START / ಕನ್ನಡ ಸಂಕ್ಷಿಪ್ತ ಮಾರ್ಗದರ್ಶಿ
+  1. Drums ಪಟ್ಟಿಯಲ್ಲಿ ಪ್ಯಾಟರ್ನ್ ಆರಿಸಿ (ಉದಾ: "8/4 Keherwa - Theka"). ಹೆಸರಿನ ಮೊದಲಲ್ಲೇ ಟೈಮ್ ಸಿಗ್ನೇಚರ್ ಇದೆ.
+  2. ಕೋರ್ಡ್ ಬೇಕಾದರೆ Chords ಪಟ್ಟಿಯಲ್ಲಿ ಆರಿಸಿ (ಉದಾ: "8/4 Keherwa - Strum DDU").
+  3. REAPER ನಲ್ಲಿ Play ಅಥವಾ Record ಒತ್ತಿ, ಯಾವುದಾದರೂ ಕೀ ಒತ್ತಿ - ಪ್ಯಾಟರ್ನ್ ತಕ್ಷಣ ಶುರುವಾಗುತ್ತದೆ.
+  4. ಕೋರ್ಡ್: ಒಂದು ಕೀ = ಮೇಜರ್. ಮೈನರ್‌ಗೆ ಮೈನರ್ ಥರ್ಡ್ ಸೇರಿಸಿ (C ಮತ್ತು E flat = C minor). ಹೊಸ ಕೋರ್ಡ್ ನುಡಿಸಿದ ತಕ್ಷಣ ಬದಲಾಗುತ್ತದೆ.
+  5. ಡ್ರಮ್ ಸೌಂಡ್ ತಪ್ಪಾದರೆ: Learn sound ನಲ್ಲಿ ಆ ಸೌಂಡ್ ಆರಿಸಿ, ನಿಮ್ಮ ಡ್ರಮ್/ತಬಲಾ ಪ್ಲಗಿನ್‌ನಲ್ಲಿ ಸರಿಯಾದ ಸೌಂಡ್ ಬರುವ ಕೀ ಒತ್ತಿ.
+  6. Fill, Feel, Swing, Humanize ಗಳಿಂದ ಸಹಜತೆ ಹೆಚ್ಚಿಸಿ. REAPER ನಿಲ್ಲಿಸಿದರೆ ಪ್ಯಾಟರ್ನ್ ನಿಲ್ಲುತ್ತದೆ.
+  7. ಟೈಮ್ ಸಿಗ್ನೇಚರ್ ತಾನಾಗಿ ಬದಲಾಗಲು Accessible_LoopChordBuilder_TimeSignature_Sync.lua ಸ್ಕ್ರಿಪ್ಟ್ ಅನ್ನು ಒಮ್ಮೆ ಲೋಡ್ ಮಾಡಿ, ರನ್ ಮಾಡಿ.
+
+6.19  ACCESSIBLE SWARMANDAL ARPEGGIATOR (MIDI)
+File: Accessible_SwarmandalArp.jsfx
+
+What it does: A MIDI effect with three modes. Put it before your virtual instrument and hold keys on your MIDI keyboard.
+  Arpeggiator: plays the held keys one by one in a cycle.
+  Swarmandal: press one key and the chosen raga or scale is played upwards from that key over 1 to 3 octaves.
+  Sequencer: repeats the latest held key on every step.
+
+Sliders (in order):
+  Mode [choices: Arpeggiator, Swarmandal, Sequencer (repeat held key)]
+  Jathi (steps per beat) [choices: 3, 4, 5, 7, 9] - used by all modes
+  Speed - Eighth speed to 8x speed (Arpeggiator and Sequencer)
+  Tempo - Project tempo or Own BPM (Arpeggiator and Sequencer)
+  Own BPM - the tempo used when Tempo is Own BPM
+  Gate (percent) - how long each note sounds, in percent of a step
+  Velocity (percent) - scales the velocity of your keys
+  Transpose (semitones) - moves every played note up or down
+  Arp direction [Up, Down, Up-Down, Random]
+  Arp cycle (steps) - cycle length, 0 = as many steps as held notes
+  Arp fill - how a longer cycle is filled [Wrap - C D E C, Bounce - C D E D, Hold last - C D E E, Random fill]
+  Arp octaves [1, 2 or 3 octaves]
+  Arp latch - On keeps the notes playing after you let go of the keys
+  Arp accent - extra velocity on the first step of every cycle
+  Raga [Bilawal, Kalyan, Khamaj, Bhairav, Poorvi, Marwa, Kafi, Asavari, Bhairavi, Todi, Custom]
+  Swarmandal octaves [1, 2 or 3 octaves]
+  Swarmandal direction [Up, Down, Up-Down, Random]
+  Swarmandal tempo - Project tempo or Own BPM
+  Swarmandal BPM - the tempo used when Swarmandal tempo is Own BPM
+  Swarmandal speed - Eighth speed to 8x speed
+  Custom note 1 to Custom note 8 - the notes used when Raga is Custom (note 8 is the upper Sa)
+
+Tips:
+  - Arpeggiator cycle length 4 with C D E held gives C D E C. Change "Arp fill" to get C D E D, C D E E or C D E random.
+  - Latch keeps the notes playing after you let go of the keys.
+  - Swarmandal has its own tempo, so it can run at its own speed whatever the project tempo is.
+
+6.20  ACCESSIBLE RAGA AUTOTUNE (PITCH CORRECTION)
+File: Accessible_RagaAutoTune.jsfx
+
+What it does: Corrects the pitch of a solo voice or instrument so it fits a raga or scale. It keeps natural
+gamakas and meend (glides) if you want. It works on one voice or one instrument at a time. Insert it on a vocal track.
+
+Start here: choose the Preset first (101 choices: Manual, 63 Indian presets, 31 Western scale presets and 6 Auto styles).
+Then set Sa (root note) to the tonic of your song. Then fine tune.
+
+Sliders (in order):
+  Preset - pick this first.
+  Key:
+    Sa (root note), Sa fine tune (cents), Reference A4 (Hz)
+    Tuning [Equal Temperament, Just Intonation (Shruti)]
+  Feel:
+    Strength (percent) - how strongly the pitch is corrected
+    Retune speed (ms) - low is fast and robotic
+    Tolerance (cents) - no change inside this distance from the note
+    Keep gamaka (percent) - keeps your natural pitch movement
+    Hysteresis (cents) - how far you must move before it changes to another note
+    Meend protection [Off, On] - glides are not corrected
+    Meend speed (semitones per second) - faster movement than this counts as a meend
+  Notes - twelve On/Off switches, which notes of the scale are allowed:
+    Note Sa (S), Note komal Re (r), Note Re (R), Note komal Ga (g), Note Ga (G), Note Ma (m), Note tivra Ma (M),
+    Note Pa (P), Note komal Dha (d), Note Dha (D), Note komal Ni (n), Note Ni (N)
+  Voice:
+    Vocal range [Wide, Low Voice, Mid or Female, Custom Range]
+    Lowest pitch (Hz) and Highest pitch (Hz) - used when Vocal range is Custom Range
+    Detect sensitivity (percent), Noise gate (dB), Formant preserve (percent)
+    Throat length - plus is shorter, minus is longer
+  Vibrato:
+    Vibrato [Off, Light (Khayal), Andolan (Slow Swing), Kampita (Shake), Custom]
+    Vibrato rate (Hz) and Vibrato depth (cents) - used when Vibrato is Custom
+    Vibrato delay (ms), Vibrato fade-in (ms), Vibrato variation (percent)
+  Tempo:
+    Tempo sync [Off, Vibrato Rate, Retune Speed, Both]
+    Laya [Vilambit, Madhya, Drut, Ati-Drut]
+    Tala [Teentaal, Jhaptaal, Ektaal, Rupak, Dadra, Keherwa, Adi, Khanda Chapu]
+    Vibrato cycles per matra, Retune time (matra)
+  MIDI:
+    MIDI mode [Off, Follow Held MIDI Notes (Snap), Learn Scale from MIDI Notes, Melody (Voice Follows MIDI Keys)]
+    Clear MIDI notes - choose CLEAR to forget the learned notes
+  Melody (used in MIDI mode Melody):
+    Melody octave [Exact Note, Nearest Octave]
+    No key held [Hold Last Note, No Correction]
+    Melody transpose (semitones), Glide time (ms), Pitch bend range (semitones)
+    Correction style [Natural, Full Auto]
+  Output:
+    Mix (percent), Output gain (dB), Bypass
+
+Tips:
+  - Presets whose name contains "Robot" or "Hard Tune" give the hard, robotic effect on purpose. For a natural sound choose a Khayal, Alap, Polish or Transparent preset.
+  - "Retune speed": low values are fast and robotic.
+  - Set the Vocal range to match the singer if the pitch detection jumps to a wrong octave.
+  - MIDI Learn: set MIDI mode to "Learn Scale from MIDI Notes", play the notes of your scale, then switch to "Follow Held MIDI Notes".
+  - MIDI Melody mode: the voice is re-pitched to the keys you play. "Natural" keeps your gamakas, "Full Auto" follows the keys fully.
+  - This plugin works on one voice or one instrument at a time (mono).
+  - It also draws a small picture. You do not need it, all controls are normal sliders.
+
+7. SUGGESTED CHAINS
+--------------------------------------------------
+Vocal (singing):
+  Filter (low cut) > Hum Remover (if needed) > Noise Gate > Plosive Tamer > De-esser > Compressor > EQ > Voice Clarity or Warmth Saturator > Limiter
+  Send to: Delay and Reverb (use the Mix on the plugin or a send track).
+
+Narration and audiobooks:
+  Filter (Narration - Rumble Cut) > Hum Remover (if needed) > Hiss Reducer > Noise Gate (Narration presets) > Plosive Tamer > Breath Reducer > De-esser (Narration - Gentle) > Auto Leveler > Compressor (Narration presets) > EQ (Narration presets) > Voice Clarity (Narration presets) > Limiter (Narration - Audiobook Peak -3 dB)
+  Add only a very small amount of Reverb (Narration presets), or none.
+
+Podcast or interview:
+  Filter > Noise Gate > Plosive Tamer > De-esser > Auto Leveler (Podcast presets) > Compressor (Podcast presets) > EQ (Podcast presets) > Limiter (Podcast - Loudness Boost)
+
+Instruments (guitar, sitar, piano, tabla):
+  Noise Gate (if noisy) > Compressor (instrument preset) > EQ (instrument preset) > Transient Shaper > Warmth Saturator > Reverb (instrument preset)
+
+Recording a drum or chord loop (MIDI):
+  Input FX: Accessible Loop and Chord Builder  >  normal FX: your drum plugin, sampler or synth  >  Limiter
+  Add the Time Signature script if you want REAPER's time signature to follow the chosen pattern.
+
+Tuning a vocal to a raga:
+  Filter > Noise Gate > Raga AutoTune (choose the raga preset and your Sa) > De-esser > Compressor > EQ > Limiter
+
+General advice: fix problems first (noise, hum, pops), then even out the level, then shape the tone, then add effects such as reverb, and finish with the Limiter.
+
+8. TROUBLESHOOTING
+--------------------------------------------------
+- A plugin does not appear in the list: check it is inside REAPER's Effects folder, then restart REAPER.
+- Loop and Chord Builder plays nothing: REAPER must be playing or recording, a Drums or Chords pattern must be chosen, and with Start = On key you must press a key (below the Split key, if one is set).
+- Loop and Chord Builder plays wrong drum sounds: your drum plugin does not use GM notes. Use Learn sound for each wrong sound (section 6.18).
+- Loop and Chord Builder drums and chords come from the same sound: drums are on MIDI channel 10, chords on the channel you play. Use a GM plugin that plays channel 10 as drums, or two tracks (Drums on one, Chords on the other).
+- Loop and Chord Builder records nothing: to record the pattern notes, put it in the Input FX chain of the armed track.
+- Loop and Chord Builder makes strange drum sounds when Chords is on: on a track with only a drum kit (for example sforzando with a drum SFZ), the chord notes also play drum samples. Set Chords to Off on a drum track, and put chords on a second track with a piano or keyboard sound.
+- Loop and Chord Builder is too loud or clips: many drum kits are loud. Choose Feel Soft, or lower the track volume by 3 to 6 dB, or put the Accessible Limiter after the drum plugin.
+- One learned drum sound is too quiet or not heard: some kit keys are quiet or empty. Use Learn sound again with another key.
+- Loop and Chord Builder time signature does not change: start the script Accessible_LoopChordBuilder_TimeSignature_Sync.lua (section 6.18).
+- REAPER shows an error or "failed to compile": note the plugin name and the line number it shows and report it.
+- Sound is too quiet or too loud after a plugin: look for Makeup gain, Output gain or Output trim.
+- Sound is cut off or has gaps (Noise Gate): lower the Threshold, raise Hold and Release, or reduce Range.
+- Voice sounds thin (Plosive Tamer, EQ, Filter): raise the Plosive Threshold, lower the low cut frequency.
+- Voice sounds dull (Hiss Reducer, De-esser, Breath Reducer): lower the amount, or check with the Listen switch what is being removed.
+- Reverb or Delay is too loud: lower the Mix. The Reverb also has an Output trim slider.
+- Plugins with lookahead (Noise Gate, Limiter, Breath Reducer) delay the sound by a few milliseconds. REAPER compensates for this automatically.
+- Every Preset list changes sliders only when you choose a preset. Moving a slider yourself never changes the preset list.
+
+9. SHORT GLOSSARY
+--------------------------------------------------
+dB (decibel): unit of loudness. +6 dB is roughly twice as loud in signal level. -6 dB is half.
+Hz / kHz: frequency. Low numbers are bass, high numbers are treble. 1 kHz is 1000 Hz.
+ms (millisecond): one thousandth of a second.
+Threshold: the level where a plugin starts to act.
+Ratio: how strongly a compressor reduces sound above the threshold. 4 to 1 means that 4 dB over becomes 1 dB over.
+Attack: how fast an effect reacts. Release: how fast it lets go.
+Mix: how much of the effect is blended with the original sound.
+High-pass: lets high frequencies through and removes low ones. Low-pass: the opposite.
+Sibilance: sharp S and SH sounds. Plosive: the burst of air on P and B sounds.
+Mono / stereo: one channel or two channels (left and right).
+Matra: one beat of a tala. Tala: a rhythm cycle with a fixed number of matras. Theka: the basic pattern of a tala. Sam: the first beat of the cycle.
+Vibhag: a group of matras inside a tala, for example 3+2+2 in Rupak. Laghu, drutam, anudrutam: Carnatic units of 4 (or more), 2 and 1 counts.
+Cycle: the number of beats after which the loop starts again (for example 16 for Teentaal).
+Grouping: how a tala cycle is divided, for example 3+2+2. Pattern names show the tala name, or the grouping when there is no tala name.
+Arpeggio: the notes of a chord played one after another. Strum: the notes of a chord played quickly one after another, like a guitar.
+Fill: a short drum break at the end of a cycle. GM (General MIDI): the common list of drum notes (kick 36, snare 38, hi-hat 42).
+Quantize: move notes exactly onto a grid. Input FX: the effect chain that works before REAPER records.

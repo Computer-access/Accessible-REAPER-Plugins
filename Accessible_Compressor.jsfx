@@ -1,0 +1,293 @@
+desc:Accessible Compressor
+tags:accessible dynamics compressor
+author:Accessible JS Plugins
+version:5.1
+
+slider1:0<0,24,1{Vocal - Natural,Vocal - Gentle Smooth,Vocal - Tight Pop,Vocal - Loud Radio,Vocal - Parallel Thickness,Vocal - Classical Singing Gentle,Vocal - Rap Controlled,Drums - Punchy,Drums - Tight Snappy,Drums - Parallel Smash,Tabla or Mridangam - Even,Speech - Natural,Speech - Strong Clarity,Podcast - Standard,Podcast - Heavy Broadcast,Narration - Audiobook Smooth,Narration - Even Phrases,Guitar or Sitar - Gentle,Guitar or Sitar - Long Sustain,Bass Guitar - Even,Piano - Natural,Piano - Even Out,Flute or Violin - Smooth,Mix Bus - Gentle Glue,Custom}>Preset
+slider2:-18<-60,0,0.5>Threshold (dB)
+slider3:3<1,20,0.1>Ratio (to 1)
+slider4:8<0.1,200,0.1:log>Attack (ms)
+slider5:120<5,2000,1:log>Release (ms)
+slider6:6<0,24,0.5>Knee (dB)
+slider7:2<-12,24,0.5>Makeup gain (dB)
+slider8:0<0,1,1{Off,On}>Auto makeup
+slider9:100<0,100,1>Mix (percent)
+slider10:80<20,500,1:log>Detector low cut (Hz)
+slider11:1<0,1,1{Peak,RMS}>Detector type
+slider12:0<0,40,0.1>Gain reduction readout (dB)
+
+@init
+ext_noinit = 1;
+prs = 4000000;
+prs[0] = -18;
+prs[1] = 3;
+prs[2] = 8;
+prs[3] = 120;
+prs[4] = 6;
+prs[5] = 2;
+prs[6] = 100;
+prs[7] = 1;
+prs[8] = -20;
+prs[9] = 2;
+prs[10] = 15;
+prs[11] = 200;
+prs[12] = 12;
+prs[13] = 1;
+prs[14] = 100;
+prs[15] = 1;
+prs[16] = -22;
+prs[17] = 4;
+prs[18] = 5;
+prs[19] = 90;
+prs[20] = 6;
+prs[21] = 4;
+prs[22] = 100;
+prs[23] = 1;
+prs[24] = -26;
+prs[25] = 6;
+prs[26] = 3;
+prs[27] = 80;
+prs[28] = 4;
+prs[29] = 6;
+prs[30] = 100;
+prs[31] = 1;
+prs[32] = -30;
+prs[33] = 8;
+prs[34] = 5;
+prs[35] = 100;
+prs[36] = 6;
+prs[37] = 4;
+prs[38] = 50;
+prs[39] = 1;
+prs[40] = -22;
+prs[41] = 2;
+prs[42] = 20;
+prs[43] = 250;
+prs[44] = 12;
+prs[45] = 1;
+prs[46] = 100;
+prs[47] = 1;
+prs[48] = -24;
+prs[49] = 5;
+prs[50] = 4;
+prs[51] = 70;
+prs[52] = 4;
+prs[53] = 5;
+prs[54] = 100;
+prs[55] = 1;
+prs[56] = -14;
+prs[57] = 4;
+prs[58] = 20;
+prs[59] = 80;
+prs[60] = 3;
+prs[61] = 2;
+prs[62] = 100;
+prs[63] = 0;
+prs[64] = -16;
+prs[65] = 5;
+prs[66] = 10;
+prs[67] = 60;
+prs[68] = 3;
+prs[69] = 3;
+prs[70] = 100;
+prs[71] = 0;
+prs[72] = -30;
+prs[73] = 10;
+prs[74] = 3;
+prs[75] = 80;
+prs[76] = 2;
+prs[77] = 6;
+prs[78] = 40;
+prs[79] = 0;
+prs[80] = -18;
+prs[81] = 3;
+prs[82] = 15;
+prs[83] = 100;
+prs[84] = 4;
+prs[85] = 2;
+prs[86] = 100;
+prs[87] = 0;
+prs[88] = -22;
+prs[89] = 3.5;
+prs[90] = 5;
+prs[91] = 150;
+prs[92] = 8;
+prs[93] = 3;
+prs[94] = 100;
+prs[95] = 1;
+prs[96] = -26;
+prs[97] = 5;
+prs[98] = 4;
+prs[99] = 130;
+prs[100] = 6;
+prs[101] = 5;
+prs[102] = 100;
+prs[103] = 1;
+prs[104] = -24;
+prs[105] = 4;
+prs[106] = 4;
+prs[107] = 200;
+prs[108] = 8;
+prs[109] = 4;
+prs[110] = 100;
+prs[111] = 1;
+prs[112] = -28;
+prs[113] = 6;
+prs[114] = 3;
+prs[115] = 150;
+prs[116] = 6;
+prs[117] = 6;
+prs[118] = 100;
+prs[119] = 1;
+prs[120] = -22;
+prs[121] = 2.5;
+prs[122] = 10;
+prs[123] = 250;
+prs[124] = 10;
+prs[125] = 3;
+prs[126] = 100;
+prs[127] = 1;
+prs[128] = -24;
+prs[129] = 3;
+prs[130] = 8;
+prs[131] = 200;
+prs[132] = 10;
+prs[133] = 3;
+prs[134] = 100;
+prs[135] = 1;
+prs[136] = -20;
+prs[137] = 3;
+prs[138] = 15;
+prs[139] = 200;
+prs[140] = 6;
+prs[141] = 2;
+prs[142] = 100;
+prs[143] = 1;
+prs[144] = -24;
+prs[145] = 4;
+prs[146] = 25;
+prs[147] = 400;
+prs[148] = 10;
+prs[149] = 4;
+prs[150] = 100;
+prs[151] = 1;
+prs[152] = -20;
+prs[153] = 4;
+prs[154] = 20;
+prs[155] = 150;
+prs[156] = 6;
+prs[157] = 3;
+prs[158] = 100;
+prs[159] = 1;
+prs[160] = -22;
+prs[161] = 2;
+prs[162] = 30;
+prs[163] = 300;
+prs[164] = 10;
+prs[165] = 1;
+prs[166] = 100;
+prs[167] = 1;
+prs[168] = -26;
+prs[169] = 3;
+prs[170] = 20;
+prs[171] = 250;
+prs[172] = 10;
+prs[173] = 3;
+prs[174] = 100;
+prs[175] = 1;
+prs[176] = -22;
+prs[177] = 2.5;
+prs[178] = 20;
+prs[179] = 250;
+prs[180] = 10;
+prs[181] = 2;
+prs[182] = 100;
+prs[183] = 1;
+prs[184] = -14;
+prs[185] = 2;
+prs[186] = 30;
+prs[187] = 200;
+prs[188] = 12;
+prs[189] = 1;
+prs[190] = 100;
+prs[191] = 1;
+function load_preset(m) local(i) (
+  i = m*8;
+  slider2 = prs[i+0];
+  slider3 = prs[i+1];
+  slider4 = prs[i+2];
+  slider5 = prs[i+3];
+  slider6 = prs[i+4];
+  slider7 = prs[i+5];
+  slider9 = prs[i+6];
+  slider11 = prs[i+7];
+  sliderchange(1406);
+);
+
+
+@slider
+loaded ? (
+  slider1 != last_mode ? (
+    slider1 < 24 ? load_preset(slider1);
+    last_mode = slider1;
+  );
+) : (
+  last_mode = slider1;
+  loaded = 1;
+);
+
+thr = slider2;
+ratio = slider3;
+knee = slider6;
+att_c = exp(-1/(max(slider4,0.05)*0.001*srate));
+rel_c = exp(-1/(slider5*0.001*srate));
+mix = slider9/100;
+auto = slider8 > 0.5 ? 0.5*(-thr)*(1-1/ratio) : 0;
+mk = exp((slider7+auto)*0.115129254649702);
+hp_a = 1 - exp(-2*$pi*slider10/srate);
+rms_c = 1 - exp(-1/(0.01*srate));
+
+
+@block
+
+cnt += samplesblock;
+cnt > srate*0.2 ? (
+  slider12 = -gmin;
+  sliderchange(2048);
+  cnt = 0;
+  gmin = 0;
+);
+
+
+@sample
+
+hl += hp_a*(spl0-hl);
+hr += hp_a*(spl1-hr);
+dl = spl0-hl;
+dr = spl1-hr;
+slider11 > 0.5 ? (
+  rmsq += ((dl*dl+dr*dr)*0.5 - rmsq)*rms_c;
+  lv = sqrt(rmsq);
+) : (
+  lv = max(abs(dl),abs(dr));
+);
+over = 20*log10(max(lv,0.000000001)) - thr;
+knee < 0.1 ? (
+  tgt = over > 0 ? (1/ratio-1)*over : 0;
+) : (
+  2*over < -knee ? (
+    tgt = 0;
+  ) : (
+    2*over <= knee ? (
+      tgt = (1/ratio-1)*sqr(over+knee*0.5)/(2*knee);
+    ) : (
+      tgt = (1/ratio-1)*over;
+    );
+  );
+);
+g = tgt < g ? tgt + att_c*(g-tgt) : tgt + rel_c*(g-tgt);
+g < gmin ? gmin = g;
+mg = (1-mix) + mix*exp(g*0.115129254649702)*mk;
+spl0 *= mg;
+spl1 *= mg;
+

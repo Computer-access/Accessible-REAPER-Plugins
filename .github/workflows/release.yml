@@ -1,0 +1,37 @@
+# Makes AccessibleJSPlugins-<tag>.zip (a folder "AccessibleJSPlugins" with the plugins, the script
+# and the text files, ready to copy into REAPER's Effects folder) and attaches it to a GitHub release.
+# Run it by sending a version tag, for example: git tag v5.1 && git push origin v5.1
+# JSFX and Lua files are plain text, so there is nothing to code-sign.
+name: Release
+
+on:
+  push:
+    tags: ["v*", "V*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Make the zip
+        run: |
+          name="${GITHUB_REF_NAME//\//-}"
+          mkdir -p out/AccessibleJSPlugins
+          cp *.jsfx *.lua README.txt USER_MANUAL.txt PATTERN_LIST.txt LICENSE out/AccessibleJSPlugins/
+          (cd out && zip -r "../AccessibleJSPlugins-$name.zip" AccessibleJSPlugins)
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AccessibleJSPlugins
+          path: AccessibleJSPlugins-*.zip
+
+      - name: Release (tags only)
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: AccessibleJSPlugins-*.zip

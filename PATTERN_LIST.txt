@@ -1,0 +1,5707 @@
+LOOP AND CHORD BUILDER - PATTERN LIST
+
+Drums: 3086 patterns. Chords: 2613 patterns. Each list starts with Off (number 0).
+Each name is: time signature, tala or grouping, then the style. Example: 8/4 Keherwa - Theka.
+
+DRUMS
+  1. 3/4 - Pulse
+  2. 3/4 - Rock
+  3. 3/4 - Rock push
+  4. 3/4 - Pop
+  5. 3/4 - Disco
+  6. 3/4 - Funk
+  7. 3/4 - Hip-hop
+  8. 3/4 - Trap
+  9. 3/4 - Reggae
+  10. 3/4 - Shuffle
+  11. 3/4 - Blues
+  12. 3/4 - Jazz
+  13. 3/4 - Half time
+  14. 3/4 - Fast hats
+  15. 3/4 - Open hats
+  16. 3/4 - Tresillo
+  17. 3/4 - Clave
+  18. 3/4 - Bossa
+  19. 3/4 - Ballad
+  20. 3/4 - Breakbeat
+  21. 3/4 - Dance
+  22. 3/4 - Samba
+  23. 3/4 - Reggaeton
+  24. 3/4 - Afrobeat
+  25. 3/4 - Country
+  26. 3/4 - Metal
+  27. 3/4 - Lo-fi
+  28. 3/4 - Theka
+  29. 3/4 - Theka fast
+  30. 3/4 - Dholak
+  31. 3/4 - Bhangra
+  32. 3/4 - Dhol tasha
+  33. 3/4 - Garba
+  34. 3/4 - Bhajan
+  35. 3/4 - Qawwali
+  36. 3/4 - Tala claps
+  37. 3/4 - Tisra nadai
+  38. 3/4 - Chatusra nadai
+  39. 3/4 - Khanda nadai
+  40. 3/4 - Misra nadai
+  41. 3/4 - Mridangam
+  42. 3/4 - Sparse
+  43. 3/4 - Percussion
+  44. 3/4 1+2 - Pulse
+  45. 3/4 1+2 - Rock
+  46. 3/4 1+2 - Rock push
+  47. 3/4 1+2 - Pop
+  48. 3/4 1+2 - Disco
+  49. 3/4 1+2 - Funk
+  50. 3/4 1+2 - Hip-hop
+  51. 3/4 1+2 - Trap
+  52. 3/4 1+2 - Reggae
+  53. 3/4 1+2 - Shuffle
+  54. 3/4 1+2 - Blues
+  55. 3/4 1+2 - Jazz
+  56. 3/4 1+2 - Fast hats
+  57. 3/4 1+2 - Open hats
+  58. 3/4 1+2 - Tresillo
+  59. 3/4 1+2 - Clave
+  60. 3/4 1+2 - Bossa
+  61. 3/4 1+2 - Ballad
+  62. 3/4 1+2 - Breakbeat
+  63. 3/4 1+2 - Dance
+  64. 3/4 1+2 - Samba
+  65. 3/4 1+2 - Afrobeat
+  66. 3/4 1+2 - Country
+  67. 3/4 1+2 - Metal
+  68. 3/4 1+2 - Lo-fi
+  69. 3/4 1+2 - Theka
+  70. 3/4 1+2 - Theka fast
+  71. 3/4 1+2 - Dholak
+  72. 3/4 1+2 - Dhol tasha
+  73. 3/4 1+2 - Garba
+  74. 3/4 1+2 - Bhajan
+  75. 3/4 1+2 - Qawwali
+  76. 3/4 1+2 - Tala claps
+  77. 3/4 1+2 - Tisra nadai
+  78. 3/4 1+2 - Chatusra nadai
+  79. 3/4 1+2 - Khanda nadai
+  80. 3/4 1+2 - Misra nadai
+  81. 3/4 1+2 - Mridangam
+  82. 3/4 1+2 - Sparse
+  83. 3/4 1+2 - Percussion
+  84. 3/4 2+1 - Pulse
+  85. 3/4 2+1 - Rock
+  86. 3/4 2+1 - Rock push
+  87. 3/4 2+1 - Pop
+  88. 3/4 2+1 - Funk
+  89. 3/4 2+1 - Hip-hop
+  90. 3/4 2+1 - Trap
+  91. 3/4 2+1 - Reggae
+  92. 3/4 2+1 - Shuffle
+  93. 3/4 2+1 - Blues
+  94. 3/4 2+1 - Fast hats
+  95. 3/4 2+1 - Open hats
+  96. 3/4 2+1 - Tresillo
+  97. 3/4 2+1 - Clave
+  98. 3/4 2+1 - Bossa
+  99. 3/4 2+1 - Ballad
+  100. 3/4 2+1 - Breakbeat
+  101. 3/4 2+1 - Samba
+  102. 3/4 2+1 - Afrobeat
+  103. 3/4 2+1 - Country
+  104. 3/4 2+1 - Metal
+  105. 3/4 2+1 - Lo-fi
+  106. 3/4 2+1 - Theka
+  107. 3/4 2+1 - Theka fast
+  108. 3/4 2+1 - Dholak
+  109. 3/4 2+1 - Dhol tasha
+  110. 3/4 2+1 - Garba
+  111. 3/4 2+1 - Bhajan
+  112. 3/4 2+1 - Qawwali
+  113. 3/4 2+1 - Tala claps
+  114. 3/4 2+1 - Tisra nadai
+  115. 3/4 2+1 - Chatusra nadai
+  116. 3/4 2+1 - Khanda nadai
+  117. 3/4 2+1 - Misra nadai
+  118. 3/4 2+1 - Mridangam
+  119. 3/4 2+1 - Sparse
+  120. 3/4 2+1 - Percussion
+  121. 3/8 - Pulse
+  122. 3/8 - Rock
+  123. 3/8 - Rock push
+  124. 3/8 - Pop
+  125. 3/8 - Disco
+  126. 3/8 - Funk
+  127. 3/8 - Hip-hop
+  128. 3/8 - Trap
+  129. 3/8 - Reggae
+  130. 3/8 - Shuffle
+  131. 3/8 - Blues
+  132. 3/8 - Jazz
+  133. 3/8 - Half time
+  134. 3/8 - Fast hats
+  135. 3/8 - Open hats
+  136. 3/8 - Tresillo
+  137. 3/8 - Clave
+  138. 3/8 - Bossa
+  139. 3/8 - Ballad
+  140. 3/8 - Breakbeat
+  141. 3/8 - Dance
+  142. 3/8 - Samba
+  143. 3/8 - Reggaeton
+  144. 3/8 - Afrobeat
+  145. 3/8 - Country
+  146. 3/8 - Metal
+  147. 3/8 - Lo-fi
+  148. 3/8 - Theka
+  149. 3/8 - Theka fast
+  150. 3/8 - Dholak
+  151. 3/8 - Bhangra
+  152. 3/8 - Dhol tasha
+  153. 3/8 - Garba
+  154. 3/8 - Bhajan
+  155. 3/8 - Qawwali
+  156. 3/8 - Tala claps
+  157. 3/8 - Tisra nadai
+  158. 3/8 - Chatusra nadai
+  159. 3/8 - Khanda nadai
+  160. 3/8 - Misra nadai
+  161. 3/8 - Mridangam
+  162. 3/8 - Sparse
+  163. 3/8 - Percussion
+  164. 4/4 - Pulse
+  165. 4/4 - Rock
+  166. 4/4 - Rock push
+  167. 4/4 - Pop
+  168. 4/4 - Disco
+  169. 4/4 - Funk
+  170. 4/4 - Hip-hop
+  171. 4/4 - Trap
+  172. 4/4 - Reggae
+  173. 4/4 - Shuffle
+  174. 4/4 - Blues
+  175. 4/4 - Jazz
+  176. 4/4 - Half time
+  177. 4/4 - Fast hats
+  178. 4/4 - Open hats
+  179. 4/4 - Tresillo
+  180. 4/4 - Clave
+  181. 4/4 - Bossa
+  182. 4/4 - Ballad
+  183. 4/4 - Breakbeat
+  184. 4/4 - Dance
+  185. 4/4 - Samba
+  186. 4/4 - Reggaeton
+  187. 4/4 - Afrobeat
+  188. 4/4 - Country
+  189. 4/4 - Metal
+  190. 4/4 - Lo-fi
+  191. 4/4 - Theka
+  192. 4/4 - Theka fast
+  193. 4/4 - Dholak
+  194. 4/4 - Bhangra
+  195. 4/4 - Dhol tasha
+  196. 4/4 - Garba
+  197. 4/4 - Bhajan
+  198. 4/4 - Qawwali
+  199. 4/4 - Tala claps
+  200. 4/4 - Tisra nadai
+  201. 4/4 - Chatusra nadai
+  202. 4/4 - Khanda nadai
+  203. 4/4 - Misra nadai
+  204. 4/4 - Mridangam
+  205. 4/4 - Sparse
+  206. 4/4 - Percussion
+  207. 4/4 2+2 - Pulse
+  208. 4/4 2+2 - Rock
+  209. 4/4 2+2 - Rock push
+  210. 4/4 2+2 - Pop
+  211. 4/4 2+2 - Disco
+  212. 4/4 2+2 - Funk
+  213. 4/4 2+2 - Hip-hop
+  214. 4/4 2+2 - Trap
+  215. 4/4 2+2 - Reggae
+  216. 4/4 2+2 - Shuffle
+  217. 4/4 2+2 - Blues
+  218. 4/4 2+2 - Jazz
+  219. 4/4 2+2 - Fast hats
+  220. 4/4 2+2 - Open hats
+  221. 4/4 2+2 - Tresillo
+  222. 4/4 2+2 - Clave
+  223. 4/4 2+2 - Bossa
+  224. 4/4 2+2 - Ballad
+  225. 4/4 2+2 - Breakbeat
+  226. 4/4 2+2 - Dance
+  227. 4/4 2+2 - Samba
+  228. 4/4 2+2 - Afrobeat
+  229. 4/4 2+2 - Country
+  230. 4/4 2+2 - Metal
+  231. 4/4 2+2 - Lo-fi
+  232. 4/4 2+2 - Theka
+  233. 4/4 2+2 - Theka fast
+  234. 4/4 2+2 - Dholak
+  235. 4/4 2+2 - Dhol tasha
+  236. 4/4 2+2 - Garba
+  237. 4/4 2+2 - Bhajan
+  238. 4/4 2+2 - Qawwali
+  239. 4/4 2+2 - Tala claps
+  240. 4/4 2+2 - Tisra nadai
+  241. 4/4 2+2 - Chatusra nadai
+  242. 4/4 2+2 - Khanda nadai
+  243. 4/4 2+2 - Misra nadai
+  244. 4/4 2+2 - Mridangam
+  245. 4/4 2+2 - Sparse
+  246. 4/4 2+2 - Percussion
+  247. 4/4 1+1+2 - Pulse
+  248. 4/4 1+1+2 - Rock
+  249. 4/4 1+1+2 - Rock push
+  250. 4/4 1+1+2 - Pop
+  251. 4/4 1+1+2 - Disco
+  252. 4/4 1+1+2 - Funk
+  253. 4/4 1+1+2 - Hip-hop
+  254. 4/4 1+1+2 - Trap
+  255. 4/4 1+1+2 - Reggae
+  256. 4/4 1+1+2 - Shuffle
+  257. 4/4 1+1+2 - Blues
+  258. 4/4 1+1+2 - Jazz
+  259. 4/4 1+1+2 - Fast hats
+  260. 4/4 1+1+2 - Open hats
+  261. 4/4 1+1+2 - Tresillo
+  262. 4/4 1+1+2 - Clave
+  263. 4/4 1+1+2 - Bossa
+  264. 4/4 1+1+2 - Ballad
+  265. 4/4 1+1+2 - Breakbeat
+  266. 4/4 1+1+2 - Dance
+  267. 4/4 1+1+2 - Samba
+  268. 4/4 1+1+2 - Afrobeat
+  269. 4/4 1+1+2 - Country
+  270. 4/4 1+1+2 - Metal
+  271. 4/4 1+1+2 - Lo-fi
+  272. 4/4 1+1+2 - Theka
+  273. 4/4 1+1+2 - Theka fast
+  274. 4/4 1+1+2 - Dholak
+  275. 4/4 1+1+2 - Dhol tasha
+  276. 4/4 1+1+2 - Garba
+  277. 4/4 1+1+2 - Bhajan
+  278. 4/4 1+1+2 - Qawwali
+  279. 4/4 1+1+2 - Tala claps
+  280. 4/4 1+1+2 - Tisra nadai
+  281. 4/4 1+1+2 - Chatusra nadai
+  282. 4/4 1+1+2 - Khanda nadai
+  283. 4/4 1+1+2 - Misra nadai
+  284. 4/4 1+1+2 - Mridangam
+  285. 4/4 1+1+2 - Sparse
+  286. 4/4 1+1+2 - Percussion
+  287. 4/4 3+1 - Pulse
+  288. 4/4 3+1 - Rock
+  289. 4/4 3+1 - Rock push
+  290. 4/4 3+1 - Pop
+  291. 4/4 3+1 - Disco
+  292. 4/4 3+1 - Funk
+  293. 4/4 3+1 - Hip-hop
+  294. 4/4 3+1 - Trap
+  295. 4/4 3+1 - Shuffle
+  296. 4/4 3+1 - Blues
+  297. 4/4 3+1 - Jazz
+  298. 4/4 3+1 - Fast hats
+  299. 4/4 3+1 - Open hats
+  300. 4/4 3+1 - Tresillo
+  301. 4/4 3+1 - Clave
+  302. 4/4 3+1 - Bossa
+  303. 4/4 3+1 - Ballad
+  304. 4/4 3+1 - Breakbeat
+  305. 4/4 3+1 - Dance
+  306. 4/4 3+1 - Samba
+  307. 4/4 3+1 - Afrobeat
+  308. 4/4 3+1 - Country
+  309. 4/4 3+1 - Metal
+  310. 4/4 3+1 - Lo-fi
+  311. 4/4 3+1 - Theka
+  312. 4/4 3+1 - Theka fast
+  313. 4/4 3+1 - Dholak
+  314. 4/4 3+1 - Dhol tasha
+  315. 4/4 3+1 - Garba
+  316. 4/4 3+1 - Bhajan
+  317. 4/4 3+1 - Qawwali
+  318. 4/4 3+1 - Tala claps
+  319. 4/4 3+1 - Tisra nadai
+  320. 4/4 3+1 - Chatusra nadai
+  321. 4/4 3+1 - Khanda nadai
+  322. 4/4 3+1 - Misra nadai
+  323. 4/4 3+1 - Mridangam
+  324. 4/4 3+1 - Sparse
+  325. 4/4 3+1 - Percussion
+  326. 5/4 - Pulse
+  327. 5/4 - Rock
+  328. 5/4 - Rock push
+  329. 5/4 - Pop
+  330. 5/4 - Disco
+  331. 5/4 - Funk
+  332. 5/4 - Hip-hop
+  333. 5/4 - Trap
+  334. 5/4 - Reggae
+  335. 5/4 - Shuffle
+  336. 5/4 - Blues
+  337. 5/4 - Jazz
+  338. 5/4 - Half time
+  339. 5/4 - Fast hats
+  340. 5/4 - Open hats
+  341. 5/4 - Tresillo
+  342. 5/4 - Clave
+  343. 5/4 - Bossa
+  344. 5/4 - Ballad
+  345. 5/4 - Breakbeat
+  346. 5/4 - Dance
+  347. 5/4 - Samba
+  348. 5/4 - Reggaeton
+  349. 5/4 - Afrobeat
+  350. 5/4 - Country
+  351. 5/4 - Metal
+  352. 5/4 - Lo-fi
+  353. 5/4 - Theka
+  354. 5/4 - Theka fast
+  355. 5/4 - Dholak
+  356. 5/4 - Bhangra
+  357. 5/4 - Dhol tasha
+  358. 5/4 - Garba
+  359. 5/4 - Bhajan
+  360. 5/4 - Qawwali
+  361. 5/4 - Tala claps
+  362. 5/4 - Tisra nadai
+  363. 5/4 - Chatusra nadai
+  364. 5/4 - Khanda nadai
+  365. 5/4 - Misra nadai
+  366. 5/4 - Mridangam
+  367. 5/4 - Sparse
+  368. 5/4 - Percussion
+  369. 5/4 Khanda Chapu - Pulse
+  370. 5/4 Khanda Chapu - Rock
+  371. 5/4 Khanda Chapu - Rock push
+  372. 5/4 Khanda Chapu - Pop
+  373. 5/4 Khanda Chapu - Disco
+  374. 5/4 Khanda Chapu - Funk
+  375. 5/4 Khanda Chapu - Hip-hop
+  376. 5/4 Khanda Chapu - Trap
+  377. 5/4 Khanda Chapu - Reggae
+  378. 5/4 Khanda Chapu - Shuffle
+  379. 5/4 Khanda Chapu - Blues
+  380. 5/4 Khanda Chapu - Jazz
+  381. 5/4 Khanda Chapu - Fast hats
+  382. 5/4 Khanda Chapu - Open hats
+  383. 5/4 Khanda Chapu - Tresillo
+  384. 5/4 Khanda Chapu - Clave
+  385. 5/4 Khanda Chapu - Bossa
+  386. 5/4 Khanda Chapu - Ballad
+  387. 5/4 Khanda Chapu - Breakbeat
+  388. 5/4 Khanda Chapu - Dance
+  389. 5/4 Khanda Chapu - Samba
+  390. 5/4 Khanda Chapu - Afrobeat
+  391. 5/4 Khanda Chapu - Country
+  392. 5/4 Khanda Chapu - Metal
+  393. 5/4 Khanda Chapu - Lo-fi
+  394. 5/4 Khanda Chapu - Theka
+  395. 5/4 Khanda Chapu - Theka fast
+  396. 5/4 Khanda Chapu - Dholak
+  397. 5/4 Khanda Chapu - Dhol tasha
+  398. 5/4 Khanda Chapu - Garba
+  399. 5/4 Khanda Chapu - Bhajan
+  400. 5/4 Khanda Chapu - Qawwali
+  401. 5/4 Khanda Chapu - Tala claps
+  402. 5/4 Khanda Chapu - Tisra nadai
+  403. 5/4 Khanda Chapu - Chatusra nadai
+  404. 5/4 Khanda Chapu - Khanda nadai
+  405. 5/4 Khanda Chapu - Misra nadai
+  406. 5/4 Khanda Chapu - Mridangam
+  407. 5/4 Khanda Chapu - Sparse
+  408. 5/4 Khanda Chapu - Percussion
+  409. 5/4 3+2 - Pulse
+  410. 5/4 3+2 - Rock
+  411. 5/4 3+2 - Rock push
+  412. 5/4 3+2 - Pop
+  413. 5/4 3+2 - Disco
+  414. 5/4 3+2 - Funk
+  415. 5/4 3+2 - Hip-hop
+  416. 5/4 3+2 - Trap
+  417. 5/4 3+2 - Reggae
+  418. 5/4 3+2 - Shuffle
+  419. 5/4 3+2 - Blues
+  420. 5/4 3+2 - Jazz
+  421. 5/4 3+2 - Fast hats
+  422. 5/4 3+2 - Open hats
+  423. 5/4 3+2 - Tresillo
+  424. 5/4 3+2 - Clave
+  425. 5/4 3+2 - Bossa
+  426. 5/4 3+2 - Ballad
+  427. 5/4 3+2 - Breakbeat
+  428. 5/4 3+2 - Dance
+  429. 5/4 3+2 - Samba
+  430. 5/4 3+2 - Afrobeat
+  431. 5/4 3+2 - Country
+  432. 5/4 3+2 - Metal
+  433. 5/4 3+2 - Lo-fi
+  434. 5/4 3+2 - Theka
+  435. 5/4 3+2 - Theka fast
+  436. 5/4 3+2 - Dholak
+  437. 5/4 3+2 - Dhol tasha
+  438. 5/4 3+2 - Garba
+  439. 5/4 3+2 - Bhajan
+  440. 5/4 3+2 - Qawwali
+  441. 5/4 3+2 - Tala claps
+  442. 5/4 3+2 - Tisra nadai
+  443. 5/4 3+2 - Chatusra nadai
+  444. 5/4 3+2 - Khanda nadai
+  445. 5/4 3+2 - Misra nadai
+  446. 5/4 3+2 - Mridangam
+  447. 5/4 3+2 - Sparse
+  448. 5/4 3+2 - Percussion
+  449. 5/8 2+3 - Pulse
+  450. 5/8 2+3 - Rock
+  451. 5/8 2+3 - Rock push
+  452. 5/8 2+3 - Pop
+  453. 5/8 2+3 - Disco
+  454. 5/8 2+3 - Funk
+  455. 5/8 2+3 - Hip-hop
+  456. 5/8 2+3 - Trap
+  457. 5/8 2+3 - Reggae
+  458. 5/8 2+3 - Shuffle
+  459. 5/8 2+3 - Blues
+  460. 5/8 2+3 - Jazz
+  461. 5/8 2+3 - Half time
+  462. 5/8 2+3 - Fast hats
+  463. 5/8 2+3 - Open hats
+  464. 5/8 2+3 - Tresillo
+  465. 5/8 2+3 - Clave
+  466. 5/8 2+3 - Bossa
+  467. 5/8 2+3 - Ballad
+  468. 5/8 2+3 - Breakbeat
+  469. 5/8 2+3 - Dance
+  470. 5/8 2+3 - Samba
+  471. 5/8 2+3 - Reggaeton
+  472. 5/8 2+3 - Afrobeat
+  473. 5/8 2+3 - Country
+  474. 5/8 2+3 - Metal
+  475. 5/8 2+3 - Lo-fi
+  476. 5/8 2+3 - Theka
+  477. 5/8 2+3 - Theka fast
+  478. 5/8 2+3 - Dholak
+  479. 5/8 2+3 - Bhangra
+  480. 5/8 2+3 - Dhol tasha
+  481. 5/8 2+3 - Garba
+  482. 5/8 2+3 - Bhajan
+  483. 5/8 2+3 - Qawwali
+  484. 5/8 2+3 - Tala claps
+  485. 5/8 2+3 - Tisra nadai
+  486. 5/8 2+3 - Chatusra nadai
+  487. 5/8 2+3 - Khanda nadai
+  488. 5/8 2+3 - Misra nadai
+  489. 5/8 2+3 - Mridangam
+  490. 5/8 2+3 - Sparse
+  491. 5/8 2+3 - Percussion
+  492. 5/8 3+2 - Pulse
+  493. 5/8 3+2 - Rock
+  494. 5/8 3+2 - Rock push
+  495. 5/8 3+2 - Pop
+  496. 5/8 3+2 - Disco
+  497. 5/8 3+2 - Funk
+  498. 5/8 3+2 - Hip-hop
+  499. 5/8 3+2 - Trap
+  500. 5/8 3+2 - Reggae
+  501. 5/8 3+2 - Shuffle
+  502. 5/8 3+2 - Blues
+  503. 5/8 3+2 - Jazz
+  504. 5/8 3+2 - Fast hats
+  505. 5/8 3+2 - Open hats
+  506. 5/8 3+2 - Tresillo
+  507. 5/8 3+2 - Clave
+  508. 5/8 3+2 - Bossa
+  509. 5/8 3+2 - Ballad
+  510. 5/8 3+2 - Breakbeat
+  511. 5/8 3+2 - Dance
+  512. 5/8 3+2 - Samba
+  513. 5/8 3+2 - Afrobeat
+  514. 5/8 3+2 - Country
+  515. 5/8 3+2 - Metal
+  516. 5/8 3+2 - Lo-fi
+  517. 5/8 3+2 - Theka
+  518. 5/8 3+2 - Theka fast
+  519. 5/8 3+2 - Dholak
+  520. 5/8 3+2 - Dhol tasha
+  521. 5/8 3+2 - Garba
+  522. 5/8 3+2 - Bhajan
+  523. 5/8 3+2 - Qawwali
+  524. 5/8 3+2 - Tala claps
+  525. 5/8 3+2 - Tisra nadai
+  526. 5/8 3+2 - Chatusra nadai
+  527. 5/8 3+2 - Khanda nadai
+  528. 5/8 3+2 - Misra nadai
+  529. 5/8 3+2 - Mridangam
+  530. 5/8 3+2 - Sparse
+  531. 5/8 3+2 - Percussion
+  532. 6/4 Slow Dadra - Pulse
+  533. 6/4 Slow Dadra - Rock
+  534. 6/4 Slow Dadra - Rock push
+  535. 6/4 Slow Dadra - Pop
+  536. 6/4 Slow Dadra - Disco
+  537. 6/4 Slow Dadra - Funk
+  538. 6/4 Slow Dadra - Hip-hop
+  539. 6/4 Slow Dadra - Trap
+  540. 6/4 Slow Dadra - Reggae
+  541. 6/4 Slow Dadra - Shuffle
+  542. 6/4 Slow Dadra - Blues
+  543. 6/4 Slow Dadra - Jazz
+  544. 6/4 Slow Dadra - Half time
+  545. 6/4 Slow Dadra - Fast hats
+  546. 6/4 Slow Dadra - Open hats
+  547. 6/4 Slow Dadra - Tresillo
+  548. 6/4 Slow Dadra - Clave
+  549. 6/4 Slow Dadra - Bossa
+  550. 6/4 Slow Dadra - Ballad
+  551. 6/4 Slow Dadra - Breakbeat
+  552. 6/4 Slow Dadra - Dance
+  553. 6/4 Slow Dadra - Samba
+  554. 6/4 Slow Dadra - Reggaeton
+  555. 6/4 Slow Dadra - Afrobeat
+  556. 6/4 Slow Dadra - Country
+  557. 6/4 Slow Dadra - Metal
+  558. 6/4 Slow Dadra - Lo-fi
+  559. 6/4 Slow Dadra - Theka
+  560. 6/4 Slow Dadra - Theka fast
+  561. 6/4 Slow Dadra - Dholak
+  562. 6/4 Slow Dadra - Bhangra
+  563. 6/4 Slow Dadra - Dhol tasha
+  564. 6/4 Slow Dadra - Garba
+  565. 6/4 Slow Dadra - Bhajan
+  566. 6/4 Slow Dadra - Qawwali
+  567. 6/4 Slow Dadra - Tala claps
+  568. 6/4 Slow Dadra - Tisra nadai
+  569. 6/4 Slow Dadra - Chatusra nadai
+  570. 6/4 Slow Dadra - Khanda nadai
+  571. 6/4 Slow Dadra - Misra nadai
+  572. 6/4 Slow Dadra - Mridangam
+  573. 6/4 Slow Dadra - Sparse
+  574. 6/4 Slow Dadra - Percussion
+  575. 6/4 2+2+2 - Pulse
+  576. 6/4 2+2+2 - Rock
+  577. 6/4 2+2+2 - Rock push
+  578. 6/4 2+2+2 - Pop
+  579. 6/4 2+2+2 - Disco
+  580. 6/4 2+2+2 - Funk
+  581. 6/4 2+2+2 - Hip-hop
+  582. 6/4 2+2+2 - Trap
+  583. 6/4 2+2+2 - Reggae
+  584. 6/4 2+2+2 - Shuffle
+  585. 6/4 2+2+2 - Blues
+  586. 6/4 2+2+2 - Jazz
+  587. 6/4 2+2+2 - Fast hats
+  588. 6/4 2+2+2 - Open hats
+  589. 6/4 2+2+2 - Tresillo
+  590. 6/4 2+2+2 - Clave
+  591. 6/4 2+2+2 - Bossa
+  592. 6/4 2+2+2 - Ballad
+  593. 6/4 2+2+2 - Breakbeat
+  594. 6/4 2+2+2 - Dance
+  595. 6/4 2+2+2 - Samba
+  596. 6/4 2+2+2 - Afrobeat
+  597. 6/4 2+2+2 - Country
+  598. 6/4 2+2+2 - Metal
+  599. 6/4 2+2+2 - Lo-fi
+  600. 6/4 2+2+2 - Theka
+  601. 6/4 2+2+2 - Theka fast
+  602. 6/4 2+2+2 - Dholak
+  603. 6/4 2+2+2 - Dhol tasha
+  604. 6/4 2+2+2 - Garba
+  605. 6/4 2+2+2 - Bhajan
+  606. 6/4 2+2+2 - Qawwali
+  607. 6/4 2+2+2 - Tala claps
+  608. 6/4 2+2+2 - Tisra nadai
+  609. 6/4 2+2+2 - Chatusra nadai
+  610. 6/4 2+2+2 - Khanda nadai
+  611. 6/4 2+2+2 - Misra nadai
+  612. 6/4 2+2+2 - Mridangam
+  613. 6/4 2+2+2 - Sparse
+  614. 6/4 2+2+2 - Percussion
+  615. 6/4 Rupaka - Pulse
+  616. 6/4 Rupaka - Rock
+  617. 6/4 Rupaka - Rock push
+  618. 6/4 Rupaka - Pop
+  619. 6/4 Rupaka - Funk
+  620. 6/4 Rupaka - Hip-hop
+  621. 6/4 Rupaka - Trap
+  622. 6/4 Rupaka - Shuffle
+  623. 6/4 Rupaka - Blues
+  624. 6/4 Rupaka - Jazz
+  625. 6/4 Rupaka - Fast hats
+  626. 6/4 Rupaka - Open hats
+  627. 6/4 Rupaka - Tresillo
+  628. 6/4 Rupaka - Clave
+  629. 6/4 Rupaka - Bossa
+  630. 6/4 Rupaka - Ballad
+  631. 6/4 Rupaka - Breakbeat
+  632. 6/4 Rupaka - Samba
+  633. 6/4 Rupaka - Afrobeat
+  634. 6/4 Rupaka - Country
+  635. 6/4 Rupaka - Metal
+  636. 6/4 Rupaka - Lo-fi
+  637. 6/4 Rupaka - Theka
+  638. 6/4 Rupaka - Theka fast
+  639. 6/4 Rupaka - Dholak
+  640. 6/4 Rupaka - Dhol tasha
+  641. 6/4 Rupaka - Garba
+  642. 6/4 Rupaka - Bhajan
+  643. 6/4 Rupaka - Qawwali
+  644. 6/4 Rupaka - Tala claps
+  645. 6/4 Rupaka - Tisra nadai
+  646. 6/4 Rupaka - Chatusra nadai
+  647. 6/4 Rupaka - Khanda nadai
+  648. 6/4 Rupaka - Misra nadai
+  649. 6/4 Rupaka - Mridangam
+  650. 6/4 Rupaka - Sparse
+  651. 6/4 Rupaka - Percussion
+  652. 6/4 4+2 - Pulse
+  653. 6/4 4+2 - Rock
+  654. 6/4 4+2 - Rock push
+  655. 6/4 4+2 - Pop
+  656. 6/4 4+2 - Disco
+  657. 6/4 4+2 - Funk
+  658. 6/4 4+2 - Hip-hop
+  659. 6/4 4+2 - Trap
+  660. 6/4 4+2 - Reggae
+  661. 6/4 4+2 - Shuffle
+  662. 6/4 4+2 - Blues
+  663. 6/4 4+2 - Jazz
+  664. 6/4 4+2 - Fast hats
+  665. 6/4 4+2 - Open hats
+  666. 6/4 4+2 - Tresillo
+  667. 6/4 4+2 - Clave
+  668. 6/4 4+2 - Bossa
+  669. 6/4 4+2 - Ballad
+  670. 6/4 4+2 - Breakbeat
+  671. 6/4 4+2 - Dance
+  672. 6/4 4+2 - Samba
+  673. 6/4 4+2 - Afrobeat
+  674. 6/4 4+2 - Country
+  675. 6/4 4+2 - Metal
+  676. 6/4 4+2 - Lo-fi
+  677. 6/4 4+2 - Theka
+  678. 6/4 4+2 - Theka fast
+  679. 6/4 4+2 - Dholak
+  680. 6/4 4+2 - Dhol tasha
+  681. 6/4 4+2 - Garba
+  682. 6/4 4+2 - Bhajan
+  683. 6/4 4+2 - Qawwali
+  684. 6/4 4+2 - Tala claps
+  685. 6/4 4+2 - Tisra nadai
+  686. 6/4 4+2 - Chatusra nadai
+  687. 6/4 4+2 - Khanda nadai
+  688. 6/4 4+2 - Misra nadai
+  689. 6/4 4+2 - Mridangam
+  690. 6/4 4+2 - Sparse
+  691. 6/4 4+2 - Percussion
+  692. 6/8 Dadra - Pulse
+  693. 6/8 Dadra - Rock
+  694. 6/8 Dadra - Rock push
+  695. 6/8 Dadra - Pop
+  696. 6/8 Dadra - Disco
+  697. 6/8 Dadra - Funk
+  698. 6/8 Dadra - Hip-hop
+  699. 6/8 Dadra - Trap
+  700. 6/8 Dadra - Reggae
+  701. 6/8 Dadra - Shuffle
+  702. 6/8 Dadra - Blues
+  703. 6/8 Dadra - Jazz
+  704. 6/8 Dadra - Half time
+  705. 6/8 Dadra - Fast hats
+  706. 6/8 Dadra - Open hats
+  707. 6/8 Dadra - Tresillo
+  708. 6/8 Dadra - Clave
+  709. 6/8 Dadra - Bossa
+  710. 6/8 Dadra - Ballad
+  711. 6/8 Dadra - Breakbeat
+  712. 6/8 Dadra - Dance
+  713. 6/8 Dadra - Samba
+  714. 6/8 Dadra - Reggaeton
+  715. 6/8 Dadra - Afrobeat
+  716. 6/8 Dadra - Country
+  717. 6/8 Dadra - Metal
+  718. 6/8 Dadra - Lo-fi
+  719. 6/8 Dadra - Theka
+  720. 6/8 Dadra - Theka fast
+  721. 6/8 Dadra - Dholak
+  722. 6/8 Dadra - Bhangra
+  723. 6/8 Dadra - Dhol tasha
+  724. 6/8 Dadra - Garba
+  725. 6/8 Dadra - Bhajan
+  726. 6/8 Dadra - Qawwali
+  727. 6/8 Dadra - Tala claps
+  728. 6/8 Dadra - Tisra nadai
+  729. 6/8 Dadra - Chatusra nadai
+  730. 6/8 Dadra - Khanda nadai
+  731. 6/8 Dadra - Misra nadai
+  732. 6/8 Dadra - Mridangam
+  733. 6/8 Dadra - Sparse
+  734. 6/8 Dadra - Percussion
+  735. 7/4 Rupak - Pulse
+  736. 7/4 Rupak - Rock
+  737. 7/4 Rupak - Rock push
+  738. 7/4 Rupak - Pop
+  739. 7/4 Rupak - Disco
+  740. 7/4 Rupak - Funk
+  741. 7/4 Rupak - Hip-hop
+  742. 7/4 Rupak - Trap
+  743. 7/4 Rupak - Reggae
+  744. 7/4 Rupak - Shuffle
+  745. 7/4 Rupak - Blues
+  746. 7/4 Rupak - Jazz
+  747. 7/4 Rupak - Half time
+  748. 7/4 Rupak - Fast hats
+  749. 7/4 Rupak - Open hats
+  750. 7/4 Rupak - Tresillo
+  751. 7/4 Rupak - Clave
+  752. 7/4 Rupak - Bossa
+  753. 7/4 Rupak - Ballad
+  754. 7/4 Rupak - Breakbeat
+  755. 7/4 Rupak - Dance
+  756. 7/4 Rupak - Samba
+  757. 7/4 Rupak - Reggaeton
+  758. 7/4 Rupak - Afrobeat
+  759. 7/4 Rupak - Country
+  760. 7/4 Rupak - Metal
+  761. 7/4 Rupak - Lo-fi
+  762. 7/4 Rupak - Theka
+  763. 7/4 Rupak - Theka fast
+  764. 7/4 Rupak - Dholak
+  765. 7/4 Rupak - Bhangra
+  766. 7/4 Rupak - Dhol tasha
+  767. 7/4 Rupak - Garba
+  768. 7/4 Rupak - Bhajan
+  769. 7/4 Rupak - Qawwali
+  770. 7/4 Rupak - Tala claps
+  771. 7/4 Rupak - Tisra nadai
+  772. 7/4 Rupak - Chatusra nadai
+  773. 7/4 Rupak - Khanda nadai
+  774. 7/4 Rupak - Misra nadai
+  775. 7/4 Rupak - Mridangam
+  776. 7/4 Rupak - Sparse
+  777. 7/4 Rupak - Percussion
+  778. 7/4 Misra Chapu - Pulse
+  779. 7/4 Misra Chapu - Rock
+  780. 7/4 Misra Chapu - Rock push
+  781. 7/4 Misra Chapu - Pop
+  782. 7/4 Misra Chapu - Disco
+  783. 7/4 Misra Chapu - Funk
+  784. 7/4 Misra Chapu - Hip-hop
+  785. 7/4 Misra Chapu - Trap
+  786. 7/4 Misra Chapu - Reggae
+  787. 7/4 Misra Chapu - Shuffle
+  788. 7/4 Misra Chapu - Blues
+  789. 7/4 Misra Chapu - Jazz
+  790. 7/4 Misra Chapu - Fast hats
+  791. 7/4 Misra Chapu - Open hats
+  792. 7/4 Misra Chapu - Tresillo
+  793. 7/4 Misra Chapu - Clave
+  794. 7/4 Misra Chapu - Bossa
+  795. 7/4 Misra Chapu - Ballad
+  796. 7/4 Misra Chapu - Breakbeat
+  797. 7/4 Misra Chapu - Dance
+  798. 7/4 Misra Chapu - Samba
+  799. 7/4 Misra Chapu - Afrobeat
+  800. 7/4 Misra Chapu - Country
+  801. 7/4 Misra Chapu - Metal
+  802. 7/4 Misra Chapu - Lo-fi
+  803. 7/4 Misra Chapu - Theka
+  804. 7/4 Misra Chapu - Theka fast
+  805. 7/4 Misra Chapu - Dholak
+  806. 7/4 Misra Chapu - Dhol tasha
+  807. 7/4 Misra Chapu - Garba
+  808. 7/4 Misra Chapu - Bhajan
+  809. 7/4 Misra Chapu - Qawwali
+  810. 7/4 Misra Chapu - Tala claps
+  811. 7/4 Misra Chapu - Tisra nadai
+  812. 7/4 Misra Chapu - Chatusra nadai
+  813. 7/4 Misra Chapu - Khanda nadai
+  814. 7/4 Misra Chapu - Misra nadai
+  815. 7/4 Misra Chapu - Mridangam
+  816. 7/4 Misra Chapu - Sparse
+  817. 7/4 Misra Chapu - Percussion
+  818. 7/4 4+3 - Pulse
+  819. 7/4 4+3 - Rock
+  820. 7/4 4+3 - Rock push
+  821. 7/4 4+3 - Pop
+  822. 7/4 4+3 - Disco
+  823. 7/4 4+3 - Funk
+  824. 7/4 4+3 - Hip-hop
+  825. 7/4 4+3 - Trap
+  826. 7/4 4+3 - Reggae
+  827. 7/4 4+3 - Shuffle
+  828. 7/4 4+3 - Blues
+  829. 7/4 4+3 - Jazz
+  830. 7/4 4+3 - Fast hats
+  831. 7/4 4+3 - Open hats
+  832. 7/4 4+3 - Tresillo
+  833. 7/4 4+3 - Clave
+  834. 7/4 4+3 - Bossa
+  835. 7/4 4+3 - Ballad
+  836. 7/4 4+3 - Breakbeat
+  837. 7/4 4+3 - Dance
+  838. 7/4 4+3 - Samba
+  839. 7/4 4+3 - Afrobeat
+  840. 7/4 4+3 - Country
+  841. 7/4 4+3 - Metal
+  842. 7/4 4+3 - Lo-fi
+  843. 7/4 4+3 - Theka
+  844. 7/4 4+3 - Theka fast
+  845. 7/4 4+3 - Dholak
+  846. 7/4 4+3 - Dhol tasha
+  847. 7/4 4+3 - Garba
+  848. 7/4 4+3 - Bhajan
+  849. 7/4 4+3 - Qawwali
+  850. 7/4 4+3 - Tala claps
+  851. 7/4 4+3 - Tisra nadai
+  852. 7/4 4+3 - Chatusra nadai
+  853. 7/4 4+3 - Khanda nadai
+  854. 7/4 4+3 - Misra nadai
+  855. 7/4 4+3 - Mridangam
+  856. 7/4 4+3 - Sparse
+  857. 7/4 4+3 - Percussion
+  858. 7/8 2+2+3 - Pulse
+  859. 7/8 2+2+3 - Rock
+  860. 7/8 2+2+3 - Rock push
+  861. 7/8 2+2+3 - Pop
+  862. 7/8 2+2+3 - Disco
+  863. 7/8 2+2+3 - Funk
+  864. 7/8 2+2+3 - Hip-hop
+  865. 7/8 2+2+3 - Trap
+  866. 7/8 2+2+3 - Reggae
+  867. 7/8 2+2+3 - Shuffle
+  868. 7/8 2+2+3 - Blues
+  869. 7/8 2+2+3 - Jazz
+  870. 7/8 2+2+3 - Half time
+  871. 7/8 2+2+3 - Fast hats
+  872. 7/8 2+2+3 - Open hats
+  873. 7/8 2+2+3 - Tresillo
+  874. 7/8 2+2+3 - Clave
+  875. 7/8 2+2+3 - Bossa
+  876. 7/8 2+2+3 - Ballad
+  877. 7/8 2+2+3 - Breakbeat
+  878. 7/8 2+2+3 - Dance
+  879. 7/8 2+2+3 - Samba
+  880. 7/8 2+2+3 - Reggaeton
+  881. 7/8 2+2+3 - Afrobeat
+  882. 7/8 2+2+3 - Country
+  883. 7/8 2+2+3 - Metal
+  884. 7/8 2+2+3 - Lo-fi
+  885. 7/8 2+2+3 - Theka
+  886. 7/8 2+2+3 - Theka fast
+  887. 7/8 2+2+3 - Dholak
+  888. 7/8 2+2+3 - Bhangra
+  889. 7/8 2+2+3 - Dhol tasha
+  890. 7/8 2+2+3 - Garba
+  891. 7/8 2+2+3 - Bhajan
+  892. 7/8 2+2+3 - Qawwali
+  893. 7/8 2+2+3 - Tala claps
+  894. 7/8 2+2+3 - Tisra nadai
+  895. 7/8 2+2+3 - Chatusra nadai
+  896. 7/8 2+2+3 - Khanda nadai
+  897. 7/8 2+2+3 - Misra nadai
+  898. 7/8 2+2+3 - Mridangam
+  899. 7/8 2+2+3 - Sparse
+  900. 7/8 2+2+3 - Percussion
+  901. 7/8 2+3+2 - Pulse
+  902. 7/8 2+3+2 - Rock
+  903. 7/8 2+3+2 - Rock push
+  904. 7/8 2+3+2 - Pop
+  905. 7/8 2+3+2 - Disco
+  906. 7/8 2+3+2 - Funk
+  907. 7/8 2+3+2 - Hip-hop
+  908. 7/8 2+3+2 - Trap
+  909. 7/8 2+3+2 - Reggae
+  910. 7/8 2+3+2 - Shuffle
+  911. 7/8 2+3+2 - Blues
+  912. 7/8 2+3+2 - Jazz
+  913. 7/8 2+3+2 - Fast hats
+  914. 7/8 2+3+2 - Open hats
+  915. 7/8 2+3+2 - Tresillo
+  916. 7/8 2+3+2 - Clave
+  917. 7/8 2+3+2 - Bossa
+  918. 7/8 2+3+2 - Ballad
+  919. 7/8 2+3+2 - Breakbeat
+  920. 7/8 2+3+2 - Dance
+  921. 7/8 2+3+2 - Samba
+  922. 7/8 2+3+2 - Afrobeat
+  923. 7/8 2+3+2 - Country
+  924. 7/8 2+3+2 - Metal
+  925. 7/8 2+3+2 - Lo-fi
+  926. 7/8 2+3+2 - Theka
+  927. 7/8 2+3+2 - Theka fast
+  928. 7/8 2+3+2 - Dholak
+  929. 7/8 2+3+2 - Dhol tasha
+  930. 7/8 2+3+2 - Garba
+  931. 7/8 2+3+2 - Bhajan
+  932. 7/8 2+3+2 - Qawwali
+  933. 7/8 2+3+2 - Tala claps
+  934. 7/8 2+3+2 - Tisra nadai
+  935. 7/8 2+3+2 - Chatusra nadai
+  936. 7/8 2+3+2 - Khanda nadai
+  937. 7/8 2+3+2 - Misra nadai
+  938. 7/8 2+3+2 - Mridangam
+  939. 7/8 2+3+2 - Sparse
+  940. 7/8 2+3+2 - Percussion
+  941. 7/8 3+2+2 - Pulse
+  942. 7/8 3+2+2 - Rock
+  943. 7/8 3+2+2 - Rock push
+  944. 7/8 3+2+2 - Pop
+  945. 7/8 3+2+2 - Disco
+  946. 7/8 3+2+2 - Funk
+  947. 7/8 3+2+2 - Hip-hop
+  948. 7/8 3+2+2 - Trap
+  949. 7/8 3+2+2 - Reggae
+  950. 7/8 3+2+2 - Shuffle
+  951. 7/8 3+2+2 - Blues
+  952. 7/8 3+2+2 - Jazz
+  953. 7/8 3+2+2 - Fast hats
+  954. 7/8 3+2+2 - Open hats
+  955. 7/8 3+2+2 - Tresillo
+  956. 7/8 3+2+2 - Clave
+  957. 7/8 3+2+2 - Bossa
+  958. 7/8 3+2+2 - Ballad
+  959. 7/8 3+2+2 - Breakbeat
+  960. 7/8 3+2+2 - Dance
+  961. 7/8 3+2+2 - Samba
+  962. 7/8 3+2+2 - Afrobeat
+  963. 7/8 3+2+2 - Country
+  964. 7/8 3+2+2 - Metal
+  965. 7/8 3+2+2 - Lo-fi
+  966. 7/8 3+2+2 - Theka
+  967. 7/8 3+2+2 - Theka fast
+  968. 7/8 3+2+2 - Dholak
+  969. 7/8 3+2+2 - Dhol tasha
+  970. 7/8 3+2+2 - Garba
+  971. 7/8 3+2+2 - Bhajan
+  972. 7/8 3+2+2 - Qawwali
+  973. 7/8 3+2+2 - Tala claps
+  974. 7/8 3+2+2 - Tisra nadai
+  975. 7/8 3+2+2 - Chatusra nadai
+  976. 7/8 3+2+2 - Khanda nadai
+  977. 7/8 3+2+2 - Misra nadai
+  978. 7/8 3+2+2 - Mridangam
+  979. 7/8 3+2+2 - Sparse
+  980. 7/8 3+2+2 - Percussion
+  981. 8/4 Keherwa - Pulse
+  982. 8/4 Keherwa - Rock
+  983. 8/4 Keherwa - Rock push
+  984. 8/4 Keherwa - Pop
+  985. 8/4 Keherwa - Disco
+  986. 8/4 Keherwa - Funk
+  987. 8/4 Keherwa - Hip-hop
+  988. 8/4 Keherwa - Trap
+  989. 8/4 Keherwa - Reggae
+  990. 8/4 Keherwa - Shuffle
+  991. 8/4 Keherwa - Blues
+  992. 8/4 Keherwa - Jazz
+  993. 8/4 Keherwa - Half time
+  994. 8/4 Keherwa - Fast hats
+  995. 8/4 Keherwa - Open hats
+  996. 8/4 Keherwa - Tresillo
+  997. 8/4 Keherwa - Clave
+  998. 8/4 Keherwa - Bossa
+  999. 8/4 Keherwa - Ballad
+  1000. 8/4 Keherwa - Breakbeat
+  1001. 8/4 Keherwa - Dance
+  1002. 8/4 Keherwa - Samba
+  1003. 8/4 Keherwa - Reggaeton
+  1004. 8/4 Keherwa - Afrobeat
+  1005. 8/4 Keherwa - Country
+  1006. 8/4 Keherwa - Metal
+  1007. 8/4 Keherwa - Lo-fi
+  1008. 8/4 Keherwa - Theka
+  1009. 8/4 Keherwa - Theka fast
+  1010. 8/4 Keherwa - Dholak
+  1011. 8/4 Keherwa - Bhangra
+  1012. 8/4 Keherwa - Dhol tasha
+  1013. 8/4 Keherwa - Garba
+  1014. 8/4 Keherwa - Bhajan
+  1015. 8/4 Keherwa - Qawwali
+  1016. 8/4 Keherwa - Tala claps
+  1017. 8/4 Keherwa - Tisra nadai
+  1018. 8/4 Keherwa - Chatusra nadai
+  1019. 8/4 Keherwa - Khanda nadai
+  1020. 8/4 Keherwa - Misra nadai
+  1021. 8/4 Keherwa - Mridangam
+  1022. 8/4 Keherwa - Sparse
+  1023. 8/4 Keherwa - Percussion
+  1024. 8/4 Adi Tala - Pulse
+  1025. 8/4 Adi Tala - Rock
+  1026. 8/4 Adi Tala - Rock push
+  1027. 8/4 Adi Tala - Pop
+  1028. 8/4 Adi Tala - Disco
+  1029. 8/4 Adi Tala - Funk
+  1030. 8/4 Adi Tala - Hip-hop
+  1031. 8/4 Adi Tala - Trap
+  1032. 8/4 Adi Tala - Reggae
+  1033. 8/4 Adi Tala - Shuffle
+  1034. 8/4 Adi Tala - Blues
+  1035. 8/4 Adi Tala - Jazz
+  1036. 8/4 Adi Tala - Fast hats
+  1037. 8/4 Adi Tala - Open hats
+  1038. 8/4 Adi Tala - Tresillo
+  1039. 8/4 Adi Tala - Clave
+  1040. 8/4 Adi Tala - Bossa
+  1041. 8/4 Adi Tala - Ballad
+  1042. 8/4 Adi Tala - Breakbeat
+  1043. 8/4 Adi Tala - Dance
+  1044. 8/4 Adi Tala - Samba
+  1045. 8/4 Adi Tala - Afrobeat
+  1046. 8/4 Adi Tala - Country
+  1047. 8/4 Adi Tala - Metal
+  1048. 8/4 Adi Tala - Lo-fi
+  1049. 8/4 Adi Tala - Theka
+  1050. 8/4 Adi Tala - Theka fast
+  1051. 8/4 Adi Tala - Dholak
+  1052. 8/4 Adi Tala - Dhol tasha
+  1053. 8/4 Adi Tala - Garba
+  1054. 8/4 Adi Tala - Bhajan
+  1055. 8/4 Adi Tala - Qawwali
+  1056. 8/4 Adi Tala - Tala claps
+  1057. 8/4 Adi Tala - Tisra nadai
+  1058. 8/4 Adi Tala - Chatusra nadai
+  1059. 8/4 Adi Tala - Khanda nadai
+  1060. 8/4 Adi Tala - Misra nadai
+  1061. 8/4 Adi Tala - Mridangam
+  1062. 8/4 Adi Tala - Sparse
+  1063. 8/4 Adi Tala - Percussion
+  1064. 8/4 3+3+2 - Pulse
+  1065. 8/4 3+3+2 - Rock
+  1066. 8/4 3+3+2 - Rock push
+  1067. 8/4 3+3+2 - Pop
+  1068. 8/4 3+3+2 - Disco
+  1069. 8/4 3+3+2 - Funk
+  1070. 8/4 3+3+2 - Hip-hop
+  1071. 8/4 3+3+2 - Trap
+  1072. 8/4 3+3+2 - Reggae
+  1073. 8/4 3+3+2 - Shuffle
+  1074. 8/4 3+3+2 - Blues
+  1075. 8/4 3+3+2 - Jazz
+  1076. 8/4 3+3+2 - Fast hats
+  1077. 8/4 3+3+2 - Open hats
+  1078. 8/4 3+3+2 - Tresillo
+  1079. 8/4 3+3+2 - Clave
+  1080. 8/4 3+3+2 - Bossa
+  1081. 8/4 3+3+2 - Ballad
+  1082. 8/4 3+3+2 - Breakbeat
+  1083. 8/4 3+3+2 - Dance
+  1084. 8/4 3+3+2 - Samba
+  1085. 8/4 3+3+2 - Afrobeat
+  1086. 8/4 3+3+2 - Country
+  1087. 8/4 3+3+2 - Metal
+  1088. 8/4 3+3+2 - Lo-fi
+  1089. 8/4 3+3+2 - Theka
+  1090. 8/4 3+3+2 - Theka fast
+  1091. 8/4 3+3+2 - Dholak
+  1092. 8/4 3+3+2 - Dhol tasha
+  1093. 8/4 3+3+2 - Garba
+  1094. 8/4 3+3+2 - Bhajan
+  1095. 8/4 3+3+2 - Qawwali
+  1096. 8/4 3+3+2 - Tala claps
+  1097. 8/4 3+3+2 - Tisra nadai
+  1098. 8/4 3+3+2 - Chatusra nadai
+  1099. 8/4 3+3+2 - Khanda nadai
+  1100. 8/4 3+3+2 - Misra nadai
+  1101. 8/4 3+3+2 - Mridangam
+  1102. 8/4 3+3+2 - Sparse
+  1103. 8/4 3+3+2 - Percussion
+  1104. 8/4 2+2+2+2 - Pulse
+  1105. 8/4 2+2+2+2 - Rock
+  1106. 8/4 2+2+2+2 - Rock push
+  1107. 8/4 2+2+2+2 - Pop
+  1108. 8/4 2+2+2+2 - Disco
+  1109. 8/4 2+2+2+2 - Funk
+  1110. 8/4 2+2+2+2 - Hip-hop
+  1111. 8/4 2+2+2+2 - Trap
+  1112. 8/4 2+2+2+2 - Reggae
+  1113. 8/4 2+2+2+2 - Shuffle
+  1114. 8/4 2+2+2+2 - Blues
+  1115. 8/4 2+2+2+2 - Jazz
+  1116. 8/4 2+2+2+2 - Fast hats
+  1117. 8/4 2+2+2+2 - Open hats
+  1118. 8/4 2+2+2+2 - Tresillo
+  1119. 8/4 2+2+2+2 - Clave
+  1120. 8/4 2+2+2+2 - Bossa
+  1121. 8/4 2+2+2+2 - Ballad
+  1122. 8/4 2+2+2+2 - Breakbeat
+  1123. 8/4 2+2+2+2 - Dance
+  1124. 8/4 2+2+2+2 - Samba
+  1125. 8/4 2+2+2+2 - Afrobeat
+  1126. 8/4 2+2+2+2 - Country
+  1127. 8/4 2+2+2+2 - Metal
+  1128. 8/4 2+2+2+2 - Lo-fi
+  1129. 8/4 2+2+2+2 - Theka
+  1130. 8/4 2+2+2+2 - Theka fast
+  1131. 8/4 2+2+2+2 - Dholak
+  1132. 8/4 2+2+2+2 - Dhol tasha
+  1133. 8/4 2+2+2+2 - Garba
+  1134. 8/4 2+2+2+2 - Bhajan
+  1135. 8/4 2+2+2+2 - Qawwali
+  1136. 8/4 2+2+2+2 - Tala claps
+  1137. 8/4 2+2+2+2 - Tisra nadai
+  1138. 8/4 2+2+2+2 - Chatusra nadai
+  1139. 8/4 2+2+2+2 - Khanda nadai
+  1140. 8/4 2+2+2+2 - Misra nadai
+  1141. 8/4 2+2+2+2 - Mridangam
+  1142. 8/4 2+2+2+2 - Sparse
+  1143. 8/4 2+2+2+2 - Percussion
+  1144. 8/8 Keherwa - Pulse
+  1145. 8/8 Keherwa - Rock
+  1146. 8/8 Keherwa - Rock push
+  1147. 8/8 Keherwa - Pop
+  1148. 8/8 Keherwa - Disco
+  1149. 8/8 Keherwa - Funk
+  1150. 8/8 Keherwa - Hip-hop
+  1151. 8/8 Keherwa - Trap
+  1152. 8/8 Keherwa - Reggae
+  1153. 8/8 Keherwa - Shuffle
+  1154. 8/8 Keherwa - Blues
+  1155. 8/8 Keherwa - Jazz
+  1156. 8/8 Keherwa - Half time
+  1157. 8/8 Keherwa - Fast hats
+  1158. 8/8 Keherwa - Open hats
+  1159. 8/8 Keherwa - Tresillo
+  1160. 8/8 Keherwa - Clave
+  1161. 8/8 Keherwa - Bossa
+  1162. 8/8 Keherwa - Ballad
+  1163. 8/8 Keherwa - Breakbeat
+  1164. 8/8 Keherwa - Dance
+  1165. 8/8 Keherwa - Samba
+  1166. 8/8 Keherwa - Reggaeton
+  1167. 8/8 Keherwa - Afrobeat
+  1168. 8/8 Keherwa - Country
+  1169. 8/8 Keherwa - Metal
+  1170. 8/8 Keherwa - Lo-fi
+  1171. 8/8 Keherwa - Theka
+  1172. 8/8 Keherwa - Theka fast
+  1173. 8/8 Keherwa - Dholak
+  1174. 8/8 Keherwa - Bhangra
+  1175. 8/8 Keherwa - Dhol tasha
+  1176. 8/8 Keherwa - Garba
+  1177. 8/8 Keherwa - Bhajan
+  1178. 8/8 Keherwa - Qawwali
+  1179. 8/8 Keherwa - Tala claps
+  1180. 8/8 Keherwa - Tisra nadai
+  1181. 8/8 Keherwa - Chatusra nadai
+  1182. 8/8 Keherwa - Khanda nadai
+  1183. 8/8 Keherwa - Misra nadai
+  1184. 8/8 Keherwa - Mridangam
+  1185. 8/8 Keherwa - Sparse
+  1186. 8/8 Keherwa - Percussion
+  1187. 8/8 3+3+2 - Pulse
+  1188. 8/8 3+3+2 - Rock
+  1189. 8/8 3+3+2 - Rock push
+  1190. 8/8 3+3+2 - Pop
+  1191. 8/8 3+3+2 - Disco
+  1192. 8/8 3+3+2 - Funk
+  1193. 8/8 3+3+2 - Hip-hop
+  1194. 8/8 3+3+2 - Trap
+  1195. 8/8 3+3+2 - Reggae
+  1196. 8/8 3+3+2 - Shuffle
+  1197. 8/8 3+3+2 - Blues
+  1198. 8/8 3+3+2 - Jazz
+  1199. 8/8 3+3+2 - Fast hats
+  1200. 8/8 3+3+2 - Open hats
+  1201. 8/8 3+3+2 - Tresillo
+  1202. 8/8 3+3+2 - Clave
+  1203. 8/8 3+3+2 - Bossa
+  1204. 8/8 3+3+2 - Ballad
+  1205. 8/8 3+3+2 - Breakbeat
+  1206. 8/8 3+3+2 - Dance
+  1207. 8/8 3+3+2 - Samba
+  1208. 8/8 3+3+2 - Afrobeat
+  1209. 8/8 3+3+2 - Country
+  1210. 8/8 3+3+2 - Metal
+  1211. 8/8 3+3+2 - Lo-fi
+  1212. 8/8 3+3+2 - Theka
+  1213. 8/8 3+3+2 - Theka fast
+  1214. 8/8 3+3+2 - Dholak
+  1215. 8/8 3+3+2 - Dhol tasha
+  1216. 8/8 3+3+2 - Garba
+  1217. 8/8 3+3+2 - Bhajan
+  1218. 8/8 3+3+2 - Qawwali
+  1219. 8/8 3+3+2 - Tala claps
+  1220. 8/8 3+3+2 - Tisra nadai
+  1221. 8/8 3+3+2 - Chatusra nadai
+  1222. 8/8 3+3+2 - Khanda nadai
+  1223. 8/8 3+3+2 - Misra nadai
+  1224. 8/8 3+3+2 - Mridangam
+  1225. 8/8 3+3+2 - Sparse
+  1226. 8/8 3+3+2 - Percussion
+  1227. 9/4 Sankeerna Chapu - Pulse
+  1228. 9/4 Sankeerna Chapu - Rock
+  1229. 9/4 Sankeerna Chapu - Rock push
+  1230. 9/4 Sankeerna Chapu - Pop
+  1231. 9/4 Sankeerna Chapu - Disco
+  1232. 9/4 Sankeerna Chapu - Funk
+  1233. 9/4 Sankeerna Chapu - Hip-hop
+  1234. 9/4 Sankeerna Chapu - Trap
+  1235. 9/4 Sankeerna Chapu - Reggae
+  1236. 9/4 Sankeerna Chapu - Shuffle
+  1237. 9/4 Sankeerna Chapu - Blues
+  1238. 9/4 Sankeerna Chapu - Jazz
+  1239. 9/4 Sankeerna Chapu - Half time
+  1240. 9/4 Sankeerna Chapu - Fast hats
+  1241. 9/4 Sankeerna Chapu - Open hats
+  1242. 9/4 Sankeerna Chapu - Tresillo
+  1243. 9/4 Sankeerna Chapu - Clave
+  1244. 9/4 Sankeerna Chapu - Bossa
+  1245. 9/4 Sankeerna Chapu - Ballad
+  1246. 9/4 Sankeerna Chapu - Breakbeat
+  1247. 9/4 Sankeerna Chapu - Dance
+  1248. 9/4 Sankeerna Chapu - Samba
+  1249. 9/4 Sankeerna Chapu - Reggaeton
+  1250. 9/4 Sankeerna Chapu - Afrobeat
+  1251. 9/4 Sankeerna Chapu - Country
+  1252. 9/4 Sankeerna Chapu - Metal
+  1253. 9/4 Sankeerna Chapu - Lo-fi
+  1254. 9/4 Sankeerna Chapu - Theka
+  1255. 9/4 Sankeerna Chapu - Theka fast
+  1256. 9/4 Sankeerna Chapu - Dholak
+  1257. 9/4 Sankeerna Chapu - Bhangra
+  1258. 9/4 Sankeerna Chapu - Dhol tasha
+  1259. 9/4 Sankeerna Chapu - Garba
+  1260. 9/4 Sankeerna Chapu - Bhajan
+  1261. 9/4 Sankeerna Chapu - Qawwali
+  1262. 9/4 Sankeerna Chapu - Tala claps
+  1263. 9/4 Sankeerna Chapu - Tisra nadai
+  1264. 9/4 Sankeerna Chapu - Chatusra nadai
+  1265. 9/4 Sankeerna Chapu - Khanda nadai
+  1266. 9/4 Sankeerna Chapu - Misra nadai
+  1267. 9/4 Sankeerna Chapu - Mridangam
+  1268. 9/4 Sankeerna Chapu - Sparse
+  1269. 9/4 Sankeerna Chapu - Percussion
+  1270. 9/4 Khanda Triputa - Pulse
+  1271. 9/4 Khanda Triputa - Rock
+  1272. 9/4 Khanda Triputa - Rock push
+  1273. 9/4 Khanda Triputa - Pop
+  1274. 9/4 Khanda Triputa - Disco
+  1275. 9/4 Khanda Triputa - Funk
+  1276. 9/4 Khanda Triputa - Hip-hop
+  1277. 9/4 Khanda Triputa - Trap
+  1278. 9/4 Khanda Triputa - Reggae
+  1279. 9/4 Khanda Triputa - Shuffle
+  1280. 9/4 Khanda Triputa - Blues
+  1281. 9/4 Khanda Triputa - Jazz
+  1282. 9/4 Khanda Triputa - Fast hats
+  1283. 9/4 Khanda Triputa - Open hats
+  1284. 9/4 Khanda Triputa - Tresillo
+  1285. 9/4 Khanda Triputa - Clave
+  1286. 9/4 Khanda Triputa - Bossa
+  1287. 9/4 Khanda Triputa - Ballad
+  1288. 9/4 Khanda Triputa - Breakbeat
+  1289. 9/4 Khanda Triputa - Dance
+  1290. 9/4 Khanda Triputa - Samba
+  1291. 9/4 Khanda Triputa - Afrobeat
+  1292. 9/4 Khanda Triputa - Country
+  1293. 9/4 Khanda Triputa - Metal
+  1294. 9/4 Khanda Triputa - Lo-fi
+  1295. 9/4 Khanda Triputa - Theka
+  1296. 9/4 Khanda Triputa - Theka fast
+  1297. 9/4 Khanda Triputa - Dholak
+  1298. 9/4 Khanda Triputa - Dhol tasha
+  1299. 9/4 Khanda Triputa - Garba
+  1300. 9/4 Khanda Triputa - Bhajan
+  1301. 9/4 Khanda Triputa - Qawwali
+  1302. 9/4 Khanda Triputa - Tala claps
+  1303. 9/4 Khanda Triputa - Tisra nadai
+  1304. 9/4 Khanda Triputa - Chatusra nadai
+  1305. 9/4 Khanda Triputa - Khanda nadai
+  1306. 9/4 Khanda Triputa - Misra nadai
+  1307. 9/4 Khanda Triputa - Mridangam
+  1308. 9/4 Khanda Triputa - Sparse
+  1309. 9/4 Khanda Triputa - Percussion
+  1310. 9/4 Matta - Pulse
+  1311. 9/4 Matta - Rock
+  1312. 9/4 Matta - Rock push
+  1313. 9/4 Matta - Pop
+  1314. 9/4 Matta - Disco
+  1315. 9/4 Matta - Funk
+  1316. 9/4 Matta - Hip-hop
+  1317. 9/4 Matta - Trap
+  1318. 9/4 Matta - Reggae
+  1319. 9/4 Matta - Shuffle
+  1320. 9/4 Matta - Blues
+  1321. 9/4 Matta - Jazz
+  1322. 9/4 Matta - Fast hats
+  1323. 9/4 Matta - Open hats
+  1324. 9/4 Matta - Tresillo
+  1325. 9/4 Matta - Clave
+  1326. 9/4 Matta - Bossa
+  1327. 9/4 Matta - Ballad
+  1328. 9/4 Matta - Breakbeat
+  1329. 9/4 Matta - Dance
+  1330. 9/4 Matta - Samba
+  1331. 9/4 Matta - Afrobeat
+  1332. 9/4 Matta - Country
+  1333. 9/4 Matta - Metal
+  1334. 9/4 Matta - Lo-fi
+  1335. 9/4 Matta - Theka
+  1336. 9/4 Matta - Theka fast
+  1337. 9/4 Matta - Dholak
+  1338. 9/4 Matta - Dhol tasha
+  1339. 9/4 Matta - Garba
+  1340. 9/4 Matta - Bhajan
+  1341. 9/4 Matta - Qawwali
+  1342. 9/4 Matta - Tala claps
+  1343. 9/4 Matta - Tisra nadai
+  1344. 9/4 Matta - Chatusra nadai
+  1345. 9/4 Matta - Khanda nadai
+  1346. 9/4 Matta - Misra nadai
+  1347. 9/4 Matta - Mridangam
+  1348. 9/4 Matta - Sparse
+  1349. 9/4 Matta - Percussion
+  1350. 9/8 3+3+3 - Pulse
+  1351. 9/8 3+3+3 - Rock
+  1352. 9/8 3+3+3 - Rock push
+  1353. 9/8 3+3+3 - Pop
+  1354. 9/8 3+3+3 - Disco
+  1355. 9/8 3+3+3 - Funk
+  1356. 9/8 3+3+3 - Hip-hop
+  1357. 9/8 3+3+3 - Trap
+  1358. 9/8 3+3+3 - Reggae
+  1359. 9/8 3+3+3 - Shuffle
+  1360. 9/8 3+3+3 - Blues
+  1361. 9/8 3+3+3 - Jazz
+  1362. 9/8 3+3+3 - Half time
+  1363. 9/8 3+3+3 - Fast hats
+  1364. 9/8 3+3+3 - Open hats
+  1365. 9/8 3+3+3 - Tresillo
+  1366. 9/8 3+3+3 - Clave
+  1367. 9/8 3+3+3 - Bossa
+  1368. 9/8 3+3+3 - Ballad
+  1369. 9/8 3+3+3 - Breakbeat
+  1370. 9/8 3+3+3 - Dance
+  1371. 9/8 3+3+3 - Samba
+  1372. 9/8 3+3+3 - Reggaeton
+  1373. 9/8 3+3+3 - Afrobeat
+  1374. 9/8 3+3+3 - Country
+  1375. 9/8 3+3+3 - Metal
+  1376. 9/8 3+3+3 - Lo-fi
+  1377. 9/8 3+3+3 - Theka
+  1378. 9/8 3+3+3 - Theka fast
+  1379. 9/8 3+3+3 - Dholak
+  1380. 9/8 3+3+3 - Bhangra
+  1381. 9/8 3+3+3 - Dhol tasha
+  1382. 9/8 3+3+3 - Garba
+  1383. 9/8 3+3+3 - Bhajan
+  1384. 9/8 3+3+3 - Qawwali
+  1385. 9/8 3+3+3 - Tala claps
+  1386. 9/8 3+3+3 - Tisra nadai
+  1387. 9/8 3+3+3 - Chatusra nadai
+  1388. 9/8 3+3+3 - Khanda nadai
+  1389. 9/8 3+3+3 - Misra nadai
+  1390. 9/8 3+3+3 - Mridangam
+  1391. 9/8 3+3+3 - Sparse
+  1392. 9/8 3+3+3 - Percussion
+  1393. 9/8 Blue Rondo - Pulse
+  1394. 9/8 Blue Rondo - Rock
+  1395. 9/8 Blue Rondo - Rock push
+  1396. 9/8 Blue Rondo - Pop
+  1397. 9/8 Blue Rondo - Disco
+  1398. 9/8 Blue Rondo - Funk
+  1399. 9/8 Blue Rondo - Hip-hop
+  1400. 9/8 Blue Rondo - Trap
+  1401. 9/8 Blue Rondo - Reggae
+  1402. 9/8 Blue Rondo - Shuffle
+  1403. 9/8 Blue Rondo - Blues
+  1404. 9/8 Blue Rondo - Jazz
+  1405. 9/8 Blue Rondo - Fast hats
+  1406. 9/8 Blue Rondo - Open hats
+  1407. 9/8 Blue Rondo - Tresillo
+  1408. 9/8 Blue Rondo - Clave
+  1409. 9/8 Blue Rondo - Bossa
+  1410. 9/8 Blue Rondo - Ballad
+  1411. 9/8 Blue Rondo - Breakbeat
+  1412. 9/8 Blue Rondo - Dance
+  1413. 9/8 Blue Rondo - Samba
+  1414. 9/8 Blue Rondo - Afrobeat
+  1415. 9/8 Blue Rondo - Country
+  1416. 9/8 Blue Rondo - Metal
+  1417. 9/8 Blue Rondo - Lo-fi
+  1418. 9/8 Blue Rondo - Theka
+  1419. 9/8 Blue Rondo - Theka fast
+  1420. 9/8 Blue Rondo - Dholak
+  1421. 9/8 Blue Rondo - Dhol tasha
+  1422. 9/8 Blue Rondo - Garba
+  1423. 9/8 Blue Rondo - Bhajan
+  1424. 9/8 Blue Rondo - Qawwali
+  1425. 9/8 Blue Rondo - Tala claps
+  1426. 9/8 Blue Rondo - Tisra nadai
+  1427. 9/8 Blue Rondo - Chatusra nadai
+  1428. 9/8 Blue Rondo - Khanda nadai
+  1429. 9/8 Blue Rondo - Misra nadai
+  1430. 9/8 Blue Rondo - Mridangam
+  1431. 9/8 Blue Rondo - Sparse
+  1432. 9/8 Blue Rondo - Percussion
+  1433. 10/4 Jhaptal - Pulse
+  1434. 10/4 Jhaptal - Rock
+  1435. 10/4 Jhaptal - Rock push
+  1436. 10/4 Jhaptal - Pop
+  1437. 10/4 Jhaptal - Disco
+  1438. 10/4 Jhaptal - Funk
+  1439. 10/4 Jhaptal - Hip-hop
+  1440. 10/4 Jhaptal - Trap
+  1441. 10/4 Jhaptal - Reggae
+  1442. 10/4 Jhaptal - Shuffle
+  1443. 10/4 Jhaptal - Blues
+  1444. 10/4 Jhaptal - Jazz
+  1445. 10/4 Jhaptal - Half time
+  1446. 10/4 Jhaptal - Fast hats
+  1447. 10/4 Jhaptal - Open hats
+  1448. 10/4 Jhaptal - Tresillo
+  1449. 10/4 Jhaptal - Clave
+  1450. 10/4 Jhaptal - Bossa
+  1451. 10/4 Jhaptal - Ballad
+  1452. 10/4 Jhaptal - Breakbeat
+  1453. 10/4 Jhaptal - Dance
+  1454. 10/4 Jhaptal - Samba
+  1455. 10/4 Jhaptal - Reggaeton
+  1456. 10/4 Jhaptal - Afrobeat
+  1457. 10/4 Jhaptal - Country
+  1458. 10/4 Jhaptal - Metal
+  1459. 10/4 Jhaptal - Lo-fi
+  1460. 10/4 Jhaptal - Theka
+  1461. 10/4 Jhaptal - Theka fast
+  1462. 10/4 Jhaptal - Dholak
+  1463. 10/4 Jhaptal - Bhangra
+  1464. 10/4 Jhaptal - Dhol tasha
+  1465. 10/4 Jhaptal - Garba
+  1466. 10/4 Jhaptal - Bhajan
+  1467. 10/4 Jhaptal - Qawwali
+  1468. 10/4 Jhaptal - Tala claps
+  1469. 10/4 Jhaptal - Tisra nadai
+  1470. 10/4 Jhaptal - Chatusra nadai
+  1471. 10/4 Jhaptal - Khanda nadai
+  1472. 10/4 Jhaptal - Misra nadai
+  1473. 10/4 Jhaptal - Mridangam
+  1474. 10/4 Jhaptal - Sparse
+  1475. 10/4 Jhaptal - Percussion
+  1476. 10/4 5+5 - Pulse
+  1477. 10/4 5+5 - Rock
+  1478. 10/4 5+5 - Rock push
+  1479. 10/4 5+5 - Pop
+  1480. 10/4 5+5 - Disco
+  1481. 10/4 5+5 - Funk
+  1482. 10/4 5+5 - Hip-hop
+  1483. 10/4 5+5 - Trap
+  1484. 10/4 5+5 - Reggae
+  1485. 10/4 5+5 - Shuffle
+  1486. 10/4 5+5 - Blues
+  1487. 10/4 5+5 - Jazz
+  1488. 10/4 5+5 - Fast hats
+  1489. 10/4 5+5 - Open hats
+  1490. 10/4 5+5 - Tresillo
+  1491. 10/4 5+5 - Clave
+  1492. 10/4 5+5 - Bossa
+  1493. 10/4 5+5 - Ballad
+  1494. 10/4 5+5 - Breakbeat
+  1495. 10/4 5+5 - Dance
+  1496. 10/4 5+5 - Samba
+  1497. 10/4 5+5 - Afrobeat
+  1498. 10/4 5+5 - Country
+  1499. 10/4 5+5 - Metal
+  1500. 10/4 5+5 - Lo-fi
+  1501. 10/4 5+5 - Theka
+  1502. 10/4 5+5 - Theka fast
+  1503. 10/4 5+5 - Dholak
+  1504. 10/4 5+5 - Dhol tasha
+  1505. 10/4 5+5 - Garba
+  1506. 10/4 5+5 - Bhajan
+  1507. 10/4 5+5 - Qawwali
+  1508. 10/4 5+5 - Tala claps
+  1509. 10/4 5+5 - Tisra nadai
+  1510. 10/4 5+5 - Chatusra nadai
+  1511. 10/4 5+5 - Khanda nadai
+  1512. 10/4 5+5 - Misra nadai
+  1513. 10/4 5+5 - Mridangam
+  1514. 10/4 5+5 - Sparse
+  1515. 10/4 5+5 - Percussion
+  1516. 10/4 Sooltal - Pulse
+  1517. 10/4 Sooltal - Rock
+  1518. 10/4 Sooltal - Rock push
+  1519. 10/4 Sooltal - Pop
+  1520. 10/4 Sooltal - Disco
+  1521. 10/4 Sooltal - Funk
+  1522. 10/4 Sooltal - Hip-hop
+  1523. 10/4 Sooltal - Trap
+  1524. 10/4 Sooltal - Reggae
+  1525. 10/4 Sooltal - Shuffle
+  1526. 10/4 Sooltal - Blues
+  1527. 10/4 Sooltal - Jazz
+  1528. 10/4 Sooltal - Fast hats
+  1529. 10/4 Sooltal - Open hats
+  1530. 10/4 Sooltal - Tresillo
+  1531. 10/4 Sooltal - Clave
+  1532. 10/4 Sooltal - Bossa
+  1533. 10/4 Sooltal - Ballad
+  1534. 10/4 Sooltal - Breakbeat
+  1535. 10/4 Sooltal - Dance
+  1536. 10/4 Sooltal - Samba
+  1537. 10/4 Sooltal - Afrobeat
+  1538. 10/4 Sooltal - Country
+  1539. 10/4 Sooltal - Metal
+  1540. 10/4 Sooltal - Lo-fi
+  1541. 10/4 Sooltal - Theka
+  1542. 10/4 Sooltal - Theka fast
+  1543. 10/4 Sooltal - Dholak
+  1544. 10/4 Sooltal - Dhol tasha
+  1545. 10/4 Sooltal - Garba
+  1546. 10/4 Sooltal - Bhajan
+  1547. 10/4 Sooltal - Qawwali
+  1548. 10/4 Sooltal - Tala claps
+  1549. 10/4 Sooltal - Tisra nadai
+  1550. 10/4 Sooltal - Chatusra nadai
+  1551. 10/4 Sooltal - Khanda nadai
+  1552. 10/4 Sooltal - Misra nadai
+  1553. 10/4 Sooltal - Mridangam
+  1554. 10/4 Sooltal - Sparse
+  1555. 10/4 Sooltal - Percussion
+  1556. 10/4 Chatusra Matya - Pulse
+  1557. 10/4 Chatusra Matya - Rock
+  1558. 10/4 Chatusra Matya - Rock push
+  1559. 10/4 Chatusra Matya - Pop
+  1560. 10/4 Chatusra Matya - Disco
+  1561. 10/4 Chatusra Matya - Funk
+  1562. 10/4 Chatusra Matya - Hip-hop
+  1563. 10/4 Chatusra Matya - Trap
+  1564. 10/4 Chatusra Matya - Reggae
+  1565. 10/4 Chatusra Matya - Shuffle
+  1566. 10/4 Chatusra Matya - Blues
+  1567. 10/4 Chatusra Matya - Jazz
+  1568. 10/4 Chatusra Matya - Fast hats
+  1569. 10/4 Chatusra Matya - Open hats
+  1570. 10/4 Chatusra Matya - Tresillo
+  1571. 10/4 Chatusra Matya - Clave
+  1572. 10/4 Chatusra Matya - Bossa
+  1573. 10/4 Chatusra Matya - Ballad
+  1574. 10/4 Chatusra Matya - Breakbeat
+  1575. 10/4 Chatusra Matya - Dance
+  1576. 10/4 Chatusra Matya - Samba
+  1577. 10/4 Chatusra Matya - Afrobeat
+  1578. 10/4 Chatusra Matya - Country
+  1579. 10/4 Chatusra Matya - Metal
+  1580. 10/4 Chatusra Matya - Lo-fi
+  1581. 10/4 Chatusra Matya - Theka
+  1582. 10/4 Chatusra Matya - Theka fast
+  1583. 10/4 Chatusra Matya - Dholak
+  1584. 10/4 Chatusra Matya - Dhol tasha
+  1585. 10/4 Chatusra Matya - Garba
+  1586. 10/4 Chatusra Matya - Bhajan
+  1587. 10/4 Chatusra Matya - Qawwali
+  1588. 10/4 Chatusra Matya - Tala claps
+  1589. 10/4 Chatusra Matya - Tisra nadai
+  1590. 10/4 Chatusra Matya - Chatusra nadai
+  1591. 10/4 Chatusra Matya - Khanda nadai
+  1592. 10/4 Chatusra Matya - Misra nadai
+  1593. 10/4 Chatusra Matya - Mridangam
+  1594. 10/4 Chatusra Matya - Sparse
+  1595. 10/4 Chatusra Matya - Percussion
+  1596. 10/8 3+2+3+2 - Pulse
+  1597. 10/8 3+2+3+2 - Rock
+  1598. 10/8 3+2+3+2 - Rock push
+  1599. 10/8 3+2+3+2 - Pop
+  1600. 10/8 3+2+3+2 - Disco
+  1601. 10/8 3+2+3+2 - Funk
+  1602. 10/8 3+2+3+2 - Hip-hop
+  1603. 10/8 3+2+3+2 - Trap
+  1604. 10/8 3+2+3+2 - Reggae
+  1605. 10/8 3+2+3+2 - Shuffle
+  1606. 10/8 3+2+3+2 - Blues
+  1607. 10/8 3+2+3+2 - Jazz
+  1608. 10/8 3+2+3+2 - Half time
+  1609. 10/8 3+2+3+2 - Fast hats
+  1610. 10/8 3+2+3+2 - Open hats
+  1611. 10/8 3+2+3+2 - Tresillo
+  1612. 10/8 3+2+3+2 - Clave
+  1613. 10/8 3+2+3+2 - Bossa
+  1614. 10/8 3+2+3+2 - Ballad
+  1615. 10/8 3+2+3+2 - Breakbeat
+  1616. 10/8 3+2+3+2 - Dance
+  1617. 10/8 3+2+3+2 - Samba
+  1618. 10/8 3+2+3+2 - Reggaeton
+  1619. 10/8 3+2+3+2 - Afrobeat
+  1620. 10/8 3+2+3+2 - Country
+  1621. 10/8 3+2+3+2 - Metal
+  1622. 10/8 3+2+3+2 - Lo-fi
+  1623. 10/8 3+2+3+2 - Theka
+  1624. 10/8 3+2+3+2 - Theka fast
+  1625. 10/8 3+2+3+2 - Dholak
+  1626. 10/8 3+2+3+2 - Bhangra
+  1627. 10/8 3+2+3+2 - Dhol tasha
+  1628. 10/8 3+2+3+2 - Garba
+  1629. 10/8 3+2+3+2 - Bhajan
+  1630. 10/8 3+2+3+2 - Qawwali
+  1631. 10/8 3+2+3+2 - Tala claps
+  1632. 10/8 3+2+3+2 - Tisra nadai
+  1633. 10/8 3+2+3+2 - Chatusra nadai
+  1634. 10/8 3+2+3+2 - Khanda nadai
+  1635. 10/8 3+2+3+2 - Misra nadai
+  1636. 10/8 3+2+3+2 - Mridangam
+  1637. 10/8 3+2+3+2 - Sparse
+  1638. 10/8 3+2+3+2 - Percussion
+  1639. 11/4 Misra Triputa - Pulse
+  1640. 11/4 Misra Triputa - Rock
+  1641. 11/4 Misra Triputa - Rock push
+  1642. 11/4 Misra Triputa - Pop
+  1643. 11/4 Misra Triputa - Disco
+  1644. 11/4 Misra Triputa - Funk
+  1645. 11/4 Misra Triputa - Hip-hop
+  1646. 11/4 Misra Triputa - Trap
+  1647. 11/4 Misra Triputa - Reggae
+  1648. 11/4 Misra Triputa - Shuffle
+  1649. 11/4 Misra Triputa - Blues
+  1650. 11/4 Misra Triputa - Jazz
+  1651. 11/4 Misra Triputa - Half time
+  1652. 11/4 Misra Triputa - Fast hats
+  1653. 11/4 Misra Triputa - Open hats
+  1654. 11/4 Misra Triputa - Tresillo
+  1655. 11/4 Misra Triputa - Clave
+  1656. 11/4 Misra Triputa - Bossa
+  1657. 11/4 Misra Triputa - Ballad
+  1658. 11/4 Misra Triputa - Breakbeat
+  1659. 11/4 Misra Triputa - Dance
+  1660. 11/4 Misra Triputa - Samba
+  1661. 11/4 Misra Triputa - Reggaeton
+  1662. 11/4 Misra Triputa - Afrobeat
+  1663. 11/4 Misra Triputa - Country
+  1664. 11/4 Misra Triputa - Metal
+  1665. 11/4 Misra Triputa - Lo-fi
+  1666. 11/4 Misra Triputa - Theka
+  1667. 11/4 Misra Triputa - Theka fast
+  1668. 11/4 Misra Triputa - Dholak
+  1669. 11/4 Misra Triputa - Bhangra
+  1670. 11/4 Misra Triputa - Dhol tasha
+  1671. 11/4 Misra Triputa - Garba
+  1672. 11/4 Misra Triputa - Bhajan
+  1673. 11/4 Misra Triputa - Qawwali
+  1674. 11/4 Misra Triputa - Tala claps
+  1675. 11/4 Misra Triputa - Tisra nadai
+  1676. 11/4 Misra Triputa - Chatusra nadai
+  1677. 11/4 Misra Triputa - Khanda nadai
+  1678. 11/4 Misra Triputa - Misra nadai
+  1679. 11/4 Misra Triputa - Mridangam
+  1680. 11/4 Misra Triputa - Sparse
+  1681. 11/4 Misra Triputa - Percussion
+  1682. 11/4 4+4+3 - Pulse
+  1683. 11/4 4+4+3 - Rock
+  1684. 11/4 4+4+3 - Rock push
+  1685. 11/4 4+4+3 - Pop
+  1686. 11/4 4+4+3 - Disco
+  1687. 11/4 4+4+3 - Funk
+  1688. 11/4 4+4+3 - Hip-hop
+  1689. 11/4 4+4+3 - Trap
+  1690. 11/4 4+4+3 - Reggae
+  1691. 11/4 4+4+3 - Shuffle
+  1692. 11/4 4+4+3 - Blues
+  1693. 11/4 4+4+3 - Jazz
+  1694. 11/4 4+4+3 - Fast hats
+  1695. 11/4 4+4+3 - Open hats
+  1696. 11/4 4+4+3 - Tresillo
+  1697. 11/4 4+4+3 - Clave
+  1698. 11/4 4+4+3 - Bossa
+  1699. 11/4 4+4+3 - Ballad
+  1700. 11/4 4+4+3 - Breakbeat
+  1701. 11/4 4+4+3 - Dance
+  1702. 11/4 4+4+3 - Samba
+  1703. 11/4 4+4+3 - Afrobeat
+  1704. 11/4 4+4+3 - Country
+  1705. 11/4 4+4+3 - Metal
+  1706. 11/4 4+4+3 - Lo-fi
+  1707. 11/4 4+4+3 - Theka
+  1708. 11/4 4+4+3 - Theka fast
+  1709. 11/4 4+4+3 - Dholak
+  1710. 11/4 4+4+3 - Dhol tasha
+  1711. 11/4 4+4+3 - Garba
+  1712. 11/4 4+4+3 - Bhajan
+  1713. 11/4 4+4+3 - Qawwali
+  1714. 11/4 4+4+3 - Tala claps
+  1715. 11/4 4+4+3 - Tisra nadai
+  1716. 11/4 4+4+3 - Chatusra nadai
+  1717. 11/4 4+4+3 - Khanda nadai
+  1718. 11/4 4+4+3 - Misra nadai
+  1719. 11/4 4+4+3 - Mridangam
+  1720. 11/4 4+4+3 - Sparse
+  1721. 11/4 4+4+3 - Percussion
+  1722. 11/8 Kopanitsa - Pulse
+  1723. 11/8 Kopanitsa - Rock
+  1724. 11/8 Kopanitsa - Rock push
+  1725. 11/8 Kopanitsa - Pop
+  1726. 11/8 Kopanitsa - Disco
+  1727. 11/8 Kopanitsa - Funk
+  1728. 11/8 Kopanitsa - Hip-hop
+  1729. 11/8 Kopanitsa - Trap
+  1730. 11/8 Kopanitsa - Reggae
+  1731. 11/8 Kopanitsa - Shuffle
+  1732. 11/8 Kopanitsa - Blues
+  1733. 11/8 Kopanitsa - Jazz
+  1734. 11/8 Kopanitsa - Half time
+  1735. 11/8 Kopanitsa - Fast hats
+  1736. 11/8 Kopanitsa - Open hats
+  1737. 11/8 Kopanitsa - Tresillo
+  1738. 11/8 Kopanitsa - Clave
+  1739. 11/8 Kopanitsa - Bossa
+  1740. 11/8 Kopanitsa - Ballad
+  1741. 11/8 Kopanitsa - Breakbeat
+  1742. 11/8 Kopanitsa - Dance
+  1743. 11/8 Kopanitsa - Samba
+  1744. 11/8 Kopanitsa - Reggaeton
+  1745. 11/8 Kopanitsa - Afrobeat
+  1746. 11/8 Kopanitsa - Country
+  1747. 11/8 Kopanitsa - Metal
+  1748. 11/8 Kopanitsa - Lo-fi
+  1749. 11/8 Kopanitsa - Theka
+  1750. 11/8 Kopanitsa - Theka fast
+  1751. 11/8 Kopanitsa - Dholak
+  1752. 11/8 Kopanitsa - Bhangra
+  1753. 11/8 Kopanitsa - Dhol tasha
+  1754. 11/8 Kopanitsa - Garba
+  1755. 11/8 Kopanitsa - Bhajan
+  1756. 11/8 Kopanitsa - Qawwali
+  1757. 11/8 Kopanitsa - Tala claps
+  1758. 11/8 Kopanitsa - Tisra nadai
+  1759. 11/8 Kopanitsa - Chatusra nadai
+  1760. 11/8 Kopanitsa - Khanda nadai
+  1761. 11/8 Kopanitsa - Misra nadai
+  1762. 11/8 Kopanitsa - Mridangam
+  1763. 11/8 Kopanitsa - Sparse
+  1764. 11/8 Kopanitsa - Percussion
+  1765. 11/8 3+3+3+2 - Pulse
+  1766. 11/8 3+3+3+2 - Rock
+  1767. 11/8 3+3+3+2 - Rock push
+  1768. 11/8 3+3+3+2 - Pop
+  1769. 11/8 3+3+3+2 - Disco
+  1770. 11/8 3+3+3+2 - Funk
+  1771. 11/8 3+3+3+2 - Hip-hop
+  1772. 11/8 3+3+3+2 - Trap
+  1773. 11/8 3+3+3+2 - Reggae
+  1774. 11/8 3+3+3+2 - Shuffle
+  1775. 11/8 3+3+3+2 - Blues
+  1776. 11/8 3+3+3+2 - Jazz
+  1777. 11/8 3+3+3+2 - Fast hats
+  1778. 11/8 3+3+3+2 - Open hats
+  1779. 11/8 3+3+3+2 - Tresillo
+  1780. 11/8 3+3+3+2 - Clave
+  1781. 11/8 3+3+3+2 - Bossa
+  1782. 11/8 3+3+3+2 - Ballad
+  1783. 11/8 3+3+3+2 - Breakbeat
+  1784. 11/8 3+3+3+2 - Dance
+  1785. 11/8 3+3+3+2 - Samba
+  1786. 11/8 3+3+3+2 - Afrobeat
+  1787. 11/8 3+3+3+2 - Country
+  1788. 11/8 3+3+3+2 - Metal
+  1789. 11/8 3+3+3+2 - Lo-fi
+  1790. 11/8 3+3+3+2 - Theka
+  1791. 11/8 3+3+3+2 - Theka fast
+  1792. 11/8 3+3+3+2 - Dholak
+  1793. 11/8 3+3+3+2 - Dhol tasha
+  1794. 11/8 3+3+3+2 - Garba
+  1795. 11/8 3+3+3+2 - Bhajan
+  1796. 11/8 3+3+3+2 - Qawwali
+  1797. 11/8 3+3+3+2 - Tala claps
+  1798. 11/8 3+3+3+2 - Tisra nadai
+  1799. 11/8 3+3+3+2 - Chatusra nadai
+  1800. 11/8 3+3+3+2 - Khanda nadai
+  1801. 11/8 3+3+3+2 - Misra nadai
+  1802. 11/8 3+3+3+2 - Mridangam
+  1803. 11/8 3+3+3+2 - Sparse
+  1804. 11/8 3+3+3+2 - Percussion
+  1805. 12/4 Ektaal / Chautal - Pulse
+  1806. 12/4 Ektaal / Chautal - Rock
+  1807. 12/4 Ektaal / Chautal - Rock push
+  1808. 12/4 Ektaal / Chautal - Pop
+  1809. 12/4 Ektaal / Chautal - Disco
+  1810. 12/4 Ektaal / Chautal - Funk
+  1811. 12/4 Ektaal / Chautal - Hip-hop
+  1812. 12/4 Ektaal / Chautal - Trap
+  1813. 12/4 Ektaal / Chautal - Reggae
+  1814. 12/4 Ektaal / Chautal - Shuffle
+  1815. 12/4 Ektaal / Chautal - Blues
+  1816. 12/4 Ektaal / Chautal - Jazz
+  1817. 12/4 Ektaal / Chautal - Half time
+  1818. 12/4 Ektaal / Chautal - Fast hats
+  1819. 12/4 Ektaal / Chautal - Open hats
+  1820. 12/4 Ektaal / Chautal - Tresillo
+  1821. 12/4 Ektaal / Chautal - Clave
+  1822. 12/4 Ektaal / Chautal - Bossa
+  1823. 12/4 Ektaal / Chautal - Ballad
+  1824. 12/4 Ektaal / Chautal - Breakbeat
+  1825. 12/4 Ektaal / Chautal - Dance
+  1826. 12/4 Ektaal / Chautal - Samba
+  1827. 12/4 Ektaal / Chautal - Reggaeton
+  1828. 12/4 Ektaal / Chautal - Afrobeat
+  1829. 12/4 Ektaal / Chautal - Country
+  1830. 12/4 Ektaal / Chautal - Metal
+  1831. 12/4 Ektaal / Chautal - Lo-fi
+  1832. 12/4 Ektaal / Chautal - Theka
+  1833. 12/4 Ektaal / Chautal - Theka fast
+  1834. 12/4 Ektaal / Chautal - Dholak
+  1835. 12/4 Ektaal / Chautal - Bhangra
+  1836. 12/4 Ektaal / Chautal - Dhol tasha
+  1837. 12/4 Ektaal / Chautal - Garba
+  1838. 12/4 Ektaal / Chautal - Bhajan
+  1839. 12/4 Ektaal / Chautal - Qawwali
+  1840. 12/4 Ektaal / Chautal - Tala claps
+  1841. 12/4 Ektaal / Chautal - Tisra nadai
+  1842. 12/4 Ektaal / Chautal - Chatusra nadai
+  1843. 12/4 Ektaal / Chautal - Khanda nadai
+  1844. 12/4 Ektaal / Chautal - Misra nadai
+  1845. 12/4 Ektaal / Chautal - Mridangam
+  1846. 12/4 Ektaal / Chautal - Sparse
+  1847. 12/4 Ektaal / Chautal - Percussion
+  1848. 12/4 4+4+4 - Pulse
+  1849. 12/4 4+4+4 - Rock
+  1850. 12/4 4+4+4 - Rock push
+  1851. 12/4 4+4+4 - Pop
+  1852. 12/4 4+4+4 - Disco
+  1853. 12/4 4+4+4 - Funk
+  1854. 12/4 4+4+4 - Hip-hop
+  1855. 12/4 4+4+4 - Trap
+  1856. 12/4 4+4+4 - Reggae
+  1857. 12/4 4+4+4 - Shuffle
+  1858. 12/4 4+4+4 - Blues
+  1859. 12/4 4+4+4 - Jazz
+  1860. 12/4 4+4+4 - Fast hats
+  1861. 12/4 4+4+4 - Open hats
+  1862. 12/4 4+4+4 - Tresillo
+  1863. 12/4 4+4+4 - Clave
+  1864. 12/4 4+4+4 - Bossa
+  1865. 12/4 4+4+4 - Ballad
+  1866. 12/4 4+4+4 - Breakbeat
+  1867. 12/4 4+4+4 - Dance
+  1868. 12/4 4+4+4 - Samba
+  1869. 12/4 4+4+4 - Afrobeat
+  1870. 12/4 4+4+4 - Country
+  1871. 12/4 4+4+4 - Metal
+  1872. 12/4 4+4+4 - Lo-fi
+  1873. 12/4 4+4+4 - Theka
+  1874. 12/4 4+4+4 - Theka fast
+  1875. 12/4 4+4+4 - Dholak
+  1876. 12/4 4+4+4 - Dhol tasha
+  1877. 12/4 4+4+4 - Garba
+  1878. 12/4 4+4+4 - Bhajan
+  1879. 12/4 4+4+4 - Qawwali
+  1880. 12/4 4+4+4 - Tala claps
+  1881. 12/4 4+4+4 - Tisra nadai
+  1882. 12/4 4+4+4 - Chatusra nadai
+  1883. 12/4 4+4+4 - Khanda nadai
+  1884. 12/4 4+4+4 - Misra nadai
+  1885. 12/4 4+4+4 - Mridangam
+  1886. 12/4 4+4+4 - Sparse
+  1887. 12/4 4+4+4 - Percussion
+  1888. 12/4 6+6 - Pulse
+  1889. 12/4 6+6 - Rock
+  1890. 12/4 6+6 - Rock push
+  1891. 12/4 6+6 - Pop
+  1892. 12/4 6+6 - Disco
+  1893. 12/4 6+6 - Funk
+  1894. 12/4 6+6 - Hip-hop
+  1895. 12/4 6+6 - Trap
+  1896. 12/4 6+6 - Reggae
+  1897. 12/4 6+6 - Shuffle
+  1898. 12/4 6+6 - Blues
+  1899. 12/4 6+6 - Jazz
+  1900. 12/4 6+6 - Fast hats
+  1901. 12/4 6+6 - Open hats
+  1902. 12/4 6+6 - Tresillo
+  1903. 12/4 6+6 - Clave
+  1904. 12/4 6+6 - Bossa
+  1905. 12/4 6+6 - Ballad
+  1906. 12/4 6+6 - Breakbeat
+  1907. 12/4 6+6 - Dance
+  1908. 12/4 6+6 - Samba
+  1909. 12/4 6+6 - Afrobeat
+  1910. 12/4 6+6 - Country
+  1911. 12/4 6+6 - Metal
+  1912. 12/4 6+6 - Lo-fi
+  1913. 12/4 6+6 - Theka
+  1914. 12/4 6+6 - Theka fast
+  1915. 12/4 6+6 - Dholak
+  1916. 12/4 6+6 - Dhol tasha
+  1917. 12/4 6+6 - Garba
+  1918. 12/4 6+6 - Bhajan
+  1919. 12/4 6+6 - Qawwali
+  1920. 12/4 6+6 - Tala claps
+  1921. 12/4 6+6 - Tisra nadai
+  1922. 12/4 6+6 - Chatusra nadai
+  1923. 12/4 6+6 - Khanda nadai
+  1924. 12/4 6+6 - Misra nadai
+  1925. 12/4 6+6 - Mridangam
+  1926. 12/4 6+6 - Sparse
+  1927. 12/4 6+6 - Percussion
+  1928. 12/4 Chatusra Ata - Pulse
+  1929. 12/4 Chatusra Ata - Rock
+  1930. 12/4 Chatusra Ata - Rock push
+  1931. 12/4 Chatusra Ata - Pop
+  1932. 12/4 Chatusra Ata - Disco
+  1933. 12/4 Chatusra Ata - Funk
+  1934. 12/4 Chatusra Ata - Hip-hop
+  1935. 12/4 Chatusra Ata - Trap
+  1936. 12/4 Chatusra Ata - Reggae
+  1937. 12/4 Chatusra Ata - Shuffle
+  1938. 12/4 Chatusra Ata - Blues
+  1939. 12/4 Chatusra Ata - Jazz
+  1940. 12/4 Chatusra Ata - Fast hats
+  1941. 12/4 Chatusra Ata - Open hats
+  1942. 12/4 Chatusra Ata - Tresillo
+  1943. 12/4 Chatusra Ata - Clave
+  1944. 12/4 Chatusra Ata - Bossa
+  1945. 12/4 Chatusra Ata - Ballad
+  1946. 12/4 Chatusra Ata - Breakbeat
+  1947. 12/4 Chatusra Ata - Dance
+  1948. 12/4 Chatusra Ata - Samba
+  1949. 12/4 Chatusra Ata - Afrobeat
+  1950. 12/4 Chatusra Ata - Country
+  1951. 12/4 Chatusra Ata - Metal
+  1952. 12/4 Chatusra Ata - Lo-fi
+  1953. 12/4 Chatusra Ata - Theka
+  1954. 12/4 Chatusra Ata - Theka fast
+  1955. 12/4 Chatusra Ata - Dholak
+  1956. 12/4 Chatusra Ata - Dhol tasha
+  1957. 12/4 Chatusra Ata - Garba
+  1958. 12/4 Chatusra Ata - Bhajan
+  1959. 12/4 Chatusra Ata - Qawwali
+  1960. 12/4 Chatusra Ata - Tala claps
+  1961. 12/4 Chatusra Ata - Tisra nadai
+  1962. 12/4 Chatusra Ata - Chatusra nadai
+  1963. 12/4 Chatusra Ata - Khanda nadai
+  1964. 12/4 Chatusra Ata - Misra nadai
+  1965. 12/4 Chatusra Ata - Mridangam
+  1966. 12/4 Chatusra Ata - Sparse
+  1967. 12/4 Chatusra Ata - Percussion
+  1968. 12/8 3+3+3+3 - Pulse
+  1969. 12/8 3+3+3+3 - Rock
+  1970. 12/8 3+3+3+3 - Rock push
+  1971. 12/8 3+3+3+3 - Pop
+  1972. 12/8 3+3+3+3 - Disco
+  1973. 12/8 3+3+3+3 - Funk
+  1974. 12/8 3+3+3+3 - Hip-hop
+  1975. 12/8 3+3+3+3 - Trap
+  1976. 12/8 3+3+3+3 - Reggae
+  1977. 12/8 3+3+3+3 - Shuffle
+  1978. 12/8 3+3+3+3 - Blues
+  1979. 12/8 3+3+3+3 - Jazz
+  1980. 12/8 3+3+3+3 - Half time
+  1981. 12/8 3+3+3+3 - Fast hats
+  1982. 12/8 3+3+3+3 - Open hats
+  1983. 12/8 3+3+3+3 - Tresillo
+  1984. 12/8 3+3+3+3 - Clave
+  1985. 12/8 3+3+3+3 - Bossa
+  1986. 12/8 3+3+3+3 - Ballad
+  1987. 12/8 3+3+3+3 - Breakbeat
+  1988. 12/8 3+3+3+3 - Dance
+  1989. 12/8 3+3+3+3 - Samba
+  1990. 12/8 3+3+3+3 - Reggaeton
+  1991. 12/8 3+3+3+3 - Afrobeat
+  1992. 12/8 3+3+3+3 - Country
+  1993. 12/8 3+3+3+3 - Metal
+  1994. 12/8 3+3+3+3 - Lo-fi
+  1995. 12/8 3+3+3+3 - Theka
+  1996. 12/8 3+3+3+3 - Theka fast
+  1997. 12/8 3+3+3+3 - Dholak
+  1998. 12/8 3+3+3+3 - Bhangra
+  1999. 12/8 3+3+3+3 - Dhol tasha
+  2000. 12/8 3+3+3+3 - Garba
+  2001. 12/8 3+3+3+3 - Bhajan
+  2002. 12/8 3+3+3+3 - Qawwali
+  2003. 12/8 3+3+3+3 - Tala claps
+  2004. 12/8 3+3+3+3 - Tisra nadai
+  2005. 12/8 3+3+3+3 - Chatusra nadai
+  2006. 12/8 3+3+3+3 - Khanda nadai
+  2007. 12/8 3+3+3+3 - Misra nadai
+  2008. 12/8 3+3+3+3 - Mridangam
+  2009. 12/8 3+3+3+3 - Sparse
+  2010. 12/8 3+3+3+3 - Percussion
+  2011. 13/4 Sankeerna Triputa - Pulse
+  2012. 13/4 Sankeerna Triputa - Rock
+  2013. 13/4 Sankeerna Triputa - Rock push
+  2014. 13/4 Sankeerna Triputa - Pop
+  2015. 13/4 Sankeerna Triputa - Disco
+  2016. 13/4 Sankeerna Triputa - Funk
+  2017. 13/4 Sankeerna Triputa - Hip-hop
+  2018. 13/4 Sankeerna Triputa - Trap
+  2019. 13/4 Sankeerna Triputa - Reggae
+  2020. 13/4 Sankeerna Triputa - Shuffle
+  2021. 13/4 Sankeerna Triputa - Blues
+  2022. 13/4 Sankeerna Triputa - Jazz
+  2023. 13/4 Sankeerna Triputa - Half time
+  2024. 13/4 Sankeerna Triputa - Fast hats
+  2025. 13/4 Sankeerna Triputa - Open hats
+  2026. 13/4 Sankeerna Triputa - Tresillo
+  2027. 13/4 Sankeerna Triputa - Clave
+  2028. 13/4 Sankeerna Triputa - Bossa
+  2029. 13/4 Sankeerna Triputa - Ballad
+  2030. 13/4 Sankeerna Triputa - Breakbeat
+  2031. 13/4 Sankeerna Triputa - Dance
+  2032. 13/4 Sankeerna Triputa - Samba
+  2033. 13/4 Sankeerna Triputa - Reggaeton
+  2034. 13/4 Sankeerna Triputa - Afrobeat
+  2035. 13/4 Sankeerna Triputa - Country
+  2036. 13/4 Sankeerna Triputa - Metal
+  2037. 13/4 Sankeerna Triputa - Lo-fi
+  2038. 13/4 Sankeerna Triputa - Theka
+  2039. 13/4 Sankeerna Triputa - Theka fast
+  2040. 13/4 Sankeerna Triputa - Dholak
+  2041. 13/4 Sankeerna Triputa - Bhangra
+  2042. 13/4 Sankeerna Triputa - Dhol tasha
+  2043. 13/4 Sankeerna Triputa - Garba
+  2044. 13/4 Sankeerna Triputa - Bhajan
+  2045. 13/4 Sankeerna Triputa - Qawwali
+  2046. 13/4 Sankeerna Triputa - Tala claps
+  2047. 13/4 Sankeerna Triputa - Tisra nadai
+  2048. 13/4 Sankeerna Triputa - Chatusra nadai
+  2049. 13/4 Sankeerna Triputa - Khanda nadai
+  2050. 13/4 Sankeerna Triputa - Misra nadai
+  2051. 13/4 Sankeerna Triputa - Mridangam
+  2052. 13/4 Sankeerna Triputa - Sparse
+  2053. 13/4 Sankeerna Triputa - Percussion
+  2054. 13/4 4+4+5 - Pulse
+  2055. 13/4 4+4+5 - Rock
+  2056. 13/4 4+4+5 - Rock push
+  2057. 13/4 4+4+5 - Pop
+  2058. 13/4 4+4+5 - Disco
+  2059. 13/4 4+4+5 - Funk
+  2060. 13/4 4+4+5 - Hip-hop
+  2061. 13/4 4+4+5 - Trap
+  2062. 13/4 4+4+5 - Reggae
+  2063. 13/4 4+4+5 - Shuffle
+  2064. 13/4 4+4+5 - Blues
+  2065. 13/4 4+4+5 - Jazz
+  2066. 13/4 4+4+5 - Fast hats
+  2067. 13/4 4+4+5 - Open hats
+  2068. 13/4 4+4+5 - Tresillo
+  2069. 13/4 4+4+5 - Clave
+  2070. 13/4 4+4+5 - Bossa
+  2071. 13/4 4+4+5 - Ballad
+  2072. 13/4 4+4+5 - Breakbeat
+  2073. 13/4 4+4+5 - Dance
+  2074. 13/4 4+4+5 - Samba
+  2075. 13/4 4+4+5 - Afrobeat
+  2076. 13/4 4+4+5 - Country
+  2077. 13/4 4+4+5 - Metal
+  2078. 13/4 4+4+5 - Lo-fi
+  2079. 13/4 4+4+5 - Theka
+  2080. 13/4 4+4+5 - Theka fast
+  2081. 13/4 4+4+5 - Dholak
+  2082. 13/4 4+4+5 - Dhol tasha
+  2083. 13/4 4+4+5 - Garba
+  2084. 13/4 4+4+5 - Bhajan
+  2085. 13/4 4+4+5 - Qawwali
+  2086. 13/4 4+4+5 - Tala claps
+  2087. 13/4 4+4+5 - Tisra nadai
+  2088. 13/4 4+4+5 - Chatusra nadai
+  2089. 13/4 4+4+5 - Khanda nadai
+  2090. 13/4 4+4+5 - Misra nadai
+  2091. 13/4 4+4+5 - Mridangam
+  2092. 13/4 4+4+5 - Sparse
+  2093. 13/4 4+4+5 - Percussion
+  2094. 13/8 3+3+3+2+2 - Pulse
+  2095. 13/8 3+3+3+2+2 - Rock
+  2096. 13/8 3+3+3+2+2 - Rock push
+  2097. 13/8 3+3+3+2+2 - Pop
+  2098. 13/8 3+3+3+2+2 - Disco
+  2099. 13/8 3+3+3+2+2 - Funk
+  2100. 13/8 3+3+3+2+2 - Hip-hop
+  2101. 13/8 3+3+3+2+2 - Trap
+  2102. 13/8 3+3+3+2+2 - Reggae
+  2103. 13/8 3+3+3+2+2 - Shuffle
+  2104. 13/8 3+3+3+2+2 - Blues
+  2105. 13/8 3+3+3+2+2 - Jazz
+  2106. 13/8 3+3+3+2+2 - Half time
+  2107. 13/8 3+3+3+2+2 - Fast hats
+  2108. 13/8 3+3+3+2+2 - Open hats
+  2109. 13/8 3+3+3+2+2 - Tresillo
+  2110. 13/8 3+3+3+2+2 - Clave
+  2111. 13/8 3+3+3+2+2 - Bossa
+  2112. 13/8 3+3+3+2+2 - Ballad
+  2113. 13/8 3+3+3+2+2 - Breakbeat
+  2114. 13/8 3+3+3+2+2 - Dance
+  2115. 13/8 3+3+3+2+2 - Samba
+  2116. 13/8 3+3+3+2+2 - Reggaeton
+  2117. 13/8 3+3+3+2+2 - Afrobeat
+  2118. 13/8 3+3+3+2+2 - Country
+  2119. 13/8 3+3+3+2+2 - Metal
+  2120. 13/8 3+3+3+2+2 - Lo-fi
+  2121. 13/8 3+3+3+2+2 - Theka
+  2122. 13/8 3+3+3+2+2 - Theka fast
+  2123. 13/8 3+3+3+2+2 - Dholak
+  2124. 13/8 3+3+3+2+2 - Bhangra
+  2125. 13/8 3+3+3+2+2 - Dhol tasha
+  2126. 13/8 3+3+3+2+2 - Garba
+  2127. 13/8 3+3+3+2+2 - Bhajan
+  2128. 13/8 3+3+3+2+2 - Qawwali
+  2129. 13/8 3+3+3+2+2 - Tala claps
+  2130. 13/8 3+3+3+2+2 - Tisra nadai
+  2131. 13/8 3+3+3+2+2 - Chatusra nadai
+  2132. 13/8 3+3+3+2+2 - Khanda nadai
+  2133. 13/8 3+3+3+2+2 - Misra nadai
+  2134. 13/8 3+3+3+2+2 - Mridangam
+  2135. 13/8 3+3+3+2+2 - Sparse
+  2136. 13/8 3+3+3+2+2 - Percussion
+  2137. 14/4 Deepchandi - Pulse
+  2138. 14/4 Deepchandi - Rock
+  2139. 14/4 Deepchandi - Rock push
+  2140. 14/4 Deepchandi - Pop
+  2141. 14/4 Deepchandi - Disco
+  2142. 14/4 Deepchandi - Funk
+  2143. 14/4 Deepchandi - Hip-hop
+  2144. 14/4 Deepchandi - Trap
+  2145. 14/4 Deepchandi - Reggae
+  2146. 14/4 Deepchandi - Shuffle
+  2147. 14/4 Deepchandi - Blues
+  2148. 14/4 Deepchandi - Jazz
+  2149. 14/4 Deepchandi - Half time
+  2150. 14/4 Deepchandi - Fast hats
+  2151. 14/4 Deepchandi - Open hats
+  2152. 14/4 Deepchandi - Tresillo
+  2153. 14/4 Deepchandi - Clave
+  2154. 14/4 Deepchandi - Bossa
+  2155. 14/4 Deepchandi - Ballad
+  2156. 14/4 Deepchandi - Breakbeat
+  2157. 14/4 Deepchandi - Dance
+  2158. 14/4 Deepchandi - Samba
+  2159. 14/4 Deepchandi - Reggaeton
+  2160. 14/4 Deepchandi - Afrobeat
+  2161. 14/4 Deepchandi - Country
+  2162. 14/4 Deepchandi - Metal
+  2163. 14/4 Deepchandi - Lo-fi
+  2164. 14/4 Deepchandi - Theka
+  2165. 14/4 Deepchandi - Theka fast
+  2166. 14/4 Deepchandi - Dholak
+  2167. 14/4 Deepchandi - Bhangra
+  2168. 14/4 Deepchandi - Dhol tasha
+  2169. 14/4 Deepchandi - Garba
+  2170. 14/4 Deepchandi - Bhajan
+  2171. 14/4 Deepchandi - Qawwali
+  2172. 14/4 Deepchandi - Tala claps
+  2173. 14/4 Deepchandi - Tisra nadai
+  2174. 14/4 Deepchandi - Chatusra nadai
+  2175. 14/4 Deepchandi - Khanda nadai
+  2176. 14/4 Deepchandi - Misra nadai
+  2177. 14/4 Deepchandi - Mridangam
+  2178. 14/4 Deepchandi - Sparse
+  2179. 14/4 Deepchandi - Percussion
+  2180. 14/4 Dhamar - Pulse
+  2181. 14/4 Dhamar - Rock
+  2182. 14/4 Dhamar - Rock push
+  2183. 14/4 Dhamar - Pop
+  2184. 14/4 Dhamar - Disco
+  2185. 14/4 Dhamar - Funk
+  2186. 14/4 Dhamar - Hip-hop
+  2187. 14/4 Dhamar - Trap
+  2188. 14/4 Dhamar - Reggae
+  2189. 14/4 Dhamar - Shuffle
+  2190. 14/4 Dhamar - Blues
+  2191. 14/4 Dhamar - Jazz
+  2192. 14/4 Dhamar - Fast hats
+  2193. 14/4 Dhamar - Open hats
+  2194. 14/4 Dhamar - Tresillo
+  2195. 14/4 Dhamar - Clave
+  2196. 14/4 Dhamar - Bossa
+  2197. 14/4 Dhamar - Ballad
+  2198. 14/4 Dhamar - Breakbeat
+  2199. 14/4 Dhamar - Dance
+  2200. 14/4 Dhamar - Samba
+  2201. 14/4 Dhamar - Afrobeat
+  2202. 14/4 Dhamar - Country
+  2203. 14/4 Dhamar - Metal
+  2204. 14/4 Dhamar - Lo-fi
+  2205. 14/4 Dhamar - Theka
+  2206. 14/4 Dhamar - Theka fast
+  2207. 14/4 Dhamar - Dholak
+  2208. 14/4 Dhamar - Dhol tasha
+  2209. 14/4 Dhamar - Garba
+  2210. 14/4 Dhamar - Bhajan
+  2211. 14/4 Dhamar - Qawwali
+  2212. 14/4 Dhamar - Tala claps
+  2213. 14/4 Dhamar - Tisra nadai
+  2214. 14/4 Dhamar - Chatusra nadai
+  2215. 14/4 Dhamar - Khanda nadai
+  2216. 14/4 Dhamar - Misra nadai
+  2217. 14/4 Dhamar - Mridangam
+  2218. 14/4 Dhamar - Sparse
+  2219. 14/4 Dhamar - Percussion
+  2220. 14/4 Ada Chautal - Pulse
+  2221. 14/4 Ada Chautal - Rock
+  2222. 14/4 Ada Chautal - Rock push
+  2223. 14/4 Ada Chautal - Pop
+  2224. 14/4 Ada Chautal - Disco
+  2225. 14/4 Ada Chautal - Funk
+  2226. 14/4 Ada Chautal - Hip-hop
+  2227. 14/4 Ada Chautal - Trap
+  2228. 14/4 Ada Chautal - Reggae
+  2229. 14/4 Ada Chautal - Shuffle
+  2230. 14/4 Ada Chautal - Blues
+  2231. 14/4 Ada Chautal - Jazz
+  2232. 14/4 Ada Chautal - Fast hats
+  2233. 14/4 Ada Chautal - Open hats
+  2234. 14/4 Ada Chautal - Tresillo
+  2235. 14/4 Ada Chautal - Clave
+  2236. 14/4 Ada Chautal - Bossa
+  2237. 14/4 Ada Chautal - Ballad
+  2238. 14/4 Ada Chautal - Breakbeat
+  2239. 14/4 Ada Chautal - Dance
+  2240. 14/4 Ada Chautal - Samba
+  2241. 14/4 Ada Chautal - Afrobeat
+  2242. 14/4 Ada Chautal - Country
+  2243. 14/4 Ada Chautal - Metal
+  2244. 14/4 Ada Chautal - Lo-fi
+  2245. 14/4 Ada Chautal - Theka
+  2246. 14/4 Ada Chautal - Theka fast
+  2247. 14/4 Ada Chautal - Dholak
+  2248. 14/4 Ada Chautal - Dhol tasha
+  2249. 14/4 Ada Chautal - Garba
+  2250. 14/4 Ada Chautal - Bhajan
+  2251. 14/4 Ada Chautal - Qawwali
+  2252. 14/4 Ada Chautal - Tala claps
+  2253. 14/4 Ada Chautal - Tisra nadai
+  2254. 14/4 Ada Chautal - Chatusra nadai
+  2255. 14/4 Ada Chautal - Khanda nadai
+  2256. 14/4 Ada Chautal - Misra nadai
+  2257. 14/4 Ada Chautal - Mridangam
+  2258. 14/4 Ada Chautal - Sparse
+  2259. 14/4 Ada Chautal - Percussion
+  2260. 14/4 Chatusra Dhruva - Pulse
+  2261. 14/4 Chatusra Dhruva - Rock
+  2262. 14/4 Chatusra Dhruva - Rock push
+  2263. 14/4 Chatusra Dhruva - Pop
+  2264. 14/4 Chatusra Dhruva - Disco
+  2265. 14/4 Chatusra Dhruva - Funk
+  2266. 14/4 Chatusra Dhruva - Hip-hop
+  2267. 14/4 Chatusra Dhruva - Trap
+  2268. 14/4 Chatusra Dhruva - Reggae
+  2269. 14/4 Chatusra Dhruva - Shuffle
+  2270. 14/4 Chatusra Dhruva - Blues
+  2271. 14/4 Chatusra Dhruva - Jazz
+  2272. 14/4 Chatusra Dhruva - Fast hats
+  2273. 14/4 Chatusra Dhruva - Open hats
+  2274. 14/4 Chatusra Dhruva - Tresillo
+  2275. 14/4 Chatusra Dhruva - Clave
+  2276. 14/4 Chatusra Dhruva - Bossa
+  2277. 14/4 Chatusra Dhruva - Ballad
+  2278. 14/4 Chatusra Dhruva - Breakbeat
+  2279. 14/4 Chatusra Dhruva - Dance
+  2280. 14/4 Chatusra Dhruva - Samba
+  2281. 14/4 Chatusra Dhruva - Afrobeat
+  2282. 14/4 Chatusra Dhruva - Country
+  2283. 14/4 Chatusra Dhruva - Metal
+  2284. 14/4 Chatusra Dhruva - Lo-fi
+  2285. 14/4 Chatusra Dhruva - Theka
+  2286. 14/4 Chatusra Dhruva - Theka fast
+  2287. 14/4 Chatusra Dhruva - Dholak
+  2288. 14/4 Chatusra Dhruva - Dhol tasha
+  2289. 14/4 Chatusra Dhruva - Garba
+  2290. 14/4 Chatusra Dhruva - Bhajan
+  2291. 14/4 Chatusra Dhruva - Qawwali
+  2292. 14/4 Chatusra Dhruva - Tala claps
+  2293. 14/4 Chatusra Dhruva - Tisra nadai
+  2294. 14/4 Chatusra Dhruva - Chatusra nadai
+  2295. 14/4 Chatusra Dhruva - Khanda nadai
+  2296. 14/4 Chatusra Dhruva - Misra nadai
+  2297. 14/4 Chatusra Dhruva - Mridangam
+  2298. 14/4 Chatusra Dhruva - Sparse
+  2299. 14/4 Chatusra Dhruva - Percussion
+  2300. 14/4 Khanda Ata - Pulse
+  2301. 14/4 Khanda Ata - Rock
+  2302. 14/4 Khanda Ata - Rock push
+  2303. 14/4 Khanda Ata - Pop
+  2304. 14/4 Khanda Ata - Disco
+  2305. 14/4 Khanda Ata - Funk
+  2306. 14/4 Khanda Ata - Hip-hop
+  2307. 14/4 Khanda Ata - Trap
+  2308. 14/4 Khanda Ata - Reggae
+  2309. 14/4 Khanda Ata - Shuffle
+  2310. 14/4 Khanda Ata - Blues
+  2311. 14/4 Khanda Ata - Jazz
+  2312. 14/4 Khanda Ata - Fast hats
+  2313. 14/4 Khanda Ata - Open hats
+  2314. 14/4 Khanda Ata - Tresillo
+  2315. 14/4 Khanda Ata - Clave
+  2316. 14/4 Khanda Ata - Bossa
+  2317. 14/4 Khanda Ata - Ballad
+  2318. 14/4 Khanda Ata - Breakbeat
+  2319. 14/4 Khanda Ata - Dance
+  2320. 14/4 Khanda Ata - Samba
+  2321. 14/4 Khanda Ata - Afrobeat
+  2322. 14/4 Khanda Ata - Country
+  2323. 14/4 Khanda Ata - Metal
+  2324. 14/4 Khanda Ata - Lo-fi
+  2325. 14/4 Khanda Ata - Theka
+  2326. 14/4 Khanda Ata - Theka fast
+  2327. 14/4 Khanda Ata - Dholak
+  2328. 14/4 Khanda Ata - Dhol tasha
+  2329. 14/4 Khanda Ata - Garba
+  2330. 14/4 Khanda Ata - Bhajan
+  2331. 14/4 Khanda Ata - Qawwali
+  2332. 14/4 Khanda Ata - Tala claps
+  2333. 14/4 Khanda Ata - Tisra nadai
+  2334. 14/4 Khanda Ata - Chatusra nadai
+  2335. 14/4 Khanda Ata - Khanda nadai
+  2336. 14/4 Khanda Ata - Misra nadai
+  2337. 14/4 Khanda Ata - Mridangam
+  2338. 14/4 Khanda Ata - Sparse
+  2339. 14/4 Khanda Ata - Percussion
+  2340. 15/4 Pancham Sawari - Pulse
+  2341. 15/4 Pancham Sawari - Rock
+  2342. 15/4 Pancham Sawari - Rock push
+  2343. 15/4 Pancham Sawari - Pop
+  2344. 15/4 Pancham Sawari - Disco
+  2345. 15/4 Pancham Sawari - Funk
+  2346. 15/4 Pancham Sawari - Hip-hop
+  2347. 15/4 Pancham Sawari - Trap
+  2348. 15/4 Pancham Sawari - Reggae
+  2349. 15/4 Pancham Sawari - Shuffle
+  2350. 15/4 Pancham Sawari - Blues
+  2351. 15/4 Pancham Sawari - Jazz
+  2352. 15/4 Pancham Sawari - Half time
+  2353. 15/4 Pancham Sawari - Fast hats
+  2354. 15/4 Pancham Sawari - Open hats
+  2355. 15/4 Pancham Sawari - Tresillo
+  2356. 15/4 Pancham Sawari - Clave
+  2357. 15/4 Pancham Sawari - Bossa
+  2358. 15/4 Pancham Sawari - Ballad
+  2359. 15/4 Pancham Sawari - Breakbeat
+  2360. 15/4 Pancham Sawari - Dance
+  2361. 15/4 Pancham Sawari - Samba
+  2362. 15/4 Pancham Sawari - Reggaeton
+  2363. 15/4 Pancham Sawari - Afrobeat
+  2364. 15/4 Pancham Sawari - Country
+  2365. 15/4 Pancham Sawari - Metal
+  2366. 15/4 Pancham Sawari - Lo-fi
+  2367. 15/4 Pancham Sawari - Theka
+  2368. 15/4 Pancham Sawari - Theka fast
+  2369. 15/4 Pancham Sawari - Dholak
+  2370. 15/4 Pancham Sawari - Bhangra
+  2371. 15/4 Pancham Sawari - Dhol tasha
+  2372. 15/4 Pancham Sawari - Garba
+  2373. 15/4 Pancham Sawari - Bhajan
+  2374. 15/4 Pancham Sawari - Qawwali
+  2375. 15/4 Pancham Sawari - Tala claps
+  2376. 15/4 Pancham Sawari - Tisra nadai
+  2377. 15/4 Pancham Sawari - Chatusra nadai
+  2378. 15/4 Pancham Sawari - Khanda nadai
+  2379. 15/4 Pancham Sawari - Misra nadai
+  2380. 15/4 Pancham Sawari - Mridangam
+  2381. 15/4 Pancham Sawari - Sparse
+  2382. 15/4 Pancham Sawari - Percussion
+  2383. 15/4 5+5+5 - Pulse
+  2384. 15/4 5+5+5 - Rock
+  2385. 15/4 5+5+5 - Rock push
+  2386. 15/4 5+5+5 - Pop
+  2387. 15/4 5+5+5 - Disco
+  2388. 15/4 5+5+5 - Funk
+  2389. 15/4 5+5+5 - Hip-hop
+  2390. 15/4 5+5+5 - Trap
+  2391. 15/4 5+5+5 - Reggae
+  2392. 15/4 5+5+5 - Shuffle
+  2393. 15/4 5+5+5 - Blues
+  2394. 15/4 5+5+5 - Jazz
+  2395. 15/4 5+5+5 - Fast hats
+  2396. 15/4 5+5+5 - Open hats
+  2397. 15/4 5+5+5 - Tresillo
+  2398. 15/4 5+5+5 - Clave
+  2399. 15/4 5+5+5 - Bossa
+  2400. 15/4 5+5+5 - Ballad
+  2401. 15/4 5+5+5 - Breakbeat
+  2402. 15/4 5+5+5 - Dance
+  2403. 15/4 5+5+5 - Samba
+  2404. 15/4 5+5+5 - Afrobeat
+  2405. 15/4 5+5+5 - Country
+  2406. 15/4 5+5+5 - Metal
+  2407. 15/4 5+5+5 - Lo-fi
+  2408. 15/4 5+5+5 - Theka
+  2409. 15/4 5+5+5 - Theka fast
+  2410. 15/4 5+5+5 - Dholak
+  2411. 15/4 5+5+5 - Dhol tasha
+  2412. 15/4 5+5+5 - Garba
+  2413. 15/4 5+5+5 - Bhajan
+  2414. 15/4 5+5+5 - Qawwali
+  2415. 15/4 5+5+5 - Tala claps
+  2416. 15/4 5+5+5 - Tisra nadai
+  2417. 15/4 5+5+5 - Chatusra nadai
+  2418. 15/4 5+5+5 - Khanda nadai
+  2419. 15/4 5+5+5 - Misra nadai
+  2420. 15/4 5+5+5 - Mridangam
+  2421. 15/4 5+5+5 - Sparse
+  2422. 15/4 5+5+5 - Percussion
+  2423. 15/8 3+3+3+3+3 - Pulse
+  2424. 15/8 3+3+3+3+3 - Rock
+  2425. 15/8 3+3+3+3+3 - Rock push
+  2426. 15/8 3+3+3+3+3 - Pop
+  2427. 15/8 3+3+3+3+3 - Disco
+  2428. 15/8 3+3+3+3+3 - Funk
+  2429. 15/8 3+3+3+3+3 - Hip-hop
+  2430. 15/8 3+3+3+3+3 - Trap
+  2431. 15/8 3+3+3+3+3 - Reggae
+  2432. 15/8 3+3+3+3+3 - Shuffle
+  2433. 15/8 3+3+3+3+3 - Blues
+  2434. 15/8 3+3+3+3+3 - Jazz
+  2435. 15/8 3+3+3+3+3 - Half time
+  2436. 15/8 3+3+3+3+3 - Fast hats
+  2437. 15/8 3+3+3+3+3 - Open hats
+  2438. 15/8 3+3+3+3+3 - Tresillo
+  2439. 15/8 3+3+3+3+3 - Clave
+  2440. 15/8 3+3+3+3+3 - Bossa
+  2441. 15/8 3+3+3+3+3 - Ballad
+  2442. 15/8 3+3+3+3+3 - Breakbeat
+  2443. 15/8 3+3+3+3+3 - Dance
+  2444. 15/8 3+3+3+3+3 - Samba
+  2445. 15/8 3+3+3+3+3 - Reggaeton
+  2446. 15/8 3+3+3+3+3 - Afrobeat
+  2447. 15/8 3+3+3+3+3 - Country
+  2448. 15/8 3+3+3+3+3 - Metal
+  2449. 15/8 3+3+3+3+3 - Lo-fi
+  2450. 15/8 3+3+3+3+3 - Theka
+  2451. 15/8 3+3+3+3+3 - Theka fast
+  2452. 15/8 3+3+3+3+3 - Dholak
+  2453. 15/8 3+3+3+3+3 - Bhangra
+  2454. 15/8 3+3+3+3+3 - Dhol tasha
+  2455. 15/8 3+3+3+3+3 - Garba
+  2456. 15/8 3+3+3+3+3 - Bhajan
+  2457. 15/8 3+3+3+3+3 - Qawwali
+  2458. 15/8 3+3+3+3+3 - Tala claps
+  2459. 15/8 3+3+3+3+3 - Tisra nadai
+  2460. 15/8 3+3+3+3+3 - Chatusra nadai
+  2461. 15/8 3+3+3+3+3 - Khanda nadai
+  2462. 15/8 3+3+3+3+3 - Misra nadai
+  2463. 15/8 3+3+3+3+3 - Mridangam
+  2464. 15/8 3+3+3+3+3 - Sparse
+  2465. 15/8 3+3+3+3+3 - Percussion
+  2466. 16/4 Teentaal / Tilwada - Pulse
+  2467. 16/4 Teentaal / Tilwada - Rock
+  2468. 16/4 Teentaal / Tilwada - Rock push
+  2469. 16/4 Teentaal / Tilwada - Pop
+  2470. 16/4 Teentaal / Tilwada - Disco
+  2471. 16/4 Teentaal / Tilwada - Funk
+  2472. 16/4 Teentaal / Tilwada - Hip-hop
+  2473. 16/4 Teentaal / Tilwada - Trap
+  2474. 16/4 Teentaal / Tilwada - Reggae
+  2475. 16/4 Teentaal / Tilwada - Shuffle
+  2476. 16/4 Teentaal / Tilwada - Blues
+  2477. 16/4 Teentaal / Tilwada - Jazz
+  2478. 16/4 Teentaal / Tilwada - Half time
+  2479. 16/4 Teentaal / Tilwada - Fast hats
+  2480. 16/4 Teentaal / Tilwada - Open hats
+  2481. 16/4 Teentaal / Tilwada - Tresillo
+  2482. 16/4 Teentaal / Tilwada - Clave
+  2483. 16/4 Teentaal / Tilwada - Bossa
+  2484. 16/4 Teentaal / Tilwada - Ballad
+  2485. 16/4 Teentaal / Tilwada - Breakbeat
+  2486. 16/4 Teentaal / Tilwada - Dance
+  2487. 16/4 Teentaal / Tilwada - Samba
+  2488. 16/4 Teentaal / Tilwada - Reggaeton
+  2489. 16/4 Teentaal / Tilwada - Afrobeat
+  2490. 16/4 Teentaal / Tilwada - Country
+  2491. 16/4 Teentaal / Tilwada - Metal
+  2492. 16/4 Teentaal / Tilwada - Lo-fi
+  2493. 16/4 Teentaal / Tilwada - Theka
+  2494. 16/4 Teentaal / Tilwada - Theka fast
+  2495. 16/4 Teentaal / Tilwada - Dholak
+  2496. 16/4 Teentaal / Tilwada - Bhangra
+  2497. 16/4 Teentaal / Tilwada - Dhol tasha
+  2498. 16/4 Teentaal / Tilwada - Garba
+  2499. 16/4 Teentaal / Tilwada - Bhajan
+  2500. 16/4 Teentaal / Tilwada - Qawwali
+  2501. 16/4 Teentaal / Tilwada - Tala claps
+  2502. 16/4 Teentaal / Tilwada - Tisra nadai
+  2503. 16/4 Teentaal / Tilwada - Chatusra nadai
+  2504. 16/4 Teentaal / Tilwada - Khanda nadai
+  2505. 16/4 Teentaal / Tilwada - Misra nadai
+  2506. 16/4 Teentaal / Tilwada - Mridangam
+  2507. 16/4 Teentaal / Tilwada - Sparse
+  2508. 16/4 Teentaal / Tilwada - Percussion
+  2509. 16/4 8+8 - Pulse
+  2510. 16/4 8+8 - Rock
+  2511. 16/4 8+8 - Rock push
+  2512. 16/4 8+8 - Pop
+  2513. 16/4 8+8 - Disco
+  2514. 16/4 8+8 - Funk
+  2515. 16/4 8+8 - Hip-hop
+  2516. 16/4 8+8 - Trap
+  2517. 16/4 8+8 - Reggae
+  2518. 16/4 8+8 - Shuffle
+  2519. 16/4 8+8 - Blues
+  2520. 16/4 8+8 - Jazz
+  2521. 16/4 8+8 - Fast hats
+  2522. 16/4 8+8 - Open hats
+  2523. 16/4 8+8 - Tresillo
+  2524. 16/4 8+8 - Clave
+  2525. 16/4 8+8 - Bossa
+  2526. 16/4 8+8 - Ballad
+  2527. 16/4 8+8 - Breakbeat
+  2528. 16/4 8+8 - Dance
+  2529. 16/4 8+8 - Samba
+  2530. 16/4 8+8 - Afrobeat
+  2531. 16/4 8+8 - Country
+  2532. 16/4 8+8 - Metal
+  2533. 16/4 8+8 - Lo-fi
+  2534. 16/4 8+8 - Theka
+  2535. 16/4 8+8 - Theka fast
+  2536. 16/4 8+8 - Dholak
+  2537. 16/4 8+8 - Dhol tasha
+  2538. 16/4 8+8 - Garba
+  2539. 16/4 8+8 - Bhajan
+  2540. 16/4 8+8 - Qawwali
+  2541. 16/4 8+8 - Tala claps
+  2542. 16/4 8+8 - Tisra nadai
+  2543. 16/4 8+8 - Chatusra nadai
+  2544. 16/4 8+8 - Khanda nadai
+  2545. 16/4 8+8 - Misra nadai
+  2546. 16/4 8+8 - Mridangam
+  2547. 16/4 8+8 - Sparse
+  2548. 16/4 8+8 - Percussion
+  2549. 16/4 Misra Matya - Pulse
+  2550. 16/4 Misra Matya - Rock
+  2551. 16/4 Misra Matya - Rock push
+  2552. 16/4 Misra Matya - Pop
+  2553. 16/4 Misra Matya - Disco
+  2554. 16/4 Misra Matya - Funk
+  2555. 16/4 Misra Matya - Hip-hop
+  2556. 16/4 Misra Matya - Trap
+  2557. 16/4 Misra Matya - Reggae
+  2558. 16/4 Misra Matya - Shuffle
+  2559. 16/4 Misra Matya - Blues
+  2560. 16/4 Misra Matya - Jazz
+  2561. 16/4 Misra Matya - Fast hats
+  2562. 16/4 Misra Matya - Open hats
+  2563. 16/4 Misra Matya - Tresillo
+  2564. 16/4 Misra Matya - Clave
+  2565. 16/4 Misra Matya - Bossa
+  2566. 16/4 Misra Matya - Ballad
+  2567. 16/4 Misra Matya - Breakbeat
+  2568. 16/4 Misra Matya - Dance
+  2569. 16/4 Misra Matya - Samba
+  2570. 16/4 Misra Matya - Afrobeat
+  2571. 16/4 Misra Matya - Country
+  2572. 16/4 Misra Matya - Metal
+  2573. 16/4 Misra Matya - Lo-fi
+  2574. 16/4 Misra Matya - Theka
+  2575. 16/4 Misra Matya - Theka fast
+  2576. 16/4 Misra Matya - Dholak
+  2577. 16/4 Misra Matya - Dhol tasha
+  2578. 16/4 Misra Matya - Garba
+  2579. 16/4 Misra Matya - Bhajan
+  2580. 16/4 Misra Matya - Qawwali
+  2581. 16/4 Misra Matya - Tala claps
+  2582. 16/4 Misra Matya - Tisra nadai
+  2583. 16/4 Misra Matya - Chatusra nadai
+  2584. 16/4 Misra Matya - Khanda nadai
+  2585. 16/4 Misra Matya - Misra nadai
+  2586. 16/4 Misra Matya - Mridangam
+  2587. 16/4 Misra Matya - Sparse
+  2588. 16/4 Misra Matya - Percussion
+  2589. 16/8 3+3+2+3+3+2 - Pulse
+  2590. 16/8 3+3+2+3+3+2 - Rock
+  2591. 16/8 3+3+2+3+3+2 - Rock push
+  2592. 16/8 3+3+2+3+3+2 - Pop
+  2593. 16/8 3+3+2+3+3+2 - Disco
+  2594. 16/8 3+3+2+3+3+2 - Funk
+  2595. 16/8 3+3+2+3+3+2 - Hip-hop
+  2596. 16/8 3+3+2+3+3+2 - Trap
+  2597. 16/8 3+3+2+3+3+2 - Reggae
+  2598. 16/8 3+3+2+3+3+2 - Shuffle
+  2599. 16/8 3+3+2+3+3+2 - Blues
+  2600. 16/8 3+3+2+3+3+2 - Jazz
+  2601. 16/8 3+3+2+3+3+2 - Half time
+  2602. 16/8 3+3+2+3+3+2 - Fast hats
+  2603. 16/8 3+3+2+3+3+2 - Open hats
+  2604. 16/8 3+3+2+3+3+2 - Tresillo
+  2605. 16/8 3+3+2+3+3+2 - Clave
+  2606. 16/8 3+3+2+3+3+2 - Bossa
+  2607. 16/8 3+3+2+3+3+2 - Ballad
+  2608. 16/8 3+3+2+3+3+2 - Breakbeat
+  2609. 16/8 3+3+2+3+3+2 - Dance
+  2610. 16/8 3+3+2+3+3+2 - Samba
+  2611. 16/8 3+3+2+3+3+2 - Reggaeton
+  2612. 16/8 3+3+2+3+3+2 - Afrobeat
+  2613. 16/8 3+3+2+3+3+2 - Country
+  2614. 16/8 3+3+2+3+3+2 - Metal
+  2615. 16/8 3+3+2+3+3+2 - Lo-fi
+  2616. 16/8 3+3+2+3+3+2 - Theka
+  2617. 16/8 3+3+2+3+3+2 - Theka fast
+  2618. 16/8 3+3+2+3+3+2 - Dholak
+  2619. 16/8 3+3+2+3+3+2 - Bhangra
+  2620. 16/8 3+3+2+3+3+2 - Dhol tasha
+  2621. 16/8 3+3+2+3+3+2 - Garba
+  2622. 16/8 3+3+2+3+3+2 - Bhajan
+  2623. 16/8 3+3+2+3+3+2 - Qawwali
+  2624. 16/8 3+3+2+3+3+2 - Tala claps
+  2625. 16/8 3+3+2+3+3+2 - Tisra nadai
+  2626. 16/8 3+3+2+3+3+2 - Chatusra nadai
+  2627. 16/8 3+3+2+3+3+2 - Khanda nadai
+  2628. 16/8 3+3+2+3+3+2 - Misra nadai
+  2629. 16/8 3+3+2+3+3+2 - Mridangam
+  2630. 16/8 3+3+2+3+3+2 - Sparse
+  2631. 16/8 3+3+2+3+3+2 - Percussion
+  2632. 16/8 Teentaal - Pulse
+  2633. 16/8 Teentaal - Rock
+  2634. 16/8 Teentaal - Rock push
+  2635. 16/8 Teentaal - Pop
+  2636. 16/8 Teentaal - Disco
+  2637. 16/8 Teentaal - Funk
+  2638. 16/8 Teentaal - Hip-hop
+  2639. 16/8 Teentaal - Trap
+  2640. 16/8 Teentaal - Reggae
+  2641. 16/8 Teentaal - Shuffle
+  2642. 16/8 Teentaal - Blues
+  2643. 16/8 Teentaal - Jazz
+  2644. 16/8 Teentaal - Fast hats
+  2645. 16/8 Teentaal - Open hats
+  2646. 16/8 Teentaal - Tresillo
+  2647. 16/8 Teentaal - Clave
+  2648. 16/8 Teentaal - Bossa
+  2649. 16/8 Teentaal - Ballad
+  2650. 16/8 Teentaal - Breakbeat
+  2651. 16/8 Teentaal - Dance
+  2652. 16/8 Teentaal - Samba
+  2653. 16/8 Teentaal - Afrobeat
+  2654. 16/8 Teentaal - Country
+  2655. 16/8 Teentaal - Metal
+  2656. 16/8 Teentaal - Lo-fi
+  2657. 16/8 Teentaal - Theka
+  2658. 16/8 Teentaal - Theka fast
+  2659. 16/8 Teentaal - Dholak
+  2660. 16/8 Teentaal - Dhol tasha
+  2661. 16/8 Teentaal - Garba
+  2662. 16/8 Teentaal - Bhajan
+  2663. 16/8 Teentaal - Qawwali
+  2664. 16/8 Teentaal - Tala claps
+  2665. 16/8 Teentaal - Tisra nadai
+  2666. 16/8 Teentaal - Chatusra nadai
+  2667. 16/8 Teentaal - Khanda nadai
+  2668. 16/8 Teentaal - Misra nadai
+  2669. 16/8 Teentaal - Mridangam
+  2670. 16/8 Teentaal - Sparse
+  2671. 16/8 Teentaal - Percussion
+  2672. 18/4 Misra Ata - Pulse
+  2673. 18/4 Misra Ata - Rock
+  2674. 18/4 Misra Ata - Rock push
+  2675. 18/4 Misra Ata - Pop
+  2676. 18/4 Misra Ata - Disco
+  2677. 18/4 Misra Ata - Funk
+  2678. 18/4 Misra Ata - Hip-hop
+  2679. 18/4 Misra Ata - Trap
+  2680. 18/4 Misra Ata - Reggae
+  2681. 18/4 Misra Ata - Shuffle
+  2682. 18/4 Misra Ata - Blues
+  2683. 18/4 Misra Ata - Jazz
+  2684. 18/4 Misra Ata - Half time
+  2685. 18/4 Misra Ata - Fast hats
+  2686. 18/4 Misra Ata - Open hats
+  2687. 18/4 Misra Ata - Tresillo
+  2688. 18/4 Misra Ata - Clave
+  2689. 18/4 Misra Ata - Bossa
+  2690. 18/4 Misra Ata - Ballad
+  2691. 18/4 Misra Ata - Breakbeat
+  2692. 18/4 Misra Ata - Dance
+  2693. 18/4 Misra Ata - Samba
+  2694. 18/4 Misra Ata - Reggaeton
+  2695. 18/4 Misra Ata - Afrobeat
+  2696. 18/4 Misra Ata - Country
+  2697. 18/4 Misra Ata - Metal
+  2698. 18/4 Misra Ata - Lo-fi
+  2699. 18/4 Misra Ata - Theka
+  2700. 18/4 Misra Ata - Theka fast
+  2701. 18/4 Misra Ata - Dholak
+  2702. 18/4 Misra Ata - Bhangra
+  2703. 18/4 Misra Ata - Dhol tasha
+  2704. 18/4 Misra Ata - Garba
+  2705. 18/4 Misra Ata - Bhajan
+  2706. 18/4 Misra Ata - Qawwali
+  2707. 18/4 Misra Ata - Tala claps
+  2708. 18/4 Misra Ata - Tisra nadai
+  2709. 18/4 Misra Ata - Chatusra nadai
+  2710. 18/4 Misra Ata - Khanda nadai
+  2711. 18/4 Misra Ata - Misra nadai
+  2712. 18/4 Misra Ata - Mridangam
+  2713. 18/4 Misra Ata - Sparse
+  2714. 18/4 Misra Ata - Percussion
+  2715. 18/8 6+6+6 - Pulse
+  2716. 18/8 6+6+6 - Rock
+  2717. 18/8 6+6+6 - Rock push
+  2718. 18/8 6+6+6 - Pop
+  2719. 18/8 6+6+6 - Disco
+  2720. 18/8 6+6+6 - Funk
+  2721. 18/8 6+6+6 - Hip-hop
+  2722. 18/8 6+6+6 - Trap
+  2723. 18/8 6+6+6 - Reggae
+  2724. 18/8 6+6+6 - Shuffle
+  2725. 18/8 6+6+6 - Blues
+  2726. 18/8 6+6+6 - Jazz
+  2727. 18/8 6+6+6 - Half time
+  2728. 18/8 6+6+6 - Fast hats
+  2729. 18/8 6+6+6 - Open hats
+  2730. 18/8 6+6+6 - Tresillo
+  2731. 18/8 6+6+6 - Clave
+  2732. 18/8 6+6+6 - Bossa
+  2733. 18/8 6+6+6 - Ballad
+  2734. 18/8 6+6+6 - Breakbeat
+  2735. 18/8 6+6+6 - Dance
+  2736. 18/8 6+6+6 - Samba
+  2737. 18/8 6+6+6 - Reggaeton
+  2738. 18/8 6+6+6 - Afrobeat
+  2739. 18/8 6+6+6 - Country
+  2740. 18/8 6+6+6 - Metal
+  2741. 18/8 6+6+6 - Lo-fi
+  2742. 18/8 6+6+6 - Theka
+  2743. 18/8 6+6+6 - Theka fast
+  2744. 18/8 6+6+6 - Dholak
+  2745. 18/8 6+6+6 - Bhangra
+  2746. 18/8 6+6+6 - Dhol tasha
+  2747. 18/8 6+6+6 - Garba
+  2748. 18/8 6+6+6 - Bhajan
+  2749. 18/8 6+6+6 - Qawwali
+  2750. 18/8 6+6+6 - Tala claps
+  2751. 18/8 6+6+6 - Tisra nadai
+  2752. 18/8 6+6+6 - Chatusra nadai
+  2753. 18/8 6+6+6 - Khanda nadai
+  2754. 18/8 6+6+6 - Misra nadai
+  2755. 18/8 6+6+6 - Mridangam
+  2756. 18/8 6+6+6 - Sparse
+  2757. 18/8 6+6+6 - Percussion
+  2758. 18/8 3+3+3+3+3+3 - Pulse
+  2759. 18/8 3+3+3+3+3+3 - Rock
+  2760. 18/8 3+3+3+3+3+3 - Rock push
+  2761. 18/8 3+3+3+3+3+3 - Pop
+  2762. 18/8 3+3+3+3+3+3 - Disco
+  2763. 18/8 3+3+3+3+3+3 - Funk
+  2764. 18/8 3+3+3+3+3+3 - Hip-hop
+  2765. 18/8 3+3+3+3+3+3 - Trap
+  2766. 18/8 3+3+3+3+3+3 - Reggae
+  2767. 18/8 3+3+3+3+3+3 - Shuffle
+  2768. 18/8 3+3+3+3+3+3 - Blues
+  2769. 18/8 3+3+3+3+3+3 - Jazz
+  2770. 18/8 3+3+3+3+3+3 - Fast hats
+  2771. 18/8 3+3+3+3+3+3 - Open hats
+  2772. 18/8 3+3+3+3+3+3 - Tresillo
+  2773. 18/8 3+3+3+3+3+3 - Clave
+  2774. 18/8 3+3+3+3+3+3 - Bossa
+  2775. 18/8 3+3+3+3+3+3 - Ballad
+  2776. 18/8 3+3+3+3+3+3 - Breakbeat
+  2777. 18/8 3+3+3+3+3+3 - Dance
+  2778. 18/8 3+3+3+3+3+3 - Samba
+  2779. 18/8 3+3+3+3+3+3 - Afrobeat
+  2780. 18/8 3+3+3+3+3+3 - Country
+  2781. 18/8 3+3+3+3+3+3 - Metal
+  2782. 18/8 3+3+3+3+3+3 - Lo-fi
+  2783. 18/8 3+3+3+3+3+3 - Theka
+  2784. 18/8 3+3+3+3+3+3 - Theka fast
+  2785. 18/8 3+3+3+3+3+3 - Dholak
+  2786. 18/8 3+3+3+3+3+3 - Dhol tasha
+  2787. 18/8 3+3+3+3+3+3 - Garba
+  2788. 18/8 3+3+3+3+3+3 - Bhajan
+  2789. 18/8 3+3+3+3+3+3 - Qawwali
+  2790. 18/8 3+3+3+3+3+3 - Tala claps
+  2791. 18/8 3+3+3+3+3+3 - Tisra nadai
+  2792. 18/8 3+3+3+3+3+3 - Chatusra nadai
+  2793. 18/8 3+3+3+3+3+3 - Khanda nadai
+  2794. 18/8 3+3+3+3+3+3 - Misra nadai
+  2795. 18/8 3+3+3+3+3+3 - Mridangam
+  2796. 18/8 3+3+3+3+3+3 - Sparse
+  2797. 18/8 3+3+3+3+3+3 - Percussion
+  2798. 20/4 5+5+5+5 - Pulse
+  2799. 20/4 5+5+5+5 - Rock
+  2800. 20/4 5+5+5+5 - Rock push
+  2801. 20/4 5+5+5+5 - Pop
+  2802. 20/4 5+5+5+5 - Disco
+  2803. 20/4 5+5+5+5 - Funk
+  2804. 20/4 5+5+5+5 - Hip-hop
+  2805. 20/4 5+5+5+5 - Trap
+  2806. 20/4 5+5+5+5 - Reggae
+  2807. 20/4 5+5+5+5 - Shuffle
+  2808. 20/4 5+5+5+5 - Blues
+  2809. 20/4 5+5+5+5 - Jazz
+  2810. 20/4 5+5+5+5 - Half time
+  2811. 20/4 5+5+5+5 - Fast hats
+  2812. 20/4 5+5+5+5 - Open hats
+  2813. 20/4 5+5+5+5 - Tresillo
+  2814. 20/4 5+5+5+5 - Clave
+  2815. 20/4 5+5+5+5 - Bossa
+  2816. 20/4 5+5+5+5 - Ballad
+  2817. 20/4 5+5+5+5 - Breakbeat
+  2818. 20/4 5+5+5+5 - Dance
+  2819. 20/4 5+5+5+5 - Samba
+  2820. 20/4 5+5+5+5 - Reggaeton
+  2821. 20/4 5+5+5+5 - Afrobeat
+  2822. 20/4 5+5+5+5 - Country
+  2823. 20/4 5+5+5+5 - Metal
+  2824. 20/4 5+5+5+5 - Lo-fi
+  2825. 20/4 5+5+5+5 - Theka
+  2826. 20/4 5+5+5+5 - Theka fast
+  2827. 20/4 5+5+5+5 - Dholak
+  2828. 20/4 5+5+5+5 - Bhangra
+  2829. 20/4 5+5+5+5 - Dhol tasha
+  2830. 20/4 5+5+5+5 - Garba
+  2831. 20/4 5+5+5+5 - Bhajan
+  2832. 20/4 5+5+5+5 - Qawwali
+  2833. 20/4 5+5+5+5 - Tala claps
+  2834. 20/4 5+5+5+5 - Tisra nadai
+  2835. 20/4 5+5+5+5 - Chatusra nadai
+  2836. 20/4 5+5+5+5 - Khanda nadai
+  2837. 20/4 5+5+5+5 - Misra nadai
+  2838. 20/4 5+5+5+5 - Mridangam
+  2839. 20/4 5+5+5+5 - Sparse
+  2840. 20/4 5+5+5+5 - Percussion
+  2841. 20/4 4+4+4+4+4 - Pulse
+  2842. 20/4 4+4+4+4+4 - Rock
+  2843. 20/4 4+4+4+4+4 - Rock push
+  2844. 20/4 4+4+4+4+4 - Pop
+  2845. 20/4 4+4+4+4+4 - Disco
+  2846. 20/4 4+4+4+4+4 - Funk
+  2847. 20/4 4+4+4+4+4 - Hip-hop
+  2848. 20/4 4+4+4+4+4 - Trap
+  2849. 20/4 4+4+4+4+4 - Reggae
+  2850. 20/4 4+4+4+4+4 - Shuffle
+  2851. 20/4 4+4+4+4+4 - Blues
+  2852. 20/4 4+4+4+4+4 - Jazz
+  2853. 20/4 4+4+4+4+4 - Fast hats
+  2854. 20/4 4+4+4+4+4 - Open hats
+  2855. 20/4 4+4+4+4+4 - Tresillo
+  2856. 20/4 4+4+4+4+4 - Clave
+  2857. 20/4 4+4+4+4+4 - Bossa
+  2858. 20/4 4+4+4+4+4 - Ballad
+  2859. 20/4 4+4+4+4+4 - Breakbeat
+  2860. 20/4 4+4+4+4+4 - Dance
+  2861. 20/4 4+4+4+4+4 - Samba
+  2862. 20/4 4+4+4+4+4 - Afrobeat
+  2863. 20/4 4+4+4+4+4 - Country
+  2864. 20/4 4+4+4+4+4 - Metal
+  2865. 20/4 4+4+4+4+4 - Lo-fi
+  2866. 20/4 4+4+4+4+4 - Theka
+  2867. 20/4 4+4+4+4+4 - Theka fast
+  2868. 20/4 4+4+4+4+4 - Dholak
+  2869. 20/4 4+4+4+4+4 - Dhol tasha
+  2870. 20/4 4+4+4+4+4 - Garba
+  2871. 20/4 4+4+4+4+4 - Bhajan
+  2872. 20/4 4+4+4+4+4 - Qawwali
+  2873. 20/4 4+4+4+4+4 - Tala claps
+  2874. 20/4 4+4+4+4+4 - Tisra nadai
+  2875. 20/4 4+4+4+4+4 - Chatusra nadai
+  2876. 20/4 4+4+4+4+4 - Khanda nadai
+  2877. 20/4 4+4+4+4+4 - Misra nadai
+  2878. 20/4 4+4+4+4+4 - Mridangam
+  2879. 20/4 4+4+4+4+4 - Sparse
+  2880. 20/4 4+4+4+4+4 - Percussion
+  2881. 20/4 Sankeerna Matya - Pulse
+  2882. 20/4 Sankeerna Matya - Rock
+  2883. 20/4 Sankeerna Matya - Rock push
+  2884. 20/4 Sankeerna Matya - Pop
+  2885. 20/4 Sankeerna Matya - Disco
+  2886. 20/4 Sankeerna Matya - Funk
+  2887. 20/4 Sankeerna Matya - Hip-hop
+  2888. 20/4 Sankeerna Matya - Trap
+  2889. 20/4 Sankeerna Matya - Reggae
+  2890. 20/4 Sankeerna Matya - Shuffle
+  2891. 20/4 Sankeerna Matya - Blues
+  2892. 20/4 Sankeerna Matya - Jazz
+  2893. 20/4 Sankeerna Matya - Fast hats
+  2894. 20/4 Sankeerna Matya - Open hats
+  2895. 20/4 Sankeerna Matya - Tresillo
+  2896. 20/4 Sankeerna Matya - Clave
+  2897. 20/4 Sankeerna Matya - Bossa
+  2898. 20/4 Sankeerna Matya - Ballad
+  2899. 20/4 Sankeerna Matya - Breakbeat
+  2900. 20/4 Sankeerna Matya - Dance
+  2901. 20/4 Sankeerna Matya - Samba
+  2902. 20/4 Sankeerna Matya - Afrobeat
+  2903. 20/4 Sankeerna Matya - Country
+  2904. 20/4 Sankeerna Matya - Metal
+  2905. 20/4 Sankeerna Matya - Lo-fi
+  2906. 20/4 Sankeerna Matya - Theka
+  2907. 20/4 Sankeerna Matya - Theka fast
+  2908. 20/4 Sankeerna Matya - Dholak
+  2909. 20/4 Sankeerna Matya - Dhol tasha
+  2910. 20/4 Sankeerna Matya - Garba
+  2911. 20/4 Sankeerna Matya - Bhajan
+  2912. 20/4 Sankeerna Matya - Qawwali
+  2913. 20/4 Sankeerna Matya - Tala claps
+  2914. 20/4 Sankeerna Matya - Tisra nadai
+  2915. 20/4 Sankeerna Matya - Chatusra nadai
+  2916. 20/4 Sankeerna Matya - Khanda nadai
+  2917. 20/4 Sankeerna Matya - Misra nadai
+  2918. 20/4 Sankeerna Matya - Mridangam
+  2919. 20/4 Sankeerna Matya - Sparse
+  2920. 20/4 Sankeerna Matya - Percussion
+  2921. 24/4 8+8+8 - Pulse
+  2922. 24/4 8+8+8 - Rock
+  2923. 24/4 8+8+8 - Rock push
+  2924. 24/4 8+8+8 - Pop
+  2925. 24/4 8+8+8 - Disco
+  2926. 24/4 8+8+8 - Funk
+  2927. 24/4 8+8+8 - Hip-hop
+  2928. 24/4 8+8+8 - Trap
+  2929. 24/4 8+8+8 - Reggae
+  2930. 24/4 8+8+8 - Shuffle
+  2931. 24/4 8+8+8 - Blues
+  2932. 24/4 8+8+8 - Jazz
+  2933. 24/4 8+8+8 - Half time
+  2934. 24/4 8+8+8 - Fast hats
+  2935. 24/4 8+8+8 - Open hats
+  2936. 24/4 8+8+8 - Tresillo
+  2937. 24/4 8+8+8 - Clave
+  2938. 24/4 8+8+8 - Bossa
+  2939. 24/4 8+8+8 - Ballad
+  2940. 24/4 8+8+8 - Breakbeat
+  2941. 24/4 8+8+8 - Dance
+  2942. 24/4 8+8+8 - Samba
+  2943. 24/4 8+8+8 - Reggaeton
+  2944. 24/4 8+8+8 - Afrobeat
+  2945. 24/4 8+8+8 - Country
+  2946. 24/4 8+8+8 - Metal
+  2947. 24/4 8+8+8 - Lo-fi
+  2948. 24/4 8+8+8 - Theka
+  2949. 24/4 8+8+8 - Theka fast
+  2950. 24/4 8+8+8 - Dholak
+  2951. 24/4 8+8+8 - Bhangra
+  2952. 24/4 8+8+8 - Dhol tasha
+  2953. 24/4 8+8+8 - Garba
+  2954. 24/4 8+8+8 - Bhajan
+  2955. 24/4 8+8+8 - Qawwali
+  2956. 24/4 8+8+8 - Tala claps
+  2957. 24/4 8+8+8 - Tisra nadai
+  2958. 24/4 8+8+8 - Chatusra nadai
+  2959. 24/4 8+8+8 - Khanda nadai
+  2960. 24/4 8+8+8 - Misra nadai
+  2961. 24/4 8+8+8 - Mridangam
+  2962. 24/4 8+8+8 - Sparse
+  2963. 24/4 8+8+8 - Percussion
+  2964. 24/4 4+4+4+4+4+4 - Pulse
+  2965. 24/4 4+4+4+4+4+4 - Rock
+  2966. 24/4 4+4+4+4+4+4 - Rock push
+  2967. 24/4 4+4+4+4+4+4 - Pop
+  2968. 24/4 4+4+4+4+4+4 - Disco
+  2969. 24/4 4+4+4+4+4+4 - Funk
+  2970. 24/4 4+4+4+4+4+4 - Hip-hop
+  2971. 24/4 4+4+4+4+4+4 - Trap
+  2972. 24/4 4+4+4+4+4+4 - Reggae
+  2973. 24/4 4+4+4+4+4+4 - Shuffle
+  2974. 24/4 4+4+4+4+4+4 - Blues
+  2975. 24/4 4+4+4+4+4+4 - Jazz
+  2976. 24/4 4+4+4+4+4+4 - Fast hats
+  2977. 24/4 4+4+4+4+4+4 - Open hats
+  2978. 24/4 4+4+4+4+4+4 - Tresillo
+  2979. 24/4 4+4+4+4+4+4 - Clave
+  2980. 24/4 4+4+4+4+4+4 - Bossa
+  2981. 24/4 4+4+4+4+4+4 - Ballad
+  2982. 24/4 4+4+4+4+4+4 - Breakbeat
+  2983. 24/4 4+4+4+4+4+4 - Dance
+  2984. 24/4 4+4+4+4+4+4 - Samba
+  2985. 24/4 4+4+4+4+4+4 - Afrobeat
+  2986. 24/4 4+4+4+4+4+4 - Country
+  2987. 24/4 4+4+4+4+4+4 - Metal
+  2988. 24/4 4+4+4+4+4+4 - Lo-fi
+  2989. 24/4 4+4+4+4+4+4 - Theka
+  2990. 24/4 4+4+4+4+4+4 - Theka fast
+  2991. 24/4 4+4+4+4+4+4 - Dholak
+  2992. 24/4 4+4+4+4+4+4 - Dhol tasha
+  2993. 24/4 4+4+4+4+4+4 - Garba
+  2994. 24/4 4+4+4+4+4+4 - Bhajan
+  2995. 24/4 4+4+4+4+4+4 - Qawwali
+  2996. 24/4 4+4+4+4+4+4 - Tala claps
+  2997. 24/4 4+4+4+4+4+4 - Tisra nadai
+  2998. 24/4 4+4+4+4+4+4 - Chatusra nadai
+  2999. 24/4 4+4+4+4+4+4 - Khanda nadai
+  3000. 24/4 4+4+4+4+4+4 - Misra nadai
+  3001. 24/4 4+4+4+4+4+4 - Mridangam
+  3002. 24/4 4+4+4+4+4+4 - Sparse
+  3003. 24/4 4+4+4+4+4+4 - Percussion
+  3004. 24/8 6+6+6+6 - Pulse
+  3005. 24/8 6+6+6+6 - Rock
+  3006. 24/8 6+6+6+6 - Rock push
+  3007. 24/8 6+6+6+6 - Pop
+  3008. 24/8 6+6+6+6 - Disco
+  3009. 24/8 6+6+6+6 - Funk
+  3010. 24/8 6+6+6+6 - Hip-hop
+  3011. 24/8 6+6+6+6 - Trap
+  3012. 24/8 6+6+6+6 - Reggae
+  3013. 24/8 6+6+6+6 - Shuffle
+  3014. 24/8 6+6+6+6 - Blues
+  3015. 24/8 6+6+6+6 - Jazz
+  3016. 24/8 6+6+6+6 - Half time
+  3017. 24/8 6+6+6+6 - Fast hats
+  3018. 24/8 6+6+6+6 - Open hats
+  3019. 24/8 6+6+6+6 - Tresillo
+  3020. 24/8 6+6+6+6 - Clave
+  3021. 24/8 6+6+6+6 - Bossa
+  3022. 24/8 6+6+6+6 - Ballad
+  3023. 24/8 6+6+6+6 - Breakbeat
+  3024. 24/8 6+6+6+6 - Dance
+  3025. 24/8 6+6+6+6 - Samba
+  3026. 24/8 6+6+6+6 - Reggaeton
+  3027. 24/8 6+6+6+6 - Afrobeat
+  3028. 24/8 6+6+6+6 - Country
+  3029. 24/8 6+6+6+6 - Metal
+  3030. 24/8 6+6+6+6 - Lo-fi
+  3031. 24/8 6+6+6+6 - Theka
+  3032. 24/8 6+6+6+6 - Theka fast
+  3033. 24/8 6+6+6+6 - Dholak
+  3034. 24/8 6+6+6+6 - Bhangra
+  3035. 24/8 6+6+6+6 - Dhol tasha
+  3036. 24/8 6+6+6+6 - Garba
+  3037. 24/8 6+6+6+6 - Bhajan
+  3038. 24/8 6+6+6+6 - Qawwali
+  3039. 24/8 6+6+6+6 - Tala claps
+  3040. 24/8 6+6+6+6 - Tisra nadai
+  3041. 24/8 6+6+6+6 - Chatusra nadai
+  3042. 24/8 6+6+6+6 - Khanda nadai
+  3043. 24/8 6+6+6+6 - Misra nadai
+  3044. 24/8 6+6+6+6 - Mridangam
+  3045. 24/8 6+6+6+6 - Sparse
+  3046. 24/8 6+6+6+6 - Percussion
+  3047. 24/8 12+12 - Pulse
+  3048. 24/8 12+12 - Rock
+  3049. 24/8 12+12 - Rock push
+  3050. 24/8 12+12 - Pop
+  3051. 24/8 12+12 - Disco
+  3052. 24/8 12+12 - Funk
+  3053. 24/8 12+12 - Hip-hop
+  3054. 24/8 12+12 - Trap
+  3055. 24/8 12+12 - Reggae
+  3056. 24/8 12+12 - Shuffle
+  3057. 24/8 12+12 - Blues
+  3058. 24/8 12+12 - Jazz
+  3059. 24/8 12+12 - Fast hats
+  3060. 24/8 12+12 - Open hats
+  3061. 24/8 12+12 - Tresillo
+  3062. 24/8 12+12 - Clave
+  3063. 24/8 12+12 - Bossa
+  3064. 24/8 12+12 - Ballad
+  3065. 24/8 12+12 - Breakbeat
+  3066. 24/8 12+12 - Dance
+  3067. 24/8 12+12 - Samba
+  3068. 24/8 12+12 - Afrobeat
+  3069. 24/8 12+12 - Country
+  3070. 24/8 12+12 - Metal
+  3071. 24/8 12+12 - Lo-fi
+  3072. 24/8 12+12 - Theka
+  3073. 24/8 12+12 - Theka fast
+  3074. 24/8 12+12 - Dholak
+  3075. 24/8 12+12 - Dhol tasha
+  3076. 24/8 12+12 - Garba
+  3077. 24/8 12+12 - Bhajan
+  3078. 24/8 12+12 - Qawwali
+  3079. 24/8 12+12 - Tala claps
+  3080. 24/8 12+12 - Tisra nadai
+  3081. 24/8 12+12 - Chatusra nadai
+  3082. 24/8 12+12 - Khanda nadai
+  3083. 24/8 12+12 - Misra nadai
+  3084. 24/8 12+12 - Mridangam
+  3085. 24/8 12+12 - Sparse
+  3086. 24/8 12+12 - Percussion
+
+CHORDS
+  1. 3/4 - Pad
+  2. 3/4 - Harmonium
+  3. 3/4 - Block
+  4. 3/4 - Oom-pah
+  5. 3/4 - Pulse
+  6. 3/4 - Pump
+  7. 3/4 - Skank
+  8. 3/4 - Arp up
+  9. 3/4 - Arp down
+  10. 3/4 - Arp up-down
+  11. 3/4 - Arp 1-5-8
+  12. 3/4 - Arp fast
+  13. 3/4 - Arp fast up-down
+  14. 3/4 - Arp triplet
+  15. 3/4 - Alberti
+  16. 3/4 - Alberti fast
+  17. 3/4 - Rolling
+  18. 3/4 - Strum
+  19. 3/4 - Strum DDU
+  20. 3/4 - Folk strum
+  21. 3/4 - Tanpura
+  22. 3/4 - Veena
+  23. 3/4 - Root-fifth
+  24. 3/4 - Gospel
+  25. 3/4 - Funk stabs
+  26. 3/4 - Ballad arp
+  27. 3/4 - Piano ballad
+  28. 3/4 - Bossa
+  29. 3/4 - Charleston
+  30. 3/4 - Reggaeton
+  31. 3/4 - Sparkle
+  32. 3/4 - Pedal
+  33. 3/4 - Bass only
+  34. 3/4 - Octave bass
+  35. 3/4 1+2 - Pad groups
+  36. 3/4 1+2 - Harmonium
+  37. 3/4 1+2 - Oom-pah
+  38. 3/4 1+2 - Pulse
+  39. 3/4 1+2 - Pump
+  40. 3/4 1+2 - Skank
+  41. 3/4 1+2 - Arp up
+  42. 3/4 1+2 - Arp down
+  43. 3/4 1+2 - Arp 1-5-8
+  44. 3/4 1+2 - Arp fast
+  45. 3/4 1+2 - Arp fast up-down
+  46. 3/4 1+2 - Arp triplet
+  47. 3/4 1+2 - Alberti
+  48. 3/4 1+2 - Alberti fast
+  49. 3/4 1+2 - Rolling
+  50. 3/4 1+2 - Strum
+  51. 3/4 1+2 - Strum DDU
+  52. 3/4 1+2 - Folk strum
+  53. 3/4 1+2 - Veena
+  54. 3/4 1+2 - Root-fifth
+  55. 3/4 1+2 - Gospel
+  56. 3/4 1+2 - Funk stabs
+  57. 3/4 1+2 - Ballad arp
+  58. 3/4 1+2 - Piano ballad
+  59. 3/4 1+2 - Bossa
+  60. 3/4 1+2 - Charleston
+  61. 3/4 1+2 - Tresillo
+  62. 3/4 1+2 - Sparkle
+  63. 3/4 1+2 - Pedal
+  64. 3/4 1+2 - Bass only
+  65. 3/4 1+2 - Octave bass
+  66. 3/4 2+1 - Pad groups
+  67. 3/4 2+1 - Harmonium
+  68. 3/4 2+1 - Oom-pah
+  69. 3/4 2+1 - Pulse
+  70. 3/4 2+1 - Pump
+  71. 3/4 2+1 - Skank
+  72. 3/4 2+1 - Arp up
+  73. 3/4 2+1 - Arp down
+  74. 3/4 2+1 - Arp 1-5-8
+  75. 3/4 2+1 - Arp fast
+  76. 3/4 2+1 - Arp fast up-down
+  77. 3/4 2+1 - Arp triplet
+  78. 3/4 2+1 - Alberti
+  79. 3/4 2+1 - Alberti fast
+  80. 3/4 2+1 - Rolling
+  81. 3/4 2+1 - Strum
+  82. 3/4 2+1 - Strum DDU
+  83. 3/4 2+1 - Folk strum
+  84. 3/4 2+1 - Veena
+  85. 3/4 2+1 - Root-fifth
+  86. 3/4 2+1 - Gospel
+  87. 3/4 2+1 - Funk stabs
+  88. 3/4 2+1 - Ballad arp
+  89. 3/4 2+1 - Piano ballad
+  90. 3/4 2+1 - Bossa
+  91. 3/4 2+1 - Charleston
+  92. 3/4 2+1 - Tresillo
+  93. 3/4 2+1 - Reggaeton
+  94. 3/4 2+1 - Sparkle
+  95. 3/4 2+1 - Pedal
+  96. 3/4 2+1 - Bass only
+  97. 3/4 2+1 - Octave bass
+  98. 3/8 - Pad
+  99. 3/8 - Harmonium
+  100. 3/8 - Block
+  101. 3/8 - Oom-pah
+  102. 3/8 - Pulse
+  103. 3/8 - Pump
+  104. 3/8 - Skank
+  105. 3/8 - Arp up
+  106. 3/8 - Arp down
+  107. 3/8 - Arp up-down
+  108. 3/8 - Arp 1-5-8
+  109. 3/8 - Arp fast
+  110. 3/8 - Arp fast up-down
+  111. 3/8 - Arp triplet
+  112. 3/8 - Alberti
+  113. 3/8 - Alberti fast
+  114. 3/8 - Rolling
+  115. 3/8 - Strum
+  116. 3/8 - Strum DDU
+  117. 3/8 - Folk strum
+  118. 3/8 - Tanpura
+  119. 3/8 - Veena
+  120. 3/8 - Root-fifth
+  121. 3/8 - Gospel
+  122. 3/8 - Funk stabs
+  123. 3/8 - Ballad arp
+  124. 3/8 - Piano ballad
+  125. 3/8 - Bossa
+  126. 3/8 - Charleston
+  127. 3/8 - Reggaeton
+  128. 3/8 - Sparkle
+  129. 3/8 - Pedal
+  130. 3/8 - Bass only
+  131. 3/8 - Octave bass
+  132. 4/4 - Pad
+  133. 4/4 - Harmonium
+  134. 4/4 - Block
+  135. 4/4 - Oom-pah
+  136. 4/4 - Pulse
+  137. 4/4 - Pump
+  138. 4/4 - Skank
+  139. 4/4 - Arp up
+  140. 4/4 - Arp down
+  141. 4/4 - Arp up-down
+  142. 4/4 - Arp 1-5-8
+  143. 4/4 - Arp fast
+  144. 4/4 - Arp fast up-down
+  145. 4/4 - Arp triplet
+  146. 4/4 - Alberti
+  147. 4/4 - Alberti fast
+  148. 4/4 - Rolling
+  149. 4/4 - Strum
+  150. 4/4 - Strum DDU
+  151. 4/4 - Folk strum
+  152. 4/4 - Tanpura
+  153. 4/4 - Veena
+  154. 4/4 - Root-fifth
+  155. 4/4 - Gospel
+  156. 4/4 - Funk stabs
+  157. 4/4 - Ballad arp
+  158. 4/4 - Piano ballad
+  159. 4/4 - Bossa
+  160. 4/4 - Charleston
+  161. 4/4 - Tresillo
+  162. 4/4 - Reggaeton
+  163. 4/4 - Sync pop
+  164. 4/4 - Sparkle
+  165. 4/4 - Pedal
+  166. 4/4 - Bass only
+  167. 4/4 - Octave bass
+  168. 4/4 2+2 - Pad groups
+  169. 4/4 2+2 - Harmonium
+  170. 4/4 2+2 - Oom-pah
+  171. 4/4 2+2 - Pulse
+  172. 4/4 2+2 - Pump
+  173. 4/4 2+2 - Skank
+  174. 4/4 2+2 - Arp up
+  175. 4/4 2+2 - Arp down
+  176. 4/4 2+2 - Arp 1-5-8
+  177. 4/4 2+2 - Arp fast
+  178. 4/4 2+2 - Arp fast up-down
+  179. 4/4 2+2 - Arp triplet
+  180. 4/4 2+2 - Alberti
+  181. 4/4 2+2 - Alberti fast
+  182. 4/4 2+2 - Rolling
+  183. 4/4 2+2 - Strum
+  184. 4/4 2+2 - Strum DDU
+  185. 4/4 2+2 - Folk strum
+  186. 4/4 2+2 - Veena
+  187. 4/4 2+2 - Root-fifth
+  188. 4/4 2+2 - Gospel
+  189. 4/4 2+2 - Funk stabs
+  190. 4/4 2+2 - Ballad arp
+  191. 4/4 2+2 - Piano ballad
+  192. 4/4 2+2 - Bossa
+  193. 4/4 2+2 - Charleston
+  194. 4/4 2+2 - Tresillo
+  195. 4/4 2+2 - Reggaeton
+  196. 4/4 2+2 - Sparkle
+  197. 4/4 2+2 - Pedal
+  198. 4/4 2+2 - Bass only
+  199. 4/4 2+2 - Octave bass
+  200. 4/4 1+1+2 - Pad groups
+  201. 4/4 1+1+2 - Harmonium
+  202. 4/4 1+1+2 - Oom-pah
+  203. 4/4 1+1+2 - Pulse
+  204. 4/4 1+1+2 - Pump
+  205. 4/4 1+1+2 - Skank
+  206. 4/4 1+1+2 - Arp up
+  207. 4/4 1+1+2 - Arp down
+  208. 4/4 1+1+2 - Arp 1-5-8
+  209. 4/4 1+1+2 - Arp fast
+  210. 4/4 1+1+2 - Arp fast up-down
+  211. 4/4 1+1+2 - Arp triplet
+  212. 4/4 1+1+2 - Alberti
+  213. 4/4 1+1+2 - Alberti fast
+  214. 4/4 1+1+2 - Rolling
+  215. 4/4 1+1+2 - Strum
+  216. 4/4 1+1+2 - Strum DDU
+  217. 4/4 1+1+2 - Folk strum
+  218. 4/4 1+1+2 - Veena
+  219. 4/4 1+1+2 - Root-fifth
+  220. 4/4 1+1+2 - Gospel
+  221. 4/4 1+1+2 - Funk stabs
+  222. 4/4 1+1+2 - Ballad arp
+  223. 4/4 1+1+2 - Piano ballad
+  224. 4/4 1+1+2 - Bossa
+  225. 4/4 1+1+2 - Charleston
+  226. 4/4 1+1+2 - Tresillo
+  227. 4/4 1+1+2 - Sparkle
+  228. 4/4 1+1+2 - Pedal
+  229. 4/4 1+1+2 - Bass only
+  230. 4/4 1+1+2 - Octave bass
+  231. 4/4 3+1 - Pad groups
+  232. 4/4 3+1 - Harmonium
+  233. 4/4 3+1 - Block
+  234. 4/4 3+1 - Oom-pah
+  235. 4/4 3+1 - Pulse
+  236. 4/4 3+1 - Pump
+  237. 4/4 3+1 - Arp up
+  238. 4/4 3+1 - Arp down
+  239. 4/4 3+1 - Arp up-down
+  240. 4/4 3+1 - Arp 1-5-8
+  241. 4/4 3+1 - Arp fast
+  242. 4/4 3+1 - Arp fast up-down
+  243. 4/4 3+1 - Arp triplet
+  244. 4/4 3+1 - Alberti
+  245. 4/4 3+1 - Alberti fast
+  246. 4/4 3+1 - Rolling
+  247. 4/4 3+1 - Strum
+  248. 4/4 3+1 - Strum DDU
+  249. 4/4 3+1 - Folk strum
+  250. 4/4 3+1 - Veena
+  251. 4/4 3+1 - Root-fifth
+  252. 4/4 3+1 - Gospel
+  253. 4/4 3+1 - Funk stabs
+  254. 4/4 3+1 - Ballad arp
+  255. 4/4 3+1 - Piano ballad
+  256. 4/4 3+1 - Bossa
+  257. 4/4 3+1 - Charleston
+  258. 4/4 3+1 - Sparkle
+  259. 4/4 3+1 - Pedal
+  260. 4/4 3+1 - Bass only
+  261. 4/4 3+1 - Octave bass
+  262. 5/4 - Pad
+  263. 5/4 - Harmonium
+  264. 5/4 - Block
+  265. 5/4 - Oom-pah
+  266. 5/4 - Pulse
+  267. 5/4 - Pump
+  268. 5/4 - Skank
+  269. 5/4 - Arp up
+  270. 5/4 - Arp down
+  271. 5/4 - Arp up-down
+  272. 5/4 - Arp 1-5-8
+  273. 5/4 - Arp fast
+  274. 5/4 - Arp fast up-down
+  275. 5/4 - Arp triplet
+  276. 5/4 - Alberti
+  277. 5/4 - Alberti fast
+  278. 5/4 - Rolling
+  279. 5/4 - Strum
+  280. 5/4 - Strum DDU
+  281. 5/4 - Folk strum
+  282. 5/4 - Tanpura
+  283. 5/4 - Veena
+  284. 5/4 - Root-fifth
+  285. 5/4 - Gospel
+  286. 5/4 - Funk stabs
+  287. 5/4 - Ballad arp
+  288. 5/4 - Piano ballad
+  289. 5/4 - Bossa
+  290. 5/4 - Charleston
+  291. 5/4 - Tresillo
+  292. 5/4 - Reggaeton
+  293. 5/4 - Sync pop
+  294. 5/4 - Sparkle
+  295. 5/4 - Pedal
+  296. 5/4 - Bass only
+  297. 5/4 - Octave bass
+  298. 5/4 Khanda Chapu - Pad groups
+  299. 5/4 Khanda Chapu - Harmonium
+  300. 5/4 Khanda Chapu - Block
+  301. 5/4 Khanda Chapu - Oom-pah
+  302. 5/4 Khanda Chapu - Pulse
+  303. 5/4 Khanda Chapu - Pump
+  304. 5/4 Khanda Chapu - Skank
+  305. 5/4 Khanda Chapu - Arp up
+  306. 5/4 Khanda Chapu - Arp down
+  307. 5/4 Khanda Chapu - Arp up-down
+  308. 5/4 Khanda Chapu - Arp 1-5-8
+  309. 5/4 Khanda Chapu - Arp fast
+  310. 5/4 Khanda Chapu - Arp fast up-down
+  311. 5/4 Khanda Chapu - Arp triplet
+  312. 5/4 Khanda Chapu - Alberti
+  313. 5/4 Khanda Chapu - Alberti fast
+  314. 5/4 Khanda Chapu - Rolling
+  315. 5/4 Khanda Chapu - Strum
+  316. 5/4 Khanda Chapu - Strum DDU
+  317. 5/4 Khanda Chapu - Folk strum
+  318. 5/4 Khanda Chapu - Veena
+  319. 5/4 Khanda Chapu - Root-fifth
+  320. 5/4 Khanda Chapu - Gospel
+  321. 5/4 Khanda Chapu - Funk stabs
+  322. 5/4 Khanda Chapu - Ballad arp
+  323. 5/4 Khanda Chapu - Piano ballad
+  324. 5/4 Khanda Chapu - Bossa
+  325. 5/4 Khanda Chapu - Charleston
+  326. 5/4 Khanda Chapu - Tresillo
+  327. 5/4 Khanda Chapu - Reggaeton
+  328. 5/4 Khanda Chapu - Sparkle
+  329. 5/4 Khanda Chapu - Pedal
+  330. 5/4 Khanda Chapu - Bass only
+  331. 5/4 Khanda Chapu - Octave bass
+  332. 5/4 3+2 - Pad groups
+  333. 5/4 3+2 - Harmonium
+  334. 5/4 3+2 - Block
+  335. 5/4 3+2 - Oom-pah
+  336. 5/4 3+2 - Pulse
+  337. 5/4 3+2 - Pump
+  338. 5/4 3+2 - Skank
+  339. 5/4 3+2 - Arp up
+  340. 5/4 3+2 - Arp down
+  341. 5/4 3+2 - Arp up-down
+  342. 5/4 3+2 - Arp 1-5-8
+  343. 5/4 3+2 - Arp fast
+  344. 5/4 3+2 - Arp fast up-down
+  345. 5/4 3+2 - Arp triplet
+  346. 5/4 3+2 - Alberti
+  347. 5/4 3+2 - Alberti fast
+  348. 5/4 3+2 - Rolling
+  349. 5/4 3+2 - Strum
+  350. 5/4 3+2 - Strum DDU
+  351. 5/4 3+2 - Folk strum
+  352. 5/4 3+2 - Veena
+  353. 5/4 3+2 - Root-fifth
+  354. 5/4 3+2 - Gospel
+  355. 5/4 3+2 - Funk stabs
+  356. 5/4 3+2 - Ballad arp
+  357. 5/4 3+2 - Piano ballad
+  358. 5/4 3+2 - Bossa
+  359. 5/4 3+2 - Charleston
+  360. 5/4 3+2 - Tresillo
+  361. 5/4 3+2 - Sparkle
+  362. 5/4 3+2 - Pedal
+  363. 5/4 3+2 - Bass only
+  364. 5/4 3+2 - Octave bass
+  365. 5/8 2+3 - Pad
+  366. 5/8 2+3 - Pad groups
+  367. 5/8 2+3 - Harmonium
+  368. 5/8 2+3 - Block
+  369. 5/8 2+3 - Oom-pah
+  370. 5/8 2+3 - Pulse
+  371. 5/8 2+3 - Pump
+  372. 5/8 2+3 - Skank
+  373. 5/8 2+3 - Arp up
+  374. 5/8 2+3 - Arp down
+  375. 5/8 2+3 - Arp up-down
+  376. 5/8 2+3 - Arp 1-5-8
+  377. 5/8 2+3 - Arp fast
+  378. 5/8 2+3 - Arp fast up-down
+  379. 5/8 2+3 - Arp triplet
+  380. 5/8 2+3 - Alberti
+  381. 5/8 2+3 - Alberti fast
+  382. 5/8 2+3 - Rolling
+  383. 5/8 2+3 - Strum
+  384. 5/8 2+3 - Strum DDU
+  385. 5/8 2+3 - Folk strum
+  386. 5/8 2+3 - Tanpura
+  387. 5/8 2+3 - Veena
+  388. 5/8 2+3 - Root-fifth
+  389. 5/8 2+3 - Gospel
+  390. 5/8 2+3 - Funk stabs
+  391. 5/8 2+3 - Ballad arp
+  392. 5/8 2+3 - Piano ballad
+  393. 5/8 2+3 - Bossa
+  394. 5/8 2+3 - Charleston
+  395. 5/8 2+3 - Tresillo
+  396. 5/8 2+3 - Reggaeton
+  397. 5/8 2+3 - Sparkle
+  398. 5/8 2+3 - Pedal
+  399. 5/8 2+3 - Bass only
+  400. 5/8 2+3 - Octave bass
+  401. 5/8 3+2 - Pad groups
+  402. 5/8 3+2 - Harmonium
+  403. 5/8 3+2 - Block
+  404. 5/8 3+2 - Oom-pah
+  405. 5/8 3+2 - Pulse
+  406. 5/8 3+2 - Pump
+  407. 5/8 3+2 - Skank
+  408. 5/8 3+2 - Arp up
+  409. 5/8 3+2 - Arp down
+  410. 5/8 3+2 - Arp up-down
+  411. 5/8 3+2 - Arp 1-5-8
+  412. 5/8 3+2 - Arp fast
+  413. 5/8 3+2 - Arp fast up-down
+  414. 5/8 3+2 - Arp triplet
+  415. 5/8 3+2 - Alberti
+  416. 5/8 3+2 - Alberti fast
+  417. 5/8 3+2 - Rolling
+  418. 5/8 3+2 - Strum
+  419. 5/8 3+2 - Strum DDU
+  420. 5/8 3+2 - Folk strum
+  421. 5/8 3+2 - Veena
+  422. 5/8 3+2 - Root-fifth
+  423. 5/8 3+2 - Gospel
+  424. 5/8 3+2 - Funk stabs
+  425. 5/8 3+2 - Ballad arp
+  426. 5/8 3+2 - Piano ballad
+  427. 5/8 3+2 - Bossa
+  428. 5/8 3+2 - Charleston
+  429. 5/8 3+2 - Tresillo
+  430. 5/8 3+2 - Reggaeton
+  431. 5/8 3+2 - Sparkle
+  432. 5/8 3+2 - Pedal
+  433. 5/8 3+2 - Bass only
+  434. 5/8 3+2 - Octave bass
+  435. 6/4 Slow Dadra - Pad
+  436. 6/4 Slow Dadra - Pad groups
+  437. 6/4 Slow Dadra - Harmonium
+  438. 6/4 Slow Dadra - Block
+  439. 6/4 Slow Dadra - Oom-pah
+  440. 6/4 Slow Dadra - Pulse
+  441. 6/4 Slow Dadra - Pump
+  442. 6/4 Slow Dadra - Skank
+  443. 6/4 Slow Dadra - Arp up
+  444. 6/4 Slow Dadra - Arp down
+  445. 6/4 Slow Dadra - Arp up-down
+  446. 6/4 Slow Dadra - Arp 1-5-8
+  447. 6/4 Slow Dadra - Arp fast
+  448. 6/4 Slow Dadra - Arp fast up-down
+  449. 6/4 Slow Dadra - Arp triplet
+  450. 6/4 Slow Dadra - Alberti
+  451. 6/4 Slow Dadra - Alberti fast
+  452. 6/4 Slow Dadra - Rolling
+  453. 6/4 Slow Dadra - Strum
+  454. 6/4 Slow Dadra - Strum DDU
+  455. 6/4 Slow Dadra - Folk strum
+  456. 6/4 Slow Dadra - Tanpura
+  457. 6/4 Slow Dadra - Veena
+  458. 6/4 Slow Dadra - Root-fifth
+  459. 6/4 Slow Dadra - Gospel
+  460. 6/4 Slow Dadra - Funk stabs
+  461. 6/4 Slow Dadra - Ballad arp
+  462. 6/4 Slow Dadra - Piano ballad
+  463. 6/4 Slow Dadra - Bossa
+  464. 6/4 Slow Dadra - Charleston
+  465. 6/4 Slow Dadra - Reggaeton
+  466. 6/4 Slow Dadra - Sparkle
+  467. 6/4 Slow Dadra - Pedal
+  468. 6/4 Slow Dadra - Bass only
+  469. 6/4 Slow Dadra - Octave bass
+  470. 6/4 2+2+2 - Pad groups
+  471. 6/4 2+2+2 - Harmonium
+  472. 6/4 2+2+2 - Oom-pah
+  473. 6/4 2+2+2 - Pulse
+  474. 6/4 2+2+2 - Pump
+  475. 6/4 2+2+2 - Skank
+  476. 6/4 2+2+2 - Arp up
+  477. 6/4 2+2+2 - Arp down
+  478. 6/4 2+2+2 - Arp 1-5-8
+  479. 6/4 2+2+2 - Arp fast
+  480. 6/4 2+2+2 - Arp fast up-down
+  481. 6/4 2+2+2 - Arp triplet
+  482. 6/4 2+2+2 - Alberti
+  483. 6/4 2+2+2 - Alberti fast
+  484. 6/4 2+2+2 - Rolling
+  485. 6/4 2+2+2 - Strum
+  486. 6/4 2+2+2 - Strum DDU
+  487. 6/4 2+2+2 - Folk strum
+  488. 6/4 2+2+2 - Veena
+  489. 6/4 2+2+2 - Root-fifth
+  490. 6/4 2+2+2 - Gospel
+  491. 6/4 2+2+2 - Funk stabs
+  492. 6/4 2+2+2 - Ballad arp
+  493. 6/4 2+2+2 - Piano ballad
+  494. 6/4 2+2+2 - Bossa
+  495. 6/4 2+2+2 - Charleston
+  496. 6/4 2+2+2 - Tresillo
+  497. 6/4 2+2+2 - Reggaeton
+  498. 6/4 2+2+2 - Sparkle
+  499. 6/4 2+2+2 - Pedal
+  500. 6/4 2+2+2 - Bass only
+  501. 6/4 2+2+2 - Octave bass
+  502. 6/4 Rupaka - Pad groups
+  503. 6/4 Rupaka - Harmonium
+  504. 6/4 Rupaka - Block
+  505. 6/4 Rupaka - Oom-pah
+  506. 6/4 Rupaka - Pulse
+  507. 6/4 Rupaka - Pump
+  508. 6/4 Rupaka - Arp up
+  509. 6/4 Rupaka - Arp down
+  510. 6/4 Rupaka - Arp up-down
+  511. 6/4 Rupaka - Arp 1-5-8
+  512. 6/4 Rupaka - Arp fast
+  513. 6/4 Rupaka - Arp fast up-down
+  514. 6/4 Rupaka - Arp triplet
+  515. 6/4 Rupaka - Alberti
+  516. 6/4 Rupaka - Alberti fast
+  517. 6/4 Rupaka - Rolling
+  518. 6/4 Rupaka - Strum
+  519. 6/4 Rupaka - Strum DDU
+  520. 6/4 Rupaka - Folk strum
+  521. 6/4 Rupaka - Veena
+  522. 6/4 Rupaka - Root-fifth
+  523. 6/4 Rupaka - Gospel
+  524. 6/4 Rupaka - Funk stabs
+  525. 6/4 Rupaka - Ballad arp
+  526. 6/4 Rupaka - Piano ballad
+  527. 6/4 Rupaka - Bossa
+  528. 6/4 Rupaka - Charleston
+  529. 6/4 Rupaka - Tresillo
+  530. 6/4 Rupaka - Reggaeton
+  531. 6/4 Rupaka - Sync pop
+  532. 6/4 Rupaka - Sparkle
+  533. 6/4 Rupaka - Pedal
+  534. 6/4 Rupaka - Bass only
+  535. 6/4 Rupaka - Octave bass
+  536. 6/4 4+2 - Pad groups
+  537. 6/4 4+2 - Harmonium
+  538. 6/4 4+2 - Block
+  539. 6/4 4+2 - Oom-pah
+  540. 6/4 4+2 - Pulse
+  541. 6/4 4+2 - Pump
+  542. 6/4 4+2 - Skank
+  543. 6/4 4+2 - Arp up
+  544. 6/4 4+2 - Arp down
+  545. 6/4 4+2 - Arp up-down
+  546. 6/4 4+2 - Arp 1-5-8
+  547. 6/4 4+2 - Arp fast
+  548. 6/4 4+2 - Arp fast up-down
+  549. 6/4 4+2 - Arp triplet
+  550. 6/4 4+2 - Alberti
+  551. 6/4 4+2 - Alberti fast
+  552. 6/4 4+2 - Rolling
+  553. 6/4 4+2 - Strum
+  554. 6/4 4+2 - Strum DDU
+  555. 6/4 4+2 - Folk strum
+  556. 6/4 4+2 - Veena
+  557. 6/4 4+2 - Root-fifth
+  558. 6/4 4+2 - Gospel
+  559. 6/4 4+2 - Funk stabs
+  560. 6/4 4+2 - Ballad arp
+  561. 6/4 4+2 - Piano ballad
+  562. 6/4 4+2 - Bossa
+  563. 6/4 4+2 - Charleston
+  564. 6/4 4+2 - Tresillo
+  565. 6/4 4+2 - Reggaeton
+  566. 6/4 4+2 - Sync pop
+  567. 6/4 4+2 - Sparkle
+  568. 6/4 4+2 - Pedal
+  569. 6/4 4+2 - Bass only
+  570. 6/4 4+2 - Octave bass
+  571. 6/8 Dadra - Pad
+  572. 6/8 Dadra - Pad groups
+  573. 6/8 Dadra - Harmonium
+  574. 6/8 Dadra - Block
+  575. 6/8 Dadra - Oom-pah
+  576. 6/8 Dadra - Pulse
+  577. 6/8 Dadra - Pump
+  578. 6/8 Dadra - Skank
+  579. 6/8 Dadra - Arp up
+  580. 6/8 Dadra - Arp down
+  581. 6/8 Dadra - Arp up-down
+  582. 6/8 Dadra - Arp 1-5-8
+  583. 6/8 Dadra - Arp fast
+  584. 6/8 Dadra - Arp fast up-down
+  585. 6/8 Dadra - Arp triplet
+  586. 6/8 Dadra - Alberti
+  587. 6/8 Dadra - Alberti fast
+  588. 6/8 Dadra - Rolling
+  589. 6/8 Dadra - Strum
+  590. 6/8 Dadra - Strum DDU
+  591. 6/8 Dadra - Folk strum
+  592. 6/8 Dadra - Tanpura
+  593. 6/8 Dadra - Veena
+  594. 6/8 Dadra - Root-fifth
+  595. 6/8 Dadra - Gospel
+  596. 6/8 Dadra - Funk stabs
+  597. 6/8 Dadra - Ballad arp
+  598. 6/8 Dadra - Piano ballad
+  599. 6/8 Dadra - Bossa
+  600. 6/8 Dadra - Charleston
+  601. 6/8 Dadra - Reggaeton
+  602. 6/8 Dadra - Sparkle
+  603. 6/8 Dadra - Pedal
+  604. 6/8 Dadra - Bass only
+  605. 6/8 Dadra - Octave bass
+  606. 7/4 Rupak - Pad
+  607. 7/4 Rupak - Pad groups
+  608. 7/4 Rupak - Harmonium
+  609. 7/4 Rupak - Block
+  610. 7/4 Rupak - Oom-pah
+  611. 7/4 Rupak - Pulse
+  612. 7/4 Rupak - Pump
+  613. 7/4 Rupak - Skank
+  614. 7/4 Rupak - Arp up
+  615. 7/4 Rupak - Arp down
+  616. 7/4 Rupak - Arp up-down
+  617. 7/4 Rupak - Arp 1-5-8
+  618. 7/4 Rupak - Arp fast
+  619. 7/4 Rupak - Arp fast up-down
+  620. 7/4 Rupak - Arp triplet
+  621. 7/4 Rupak - Alberti
+  622. 7/4 Rupak - Alberti fast
+  623. 7/4 Rupak - Rolling
+  624. 7/4 Rupak - Strum
+  625. 7/4 Rupak - Strum DDU
+  626. 7/4 Rupak - Folk strum
+  627. 7/4 Rupak - Tanpura
+  628. 7/4 Rupak - Veena
+  629. 7/4 Rupak - Root-fifth
+  630. 7/4 Rupak - Gospel
+  631. 7/4 Rupak - Funk stabs
+  632. 7/4 Rupak - Ballad arp
+  633. 7/4 Rupak - Piano ballad
+  634. 7/4 Rupak - Bossa
+  635. 7/4 Rupak - Charleston
+  636. 7/4 Rupak - Tresillo
+  637. 7/4 Rupak - Reggaeton
+  638. 7/4 Rupak - Sparkle
+  639. 7/4 Rupak - Pedal
+  640. 7/4 Rupak - Bass only
+  641. 7/4 Rupak - Octave bass
+  642. 7/4 Misra Chapu - Pad groups
+  643. 7/4 Misra Chapu - Harmonium
+  644. 7/4 Misra Chapu - Block
+  645. 7/4 Misra Chapu - Oom-pah
+  646. 7/4 Misra Chapu - Pulse
+  647. 7/4 Misra Chapu - Pump
+  648. 7/4 Misra Chapu - Skank
+  649. 7/4 Misra Chapu - Arp up
+  650. 7/4 Misra Chapu - Arp down
+  651. 7/4 Misra Chapu - Arp up-down
+  652. 7/4 Misra Chapu - Arp 1-5-8
+  653. 7/4 Misra Chapu - Arp fast
+  654. 7/4 Misra Chapu - Arp fast up-down
+  655. 7/4 Misra Chapu - Arp triplet
+  656. 7/4 Misra Chapu - Alberti
+  657. 7/4 Misra Chapu - Alberti fast
+  658. 7/4 Misra Chapu - Rolling
+  659. 7/4 Misra Chapu - Strum
+  660. 7/4 Misra Chapu - Strum DDU
+  661. 7/4 Misra Chapu - Folk strum
+  662. 7/4 Misra Chapu - Veena
+  663. 7/4 Misra Chapu - Root-fifth
+  664. 7/4 Misra Chapu - Gospel
+  665. 7/4 Misra Chapu - Funk stabs
+  666. 7/4 Misra Chapu - Ballad arp
+  667. 7/4 Misra Chapu - Piano ballad
+  668. 7/4 Misra Chapu - Bossa
+  669. 7/4 Misra Chapu - Charleston
+  670. 7/4 Misra Chapu - Tresillo
+  671. 7/4 Misra Chapu - Sync pop
+  672. 7/4 Misra Chapu - Sparkle
+  673. 7/4 Misra Chapu - Pedal
+  674. 7/4 Misra Chapu - Bass only
+  675. 7/4 Misra Chapu - Octave bass
+  676. 7/4 4+3 - Pad groups
+  677. 7/4 4+3 - Harmonium
+  678. 7/4 4+3 - Block
+  679. 7/4 4+3 - Oom-pah
+  680. 7/4 4+3 - Pulse
+  681. 7/4 4+3 - Pump
+  682. 7/4 4+3 - Skank
+  683. 7/4 4+3 - Arp up
+  684. 7/4 4+3 - Arp down
+  685. 7/4 4+3 - Arp up-down
+  686. 7/4 4+3 - Arp 1-5-8
+  687. 7/4 4+3 - Arp fast
+  688. 7/4 4+3 - Arp fast up-down
+  689. 7/4 4+3 - Arp triplet
+  690. 7/4 4+3 - Alberti
+  691. 7/4 4+3 - Alberti fast
+  692. 7/4 4+3 - Rolling
+  693. 7/4 4+3 - Strum
+  694. 7/4 4+3 - Strum DDU
+  695. 7/4 4+3 - Folk strum
+  696. 7/4 4+3 - Veena
+  697. 7/4 4+3 - Root-fifth
+  698. 7/4 4+3 - Gospel
+  699. 7/4 4+3 - Funk stabs
+  700. 7/4 4+3 - Ballad arp
+  701. 7/4 4+3 - Piano ballad
+  702. 7/4 4+3 - Bossa
+  703. 7/4 4+3 - Charleston
+  704. 7/4 4+3 - Tresillo
+  705. 7/4 4+3 - Reggaeton
+  706. 7/4 4+3 - Sync pop
+  707. 7/4 4+3 - Sparkle
+  708. 7/4 4+3 - Pedal
+  709. 7/4 4+3 - Bass only
+  710. 7/4 4+3 - Octave bass
+  711. 7/8 2+2+3 - Pad
+  712. 7/8 2+2+3 - Pad groups
+  713. 7/8 2+2+3 - Harmonium
+  714. 7/8 2+2+3 - Block
+  715. 7/8 2+2+3 - Oom-pah
+  716. 7/8 2+2+3 - Pulse
+  717. 7/8 2+2+3 - Pump
+  718. 7/8 2+2+3 - Skank
+  719. 7/8 2+2+3 - Arp up
+  720. 7/8 2+2+3 - Arp down
+  721. 7/8 2+2+3 - Arp up-down
+  722. 7/8 2+2+3 - Arp 1-5-8
+  723. 7/8 2+2+3 - Arp fast
+  724. 7/8 2+2+3 - Arp fast up-down
+  725. 7/8 2+2+3 - Arp triplet
+  726. 7/8 2+2+3 - Alberti
+  727. 7/8 2+2+3 - Alberti fast
+  728. 7/8 2+2+3 - Rolling
+  729. 7/8 2+2+3 - Strum
+  730. 7/8 2+2+3 - Strum DDU
+  731. 7/8 2+2+3 - Folk strum
+  732. 7/8 2+2+3 - Tanpura
+  733. 7/8 2+2+3 - Veena
+  734. 7/8 2+2+3 - Root-fifth
+  735. 7/8 2+2+3 - Gospel
+  736. 7/8 2+2+3 - Funk stabs
+  737. 7/8 2+2+3 - Ballad arp
+  738. 7/8 2+2+3 - Piano ballad
+  739. 7/8 2+2+3 - Bossa
+  740. 7/8 2+2+3 - Charleston
+  741. 7/8 2+2+3 - Tresillo
+  742. 7/8 2+2+3 - Reggaeton
+  743. 7/8 2+2+3 - Sparkle
+  744. 7/8 2+2+3 - Pedal
+  745. 7/8 2+2+3 - Bass only
+  746. 7/8 2+2+3 - Octave bass
+  747. 7/8 2+3+2 - Pad groups
+  748. 7/8 2+3+2 - Harmonium
+  749. 7/8 2+3+2 - Block
+  750. 7/8 2+3+2 - Oom-pah
+  751. 7/8 2+3+2 - Pulse
+  752. 7/8 2+3+2 - Pump
+  753. 7/8 2+3+2 - Skank
+  754. 7/8 2+3+2 - Arp up
+  755. 7/8 2+3+2 - Arp down
+  756. 7/8 2+3+2 - Arp up-down
+  757. 7/8 2+3+2 - Arp 1-5-8
+  758. 7/8 2+3+2 - Arp fast
+  759. 7/8 2+3+2 - Arp fast up-down
+  760. 7/8 2+3+2 - Arp triplet
+  761. 7/8 2+3+2 - Alberti
+  762. 7/8 2+3+2 - Alberti fast
+  763. 7/8 2+3+2 - Rolling
+  764. 7/8 2+3+2 - Strum
+  765. 7/8 2+3+2 - Strum DDU
+  766. 7/8 2+3+2 - Folk strum
+  767. 7/8 2+3+2 - Veena
+  768. 7/8 2+3+2 - Root-fifth
+  769. 7/8 2+3+2 - Gospel
+  770. 7/8 2+3+2 - Funk stabs
+  771. 7/8 2+3+2 - Ballad arp
+  772. 7/8 2+3+2 - Piano ballad
+  773. 7/8 2+3+2 - Bossa
+  774. 7/8 2+3+2 - Charleston
+  775. 7/8 2+3+2 - Tresillo
+  776. 7/8 2+3+2 - Reggaeton
+  777. 7/8 2+3+2 - Sparkle
+  778. 7/8 2+3+2 - Pedal
+  779. 7/8 2+3+2 - Bass only
+  780. 7/8 2+3+2 - Octave bass
+  781. 7/8 3+2+2 - Pad groups
+  782. 7/8 3+2+2 - Harmonium
+  783. 7/8 3+2+2 - Block
+  784. 7/8 3+2+2 - Oom-pah
+  785. 7/8 3+2+2 - Pulse
+  786. 7/8 3+2+2 - Pump
+  787. 7/8 3+2+2 - Skank
+  788. 7/8 3+2+2 - Arp up
+  789. 7/8 3+2+2 - Arp down
+  790. 7/8 3+2+2 - Arp up-down
+  791. 7/8 3+2+2 - Arp 1-5-8
+  792. 7/8 3+2+2 - Arp fast
+  793. 7/8 3+2+2 - Arp fast up-down
+  794. 7/8 3+2+2 - Arp triplet
+  795. 7/8 3+2+2 - Alberti
+  796. 7/8 3+2+2 - Alberti fast
+  797. 7/8 3+2+2 - Rolling
+  798. 7/8 3+2+2 - Strum
+  799. 7/8 3+2+2 - Strum DDU
+  800. 7/8 3+2+2 - Folk strum
+  801. 7/8 3+2+2 - Veena
+  802. 7/8 3+2+2 - Root-fifth
+  803. 7/8 3+2+2 - Gospel
+  804. 7/8 3+2+2 - Funk stabs
+  805. 7/8 3+2+2 - Ballad arp
+  806. 7/8 3+2+2 - Piano ballad
+  807. 7/8 3+2+2 - Bossa
+  808. 7/8 3+2+2 - Charleston
+  809. 7/8 3+2+2 - Tresillo
+  810. 7/8 3+2+2 - Reggaeton
+  811. 7/8 3+2+2 - Sparkle
+  812. 7/8 3+2+2 - Pedal
+  813. 7/8 3+2+2 - Bass only
+  814. 7/8 3+2+2 - Octave bass
+  815. 8/4 Keherwa - Pad
+  816. 8/4 Keherwa - Pad groups
+  817. 8/4 Keherwa - Harmonium
+  818. 8/4 Keherwa - Block
+  819. 8/4 Keherwa - Oom-pah
+  820. 8/4 Keherwa - Pulse
+  821. 8/4 Keherwa - Pump
+  822. 8/4 Keherwa - Skank
+  823. 8/4 Keherwa - Arp up
+  824. 8/4 Keherwa - Arp down
+  825. 8/4 Keherwa - Arp up-down
+  826. 8/4 Keherwa - Arp 1-5-8
+  827. 8/4 Keherwa - Arp fast
+  828. 8/4 Keherwa - Arp fast up-down
+  829. 8/4 Keherwa - Arp triplet
+  830. 8/4 Keherwa - Alberti
+  831. 8/4 Keherwa - Alberti fast
+  832. 8/4 Keherwa - Rolling
+  833. 8/4 Keherwa - Strum
+  834. 8/4 Keherwa - Strum DDU
+  835. 8/4 Keherwa - Folk strum
+  836. 8/4 Keherwa - Tanpura
+  837. 8/4 Keherwa - Veena
+  838. 8/4 Keherwa - Root-fifth
+  839. 8/4 Keherwa - Gospel
+  840. 8/4 Keherwa - Funk stabs
+  841. 8/4 Keherwa - Ballad arp
+  842. 8/4 Keherwa - Piano ballad
+  843. 8/4 Keherwa - Bossa
+  844. 8/4 Keherwa - Charleston
+  845. 8/4 Keherwa - Tresillo
+  846. 8/4 Keherwa - Reggaeton
+  847. 8/4 Keherwa - Sync pop
+  848. 8/4 Keherwa - Sparkle
+  849. 8/4 Keherwa - Pedal
+  850. 8/4 Keherwa - Bass only
+  851. 8/4 Keherwa - Octave bass
+  852. 8/4 Adi Tala - Pad groups
+  853. 8/4 Adi Tala - Harmonium
+  854. 8/4 Adi Tala - Block
+  855. 8/4 Adi Tala - Oom-pah
+  856. 8/4 Adi Tala - Pulse
+  857. 8/4 Adi Tala - Pump
+  858. 8/4 Adi Tala - Skank
+  859. 8/4 Adi Tala - Arp up
+  860. 8/4 Adi Tala - Arp down
+  861. 8/4 Adi Tala - Arp up-down
+  862. 8/4 Adi Tala - Arp 1-5-8
+  863. 8/4 Adi Tala - Arp fast
+  864. 8/4 Adi Tala - Arp fast up-down
+  865. 8/4 Adi Tala - Arp triplet
+  866. 8/4 Adi Tala - Alberti
+  867. 8/4 Adi Tala - Alberti fast
+  868. 8/4 Adi Tala - Rolling
+  869. 8/4 Adi Tala - Strum
+  870. 8/4 Adi Tala - Strum DDU
+  871. 8/4 Adi Tala - Folk strum
+  872. 8/4 Adi Tala - Veena
+  873. 8/4 Adi Tala - Root-fifth
+  874. 8/4 Adi Tala - Gospel
+  875. 8/4 Adi Tala - Funk stabs
+  876. 8/4 Adi Tala - Ballad arp
+  877. 8/4 Adi Tala - Piano ballad
+  878. 8/4 Adi Tala - Bossa
+  879. 8/4 Adi Tala - Charleston
+  880. 8/4 Adi Tala - Tresillo
+  881. 8/4 Adi Tala - Reggaeton
+  882. 8/4 Adi Tala - Sync pop
+  883. 8/4 Adi Tala - Sparkle
+  884. 8/4 Adi Tala - Pedal
+  885. 8/4 Adi Tala - Bass only
+  886. 8/4 Adi Tala - Octave bass
+  887. 8/4 3+3+2 - Pad groups
+  888. 8/4 3+3+2 - Harmonium
+  889. 8/4 3+3+2 - Block
+  890. 8/4 3+3+2 - Oom-pah
+  891. 8/4 3+3+2 - Pulse
+  892. 8/4 3+3+2 - Pump
+  893. 8/4 3+3+2 - Skank
+  894. 8/4 3+3+2 - Arp up
+  895. 8/4 3+3+2 - Arp down
+  896. 8/4 3+3+2 - Arp up-down
+  897. 8/4 3+3+2 - Arp 1-5-8
+  898. 8/4 3+3+2 - Arp fast
+  899. 8/4 3+3+2 - Arp fast up-down
+  900. 8/4 3+3+2 - Arp triplet
+  901. 8/4 3+3+2 - Alberti
+  902. 8/4 3+3+2 - Alberti fast
+  903. 8/4 3+3+2 - Rolling
+  904. 8/4 3+3+2 - Strum
+  905. 8/4 3+3+2 - Strum DDU
+  906. 8/4 3+3+2 - Folk strum
+  907. 8/4 3+3+2 - Veena
+  908. 8/4 3+3+2 - Root-fifth
+  909. 8/4 3+3+2 - Gospel
+  910. 8/4 3+3+2 - Funk stabs
+  911. 8/4 3+3+2 - Ballad arp
+  912. 8/4 3+3+2 - Piano ballad
+  913. 8/4 3+3+2 - Bossa
+  914. 8/4 3+3+2 - Charleston
+  915. 8/4 3+3+2 - Tresillo
+  916. 8/4 3+3+2 - Reggaeton
+  917. 8/4 3+3+2 - Sparkle
+  918. 8/4 3+3+2 - Pedal
+  919. 8/4 3+3+2 - Bass only
+  920. 8/4 3+3+2 - Octave bass
+  921. 8/4 2+2+2+2 - Pad groups
+  922. 8/4 2+2+2+2 - Harmonium
+  923. 8/4 2+2+2+2 - Oom-pah
+  924. 8/4 2+2+2+2 - Pulse
+  925. 8/4 2+2+2+2 - Pump
+  926. 8/4 2+2+2+2 - Skank
+  927. 8/4 2+2+2+2 - Arp up
+  928. 8/4 2+2+2+2 - Arp down
+  929. 8/4 2+2+2+2 - Arp 1-5-8
+  930. 8/4 2+2+2+2 - Arp fast
+  931. 8/4 2+2+2+2 - Arp fast up-down
+  932. 8/4 2+2+2+2 - Arp triplet
+  933. 8/4 2+2+2+2 - Alberti
+  934. 8/4 2+2+2+2 - Alberti fast
+  935. 8/4 2+2+2+2 - Rolling
+  936. 8/4 2+2+2+2 - Strum
+  937. 8/4 2+2+2+2 - Strum DDU
+  938. 8/4 2+2+2+2 - Folk strum
+  939. 8/4 2+2+2+2 - Veena
+  940. 8/4 2+2+2+2 - Root-fifth
+  941. 8/4 2+2+2+2 - Gospel
+  942. 8/4 2+2+2+2 - Funk stabs
+  943. 8/4 2+2+2+2 - Ballad arp
+  944. 8/4 2+2+2+2 - Piano ballad
+  945. 8/4 2+2+2+2 - Bossa
+  946. 8/4 2+2+2+2 - Charleston
+  947. 8/4 2+2+2+2 - Tresillo
+  948. 8/4 2+2+2+2 - Reggaeton
+  949. 8/4 2+2+2+2 - Sparkle
+  950. 8/4 2+2+2+2 - Pedal
+  951. 8/4 2+2+2+2 - Bass only
+  952. 8/4 2+2+2+2 - Octave bass
+  953. 8/8 Keherwa - Pad
+  954. 8/8 Keherwa - Pad groups
+  955. 8/8 Keherwa - Harmonium
+  956. 8/8 Keherwa - Block
+  957. 8/8 Keherwa - Oom-pah
+  958. 8/8 Keherwa - Pulse
+  959. 8/8 Keherwa - Pump
+  960. 8/8 Keherwa - Skank
+  961. 8/8 Keherwa - Arp up
+  962. 8/8 Keherwa - Arp down
+  963. 8/8 Keherwa - Arp up-down
+  964. 8/8 Keherwa - Arp 1-5-8
+  965. 8/8 Keherwa - Arp fast
+  966. 8/8 Keherwa - Arp fast up-down
+  967. 8/8 Keherwa - Arp triplet
+  968. 8/8 Keherwa - Alberti
+  969. 8/8 Keherwa - Alberti fast
+  970. 8/8 Keherwa - Rolling
+  971. 8/8 Keherwa - Strum
+  972. 8/8 Keherwa - Strum DDU
+  973. 8/8 Keherwa - Folk strum
+  974. 8/8 Keherwa - Tanpura
+  975. 8/8 Keherwa - Veena
+  976. 8/8 Keherwa - Root-fifth
+  977. 8/8 Keherwa - Gospel
+  978. 8/8 Keherwa - Funk stabs
+  979. 8/8 Keherwa - Ballad arp
+  980. 8/8 Keherwa - Piano ballad
+  981. 8/8 Keherwa - Bossa
+  982. 8/8 Keherwa - Charleston
+  983. 8/8 Keherwa - Tresillo
+  984. 8/8 Keherwa - Reggaeton
+  985. 8/8 Keherwa - Sync pop
+  986. 8/8 Keherwa - Sparkle
+  987. 8/8 Keherwa - Pedal
+  988. 8/8 Keherwa - Bass only
+  989. 8/8 Keherwa - Octave bass
+  990. 8/8 3+3+2 - Pad groups
+  991. 8/8 3+3+2 - Harmonium
+  992. 8/8 3+3+2 - Block
+  993. 8/8 3+3+2 - Oom-pah
+  994. 8/8 3+3+2 - Pulse
+  995. 8/8 3+3+2 - Pump
+  996. 8/8 3+3+2 - Skank
+  997. 8/8 3+3+2 - Arp up
+  998. 8/8 3+3+2 - Arp down
+  999. 8/8 3+3+2 - Arp up-down
+  1000. 8/8 3+3+2 - Arp 1-5-8
+  1001. 8/8 3+3+2 - Arp fast
+  1002. 8/8 3+3+2 - Arp fast up-down
+  1003. 8/8 3+3+2 - Arp triplet
+  1004. 8/8 3+3+2 - Alberti
+  1005. 8/8 3+3+2 - Alberti fast
+  1006. 8/8 3+3+2 - Rolling
+  1007. 8/8 3+3+2 - Strum
+  1008. 8/8 3+3+2 - Strum DDU
+  1009. 8/8 3+3+2 - Folk strum
+  1010. 8/8 3+3+2 - Veena
+  1011. 8/8 3+3+2 - Root-fifth
+  1012. 8/8 3+3+2 - Gospel
+  1013. 8/8 3+3+2 - Funk stabs
+  1014. 8/8 3+3+2 - Ballad arp
+  1015. 8/8 3+3+2 - Piano ballad
+  1016. 8/8 3+3+2 - Bossa
+  1017. 8/8 3+3+2 - Charleston
+  1018. 8/8 3+3+2 - Tresillo
+  1019. 8/8 3+3+2 - Reggaeton
+  1020. 8/8 3+3+2 - Sparkle
+  1021. 8/8 3+3+2 - Pedal
+  1022. 8/8 3+3+2 - Bass only
+  1023. 8/8 3+3+2 - Octave bass
+  1024. 9/4 Sankeerna Chapu - Pad
+  1025. 9/4 Sankeerna Chapu - Pad groups
+  1026. 9/4 Sankeerna Chapu - Harmonium
+  1027. 9/4 Sankeerna Chapu - Block
+  1028. 9/4 Sankeerna Chapu - Oom-pah
+  1029. 9/4 Sankeerna Chapu - Pulse
+  1030. 9/4 Sankeerna Chapu - Pump
+  1031. 9/4 Sankeerna Chapu - Skank
+  1032. 9/4 Sankeerna Chapu - Arp up
+  1033. 9/4 Sankeerna Chapu - Arp down
+  1034. 9/4 Sankeerna Chapu - Arp up-down
+  1035. 9/4 Sankeerna Chapu - Arp 1-5-8
+  1036. 9/4 Sankeerna Chapu - Arp fast
+  1037. 9/4 Sankeerna Chapu - Arp fast up-down
+  1038. 9/4 Sankeerna Chapu - Arp triplet
+  1039. 9/4 Sankeerna Chapu - Alberti
+  1040. 9/4 Sankeerna Chapu - Alberti fast
+  1041. 9/4 Sankeerna Chapu - Rolling
+  1042. 9/4 Sankeerna Chapu - Strum
+  1043. 9/4 Sankeerna Chapu - Strum DDU
+  1044. 9/4 Sankeerna Chapu - Folk strum
+  1045. 9/4 Sankeerna Chapu - Tanpura
+  1046. 9/4 Sankeerna Chapu - Veena
+  1047. 9/4 Sankeerna Chapu - Root-fifth
+  1048. 9/4 Sankeerna Chapu - Gospel
+  1049. 9/4 Sankeerna Chapu - Funk stabs
+  1050. 9/4 Sankeerna Chapu - Ballad arp
+  1051. 9/4 Sankeerna Chapu - Piano ballad
+  1052. 9/4 Sankeerna Chapu - Bossa
+  1053. 9/4 Sankeerna Chapu - Charleston
+  1054. 9/4 Sankeerna Chapu - Tresillo
+  1055. 9/4 Sankeerna Chapu - Reggaeton
+  1056. 9/4 Sankeerna Chapu - Sync pop
+  1057. 9/4 Sankeerna Chapu - Sparkle
+  1058. 9/4 Sankeerna Chapu - Pedal
+  1059. 9/4 Sankeerna Chapu - Bass only
+  1060. 9/4 Sankeerna Chapu - Octave bass
+  1061. 9/4 Khanda Triputa - Pad groups
+  1062. 9/4 Khanda Triputa - Harmonium
+  1063. 9/4 Khanda Triputa - Block
+  1064. 9/4 Khanda Triputa - Oom-pah
+  1065. 9/4 Khanda Triputa - Pulse
+  1066. 9/4 Khanda Triputa - Pump
+  1067. 9/4 Khanda Triputa - Skank
+  1068. 9/4 Khanda Triputa - Arp up
+  1069. 9/4 Khanda Triputa - Arp down
+  1070. 9/4 Khanda Triputa - Arp up-down
+  1071. 9/4 Khanda Triputa - Arp 1-5-8
+  1072. 9/4 Khanda Triputa - Arp fast
+  1073. 9/4 Khanda Triputa - Arp fast up-down
+  1074. 9/4 Khanda Triputa - Arp triplet
+  1075. 9/4 Khanda Triputa - Alberti
+  1076. 9/4 Khanda Triputa - Alberti fast
+  1077. 9/4 Khanda Triputa - Rolling
+  1078. 9/4 Khanda Triputa - Strum
+  1079. 9/4 Khanda Triputa - Strum DDU
+  1080. 9/4 Khanda Triputa - Folk strum
+  1081. 9/4 Khanda Triputa - Veena
+  1082. 9/4 Khanda Triputa - Root-fifth
+  1083. 9/4 Khanda Triputa - Gospel
+  1084. 9/4 Khanda Triputa - Funk stabs
+  1085. 9/4 Khanda Triputa - Ballad arp
+  1086. 9/4 Khanda Triputa - Piano ballad
+  1087. 9/4 Khanda Triputa - Bossa
+  1088. 9/4 Khanda Triputa - Charleston
+  1089. 9/4 Khanda Triputa - Tresillo
+  1090. 9/4 Khanda Triputa - Reggaeton
+  1091. 9/4 Khanda Triputa - Sync pop
+  1092. 9/4 Khanda Triputa - Sparkle
+  1093. 9/4 Khanda Triputa - Pedal
+  1094. 9/4 Khanda Triputa - Bass only
+  1095. 9/4 Khanda Triputa - Octave bass
+  1096. 9/4 Matta - Pad groups
+  1097. 9/4 Matta - Harmonium
+  1098. 9/4 Matta - Block
+  1099. 9/4 Matta - Oom-pah
+  1100. 9/4 Matta - Pulse
+  1101. 9/4 Matta - Pump
+  1102. 9/4 Matta - Skank
+  1103. 9/4 Matta - Arp up
+  1104. 9/4 Matta - Arp down
+  1105. 9/4 Matta - Arp up-down
+  1106. 9/4 Matta - Arp 1-5-8
+  1107. 9/4 Matta - Arp fast
+  1108. 9/4 Matta - Arp fast up-down
+  1109. 9/4 Matta - Arp triplet
+  1110. 9/4 Matta - Alberti
+  1111. 9/4 Matta - Alberti fast
+  1112. 9/4 Matta - Rolling
+  1113. 9/4 Matta - Strum
+  1114. 9/4 Matta - Strum DDU
+  1115. 9/4 Matta - Folk strum
+  1116. 9/4 Matta - Veena
+  1117. 9/4 Matta - Root-fifth
+  1118. 9/4 Matta - Gospel
+  1119. 9/4 Matta - Funk stabs
+  1120. 9/4 Matta - Ballad arp
+  1121. 9/4 Matta - Piano ballad
+  1122. 9/4 Matta - Bossa
+  1123. 9/4 Matta - Charleston
+  1124. 9/4 Matta - Reggaeton
+  1125. 9/4 Matta - Sparkle
+  1126. 9/4 Matta - Pedal
+  1127. 9/4 Matta - Bass only
+  1128. 9/4 Matta - Octave bass
+  1129. 9/8 3+3+3 - Pad
+  1130. 9/8 3+3+3 - Pad groups
+  1131. 9/8 3+3+3 - Harmonium
+  1132. 9/8 3+3+3 - Block
+  1133. 9/8 3+3+3 - Oom-pah
+  1134. 9/8 3+3+3 - Pulse
+  1135. 9/8 3+3+3 - Pump
+  1136. 9/8 3+3+3 - Skank
+  1137. 9/8 3+3+3 - Arp up
+  1138. 9/8 3+3+3 - Arp down
+  1139. 9/8 3+3+3 - Arp up-down
+  1140. 9/8 3+3+3 - Arp 1-5-8
+  1141. 9/8 3+3+3 - Arp fast
+  1142. 9/8 3+3+3 - Arp fast up-down
+  1143. 9/8 3+3+3 - Arp triplet
+  1144. 9/8 3+3+3 - Alberti
+  1145. 9/8 3+3+3 - Alberti fast
+  1146. 9/8 3+3+3 - Rolling
+  1147. 9/8 3+3+3 - Strum
+  1148. 9/8 3+3+3 - Strum DDU
+  1149. 9/8 3+3+3 - Folk strum
+  1150. 9/8 3+3+3 - Tanpura
+  1151. 9/8 3+3+3 - Veena
+  1152. 9/8 3+3+3 - Root-fifth
+  1153. 9/8 3+3+3 - Gospel
+  1154. 9/8 3+3+3 - Funk stabs
+  1155. 9/8 3+3+3 - Ballad arp
+  1156. 9/8 3+3+3 - Piano ballad
+  1157. 9/8 3+3+3 - Bossa
+  1158. 9/8 3+3+3 - Charleston
+  1159. 9/8 3+3+3 - Reggaeton
+  1160. 9/8 3+3+3 - Sparkle
+  1161. 9/8 3+3+3 - Pedal
+  1162. 9/8 3+3+3 - Bass only
+  1163. 9/8 3+3+3 - Octave bass
+  1164. 9/8 Blue Rondo - Pad groups
+  1165. 9/8 Blue Rondo - Harmonium
+  1166. 9/8 Blue Rondo - Block
+  1167. 9/8 Blue Rondo - Oom-pah
+  1168. 9/8 Blue Rondo - Pulse
+  1169. 9/8 Blue Rondo - Pump
+  1170. 9/8 Blue Rondo - Skank
+  1171. 9/8 Blue Rondo - Arp up
+  1172. 9/8 Blue Rondo - Arp down
+  1173. 9/8 Blue Rondo - Arp up-down
+  1174. 9/8 Blue Rondo - Arp 1-5-8
+  1175. 9/8 Blue Rondo - Arp fast
+  1176. 9/8 Blue Rondo - Arp fast up-down
+  1177. 9/8 Blue Rondo - Arp triplet
+  1178. 9/8 Blue Rondo - Alberti
+  1179. 9/8 Blue Rondo - Alberti fast
+  1180. 9/8 Blue Rondo - Rolling
+  1181. 9/8 Blue Rondo - Strum
+  1182. 9/8 Blue Rondo - Strum DDU
+  1183. 9/8 Blue Rondo - Folk strum
+  1184. 9/8 Blue Rondo - Veena
+  1185. 9/8 Blue Rondo - Root-fifth
+  1186. 9/8 Blue Rondo - Gospel
+  1187. 9/8 Blue Rondo - Funk stabs
+  1188. 9/8 Blue Rondo - Ballad arp
+  1189. 9/8 Blue Rondo - Piano ballad
+  1190. 9/8 Blue Rondo - Bossa
+  1191. 9/8 Blue Rondo - Charleston
+  1192. 9/8 Blue Rondo - Tresillo
+  1193. 9/8 Blue Rondo - Reggaeton
+  1194. 9/8 Blue Rondo - Sparkle
+  1195. 9/8 Blue Rondo - Pedal
+  1196. 9/8 Blue Rondo - Bass only
+  1197. 9/8 Blue Rondo - Octave bass
+  1198. 10/4 Jhaptal - Pad
+  1199. 10/4 Jhaptal - Pad groups
+  1200. 10/4 Jhaptal - Harmonium
+  1201. 10/4 Jhaptal - Block
+  1202. 10/4 Jhaptal - Oom-pah
+  1203. 10/4 Jhaptal - Pulse
+  1204. 10/4 Jhaptal - Pump
+  1205. 10/4 Jhaptal - Skank
+  1206. 10/4 Jhaptal - Arp up
+  1207. 10/4 Jhaptal - Arp down
+  1208. 10/4 Jhaptal - Arp up-down
+  1209. 10/4 Jhaptal - Arp 1-5-8
+  1210. 10/4 Jhaptal - Arp fast
+  1211. 10/4 Jhaptal - Arp fast up-down
+  1212. 10/4 Jhaptal - Arp triplet
+  1213. 10/4 Jhaptal - Alberti
+  1214. 10/4 Jhaptal - Alberti fast
+  1215. 10/4 Jhaptal - Rolling
+  1216. 10/4 Jhaptal - Strum
+  1217. 10/4 Jhaptal - Strum DDU
+  1218. 10/4 Jhaptal - Folk strum
+  1219. 10/4 Jhaptal - Tanpura
+  1220. 10/4 Jhaptal - Veena
+  1221. 10/4 Jhaptal - Root-fifth
+  1222. 10/4 Jhaptal - Gospel
+  1223. 10/4 Jhaptal - Funk stabs
+  1224. 10/4 Jhaptal - Ballad arp
+  1225. 10/4 Jhaptal - Piano ballad
+  1226. 10/4 Jhaptal - Bossa
+  1227. 10/4 Jhaptal - Charleston
+  1228. 10/4 Jhaptal - Tresillo
+  1229. 10/4 Jhaptal - Reggaeton
+  1230. 10/4 Jhaptal - Sparkle
+  1231. 10/4 Jhaptal - Pedal
+  1232. 10/4 Jhaptal - Bass only
+  1233. 10/4 Jhaptal - Octave bass
+  1234. 10/4 5+5 - Pad groups
+  1235. 10/4 5+5 - Harmonium
+  1236. 10/4 5+5 - Block
+  1237. 10/4 5+5 - Oom-pah
+  1238. 10/4 5+5 - Pulse
+  1239. 10/4 5+5 - Pump
+  1240. 10/4 5+5 - Skank
+  1241. 10/4 5+5 - Arp up
+  1242. 10/4 5+5 - Arp down
+  1243. 10/4 5+5 - Arp up-down
+  1244. 10/4 5+5 - Arp 1-5-8
+  1245. 10/4 5+5 - Arp fast
+  1246. 10/4 5+5 - Arp fast up-down
+  1247. 10/4 5+5 - Arp triplet
+  1248. 10/4 5+5 - Alberti
+  1249. 10/4 5+5 - Alberti fast
+  1250. 10/4 5+5 - Rolling
+  1251. 10/4 5+5 - Strum
+  1252. 10/4 5+5 - Strum DDU
+  1253. 10/4 5+5 - Folk strum
+  1254. 10/4 5+5 - Veena
+  1255. 10/4 5+5 - Root-fifth
+  1256. 10/4 5+5 - Gospel
+  1257. 10/4 5+5 - Funk stabs
+  1258. 10/4 5+5 - Ballad arp
+  1259. 10/4 5+5 - Piano ballad
+  1260. 10/4 5+5 - Bossa
+  1261. 10/4 5+5 - Charleston
+  1262. 10/4 5+5 - Tresillo
+  1263. 10/4 5+5 - Reggaeton
+  1264. 10/4 5+5 - Sync pop
+  1265. 10/4 5+5 - Sparkle
+  1266. 10/4 5+5 - Pedal
+  1267. 10/4 5+5 - Bass only
+  1268. 10/4 5+5 - Octave bass
+  1269. 10/4 Sooltal - Pad groups
+  1270. 10/4 Sooltal - Harmonium
+  1271. 10/4 Sooltal - Oom-pah
+  1272. 10/4 Sooltal - Pulse
+  1273. 10/4 Sooltal - Pump
+  1274. 10/4 Sooltal - Skank
+  1275. 10/4 Sooltal - Arp up
+  1276. 10/4 Sooltal - Arp down
+  1277. 10/4 Sooltal - Arp 1-5-8
+  1278. 10/4 Sooltal - Arp fast
+  1279. 10/4 Sooltal - Arp fast up-down
+  1280. 10/4 Sooltal - Arp triplet
+  1281. 10/4 Sooltal - Alberti
+  1282. 10/4 Sooltal - Alberti fast
+  1283. 10/4 Sooltal - Rolling
+  1284. 10/4 Sooltal - Strum
+  1285. 10/4 Sooltal - Strum DDU
+  1286. 10/4 Sooltal - Folk strum
+  1287. 10/4 Sooltal - Veena
+  1288. 10/4 Sooltal - Root-fifth
+  1289. 10/4 Sooltal - Gospel
+  1290. 10/4 Sooltal - Funk stabs
+  1291. 10/4 Sooltal - Ballad arp
+  1292. 10/4 Sooltal - Piano ballad
+  1293. 10/4 Sooltal - Bossa
+  1294. 10/4 Sooltal - Charleston
+  1295. 10/4 Sooltal - Tresillo
+  1296. 10/4 Sooltal - Reggaeton
+  1297. 10/4 Sooltal - Sparkle
+  1298. 10/4 Sooltal - Pedal
+  1299. 10/4 Sooltal - Bass only
+  1300. 10/4 Sooltal - Octave bass
+  1301. 10/4 Chatusra Matya - Pad groups
+  1302. 10/4 Chatusra Matya - Harmonium
+  1303. 10/4 Chatusra Matya - Block
+  1304. 10/4 Chatusra Matya - Oom-pah
+  1305. 10/4 Chatusra Matya - Pulse
+  1306. 10/4 Chatusra Matya - Pump
+  1307. 10/4 Chatusra Matya - Skank
+  1308. 10/4 Chatusra Matya - Arp up
+  1309. 10/4 Chatusra Matya - Arp down
+  1310. 10/4 Chatusra Matya - Arp up-down
+  1311. 10/4 Chatusra Matya - Arp 1-5-8
+  1312. 10/4 Chatusra Matya - Arp fast
+  1313. 10/4 Chatusra Matya - Arp fast up-down
+  1314. 10/4 Chatusra Matya - Arp triplet
+  1315. 10/4 Chatusra Matya - Alberti
+  1316. 10/4 Chatusra Matya - Alberti fast
+  1317. 10/4 Chatusra Matya - Rolling
+  1318. 10/4 Chatusra Matya - Strum
+  1319. 10/4 Chatusra Matya - Strum DDU
+  1320. 10/4 Chatusra Matya - Folk strum
+  1321. 10/4 Chatusra Matya - Veena
+  1322. 10/4 Chatusra Matya - Root-fifth
+  1323. 10/4 Chatusra Matya - Gospel
+  1324. 10/4 Chatusra Matya - Funk stabs
+  1325. 10/4 Chatusra Matya - Ballad arp
+  1326. 10/4 Chatusra Matya - Piano ballad
+  1327. 10/4 Chatusra Matya - Bossa
+  1328. 10/4 Chatusra Matya - Charleston
+  1329. 10/4 Chatusra Matya - Tresillo
+  1330. 10/4 Chatusra Matya - Reggaeton
+  1331. 10/4 Chatusra Matya - Sync pop
+  1332. 10/4 Chatusra Matya - Sparkle
+  1333. 10/4 Chatusra Matya - Pedal
+  1334. 10/4 Chatusra Matya - Bass only
+  1335. 10/4 Chatusra Matya - Octave bass
+  1336. 10/8 3+2+3+2 - Pad
+  1337. 10/8 3+2+3+2 - Pad groups
+  1338. 10/8 3+2+3+2 - Harmonium
+  1339. 10/8 3+2+3+2 - Block
+  1340. 10/8 3+2+3+2 - Oom-pah
+  1341. 10/8 3+2+3+2 - Pulse
+  1342. 10/8 3+2+3+2 - Pump
+  1343. 10/8 3+2+3+2 - Skank
+  1344. 10/8 3+2+3+2 - Arp up
+  1345. 10/8 3+2+3+2 - Arp down
+  1346. 10/8 3+2+3+2 - Arp up-down
+  1347. 10/8 3+2+3+2 - Arp 1-5-8
+  1348. 10/8 3+2+3+2 - Arp fast
+  1349. 10/8 3+2+3+2 - Arp fast up-down
+  1350. 10/8 3+2+3+2 - Arp triplet
+  1351. 10/8 3+2+3+2 - Alberti
+  1352. 10/8 3+2+3+2 - Alberti fast
+  1353. 10/8 3+2+3+2 - Rolling
+  1354. 10/8 3+2+3+2 - Strum
+  1355. 10/8 3+2+3+2 - Strum DDU
+  1356. 10/8 3+2+3+2 - Folk strum
+  1357. 10/8 3+2+3+2 - Tanpura
+  1358. 10/8 3+2+3+2 - Veena
+  1359. 10/8 3+2+3+2 - Root-fifth
+  1360. 10/8 3+2+3+2 - Gospel
+  1361. 10/8 3+2+3+2 - Funk stabs
+  1362. 10/8 3+2+3+2 - Ballad arp
+  1363. 10/8 3+2+3+2 - Piano ballad
+  1364. 10/8 3+2+3+2 - Bossa
+  1365. 10/8 3+2+3+2 - Charleston
+  1366. 10/8 3+2+3+2 - Tresillo
+  1367. 10/8 3+2+3+2 - Reggaeton
+  1368. 10/8 3+2+3+2 - Sparkle
+  1369. 10/8 3+2+3+2 - Pedal
+  1370. 10/8 3+2+3+2 - Bass only
+  1371. 10/8 3+2+3+2 - Octave bass
+  1372. 11/4 Misra Triputa - Pad
+  1373. 11/4 Misra Triputa - Pad groups
+  1374. 11/4 Misra Triputa - Harmonium
+  1375. 11/4 Misra Triputa - Block
+  1376. 11/4 Misra Triputa - Oom-pah
+  1377. 11/4 Misra Triputa - Pulse
+  1378. 11/4 Misra Triputa - Pump
+  1379. 11/4 Misra Triputa - Skank
+  1380. 11/4 Misra Triputa - Arp up
+  1381. 11/4 Misra Triputa - Arp down
+  1382. 11/4 Misra Triputa - Arp up-down
+  1383. 11/4 Misra Triputa - Arp 1-5-8
+  1384. 11/4 Misra Triputa - Arp fast
+  1385. 11/4 Misra Triputa - Arp fast up-down
+  1386. 11/4 Misra Triputa - Arp triplet
+  1387. 11/4 Misra Triputa - Alberti
+  1388. 11/4 Misra Triputa - Alberti fast
+  1389. 11/4 Misra Triputa - Rolling
+  1390. 11/4 Misra Triputa - Strum
+  1391. 11/4 Misra Triputa - Strum DDU
+  1392. 11/4 Misra Triputa - Folk strum
+  1393. 11/4 Misra Triputa - Tanpura
+  1394. 11/4 Misra Triputa - Veena
+  1395. 11/4 Misra Triputa - Root-fifth
+  1396. 11/4 Misra Triputa - Gospel
+  1397. 11/4 Misra Triputa - Funk stabs
+  1398. 11/4 Misra Triputa - Ballad arp
+  1399. 11/4 Misra Triputa - Piano ballad
+  1400. 11/4 Misra Triputa - Bossa
+  1401. 11/4 Misra Triputa - Charleston
+  1402. 11/4 Misra Triputa - Tresillo
+  1403. 11/4 Misra Triputa - Reggaeton
+  1404. 11/4 Misra Triputa - Sync pop
+  1405. 11/4 Misra Triputa - Sparkle
+  1406. 11/4 Misra Triputa - Pedal
+  1407. 11/4 Misra Triputa - Bass only
+  1408. 11/4 Misra Triputa - Octave bass
+  1409. 11/4 4+4+3 - Pad groups
+  1410. 11/4 4+4+3 - Harmonium
+  1411. 11/4 4+4+3 - Block
+  1412. 11/4 4+4+3 - Oom-pah
+  1413. 11/4 4+4+3 - Pulse
+  1414. 11/4 4+4+3 - Pump
+  1415. 11/4 4+4+3 - Skank
+  1416. 11/4 4+4+3 - Arp up
+  1417. 11/4 4+4+3 - Arp down
+  1418. 11/4 4+4+3 - Arp up-down
+  1419. 11/4 4+4+3 - Arp 1-5-8
+  1420. 11/4 4+4+3 - Arp fast
+  1421. 11/4 4+4+3 - Arp fast up-down
+  1422. 11/4 4+4+3 - Arp triplet
+  1423. 11/4 4+4+3 - Alberti
+  1424. 11/4 4+4+3 - Alberti fast
+  1425. 11/4 4+4+3 - Rolling
+  1426. 11/4 4+4+3 - Strum
+  1427. 11/4 4+4+3 - Strum DDU
+  1428. 11/4 4+4+3 - Folk strum
+  1429. 11/4 4+4+3 - Veena
+  1430. 11/4 4+4+3 - Root-fifth
+  1431. 11/4 4+4+3 - Gospel
+  1432. 11/4 4+4+3 - Funk stabs
+  1433. 11/4 4+4+3 - Ballad arp
+  1434. 11/4 4+4+3 - Piano ballad
+  1435. 11/4 4+4+3 - Bossa
+  1436. 11/4 4+4+3 - Charleston
+  1437. 11/4 4+4+3 - Tresillo
+  1438. 11/4 4+4+3 - Reggaeton
+  1439. 11/4 4+4+3 - Sync pop
+  1440. 11/4 4+4+3 - Sparkle
+  1441. 11/4 4+4+3 - Pedal
+  1442. 11/4 4+4+3 - Bass only
+  1443. 11/4 4+4+3 - Octave bass
+  1444. 11/8 Kopanitsa - Pad
+  1445. 11/8 Kopanitsa - Pad groups
+  1446. 11/8 Kopanitsa - Harmonium
+  1447. 11/8 Kopanitsa - Block
+  1448. 11/8 Kopanitsa - Oom-pah
+  1449. 11/8 Kopanitsa - Pulse
+  1450. 11/8 Kopanitsa - Pump
+  1451. 11/8 Kopanitsa - Skank
+  1452. 11/8 Kopanitsa - Arp up
+  1453. 11/8 Kopanitsa - Arp down
+  1454. 11/8 Kopanitsa - Arp up-down
+  1455. 11/8 Kopanitsa - Arp 1-5-8
+  1456. 11/8 Kopanitsa - Arp fast
+  1457. 11/8 Kopanitsa - Arp fast up-down
+  1458. 11/8 Kopanitsa - Arp triplet
+  1459. 11/8 Kopanitsa - Alberti
+  1460. 11/8 Kopanitsa - Alberti fast
+  1461. 11/8 Kopanitsa - Rolling
+  1462. 11/8 Kopanitsa - Strum
+  1463. 11/8 Kopanitsa - Strum DDU
+  1464. 11/8 Kopanitsa - Folk strum
+  1465. 11/8 Kopanitsa - Tanpura
+  1466. 11/8 Kopanitsa - Veena
+  1467. 11/8 Kopanitsa - Root-fifth
+  1468. 11/8 Kopanitsa - Gospel
+  1469. 11/8 Kopanitsa - Funk stabs
+  1470. 11/8 Kopanitsa - Ballad arp
+  1471. 11/8 Kopanitsa - Piano ballad
+  1472. 11/8 Kopanitsa - Bossa
+  1473. 11/8 Kopanitsa - Charleston
+  1474. 11/8 Kopanitsa - Tresillo
+  1475. 11/8 Kopanitsa - Reggaeton
+  1476. 11/8 Kopanitsa - Sparkle
+  1477. 11/8 Kopanitsa - Pedal
+  1478. 11/8 Kopanitsa - Bass only
+  1479. 11/8 Kopanitsa - Octave bass
+  1480. 11/8 3+3+3+2 - Pad groups
+  1481. 11/8 3+3+3+2 - Harmonium
+  1482. 11/8 3+3+3+2 - Block
+  1483. 11/8 3+3+3+2 - Oom-pah
+  1484. 11/8 3+3+3+2 - Pulse
+  1485. 11/8 3+3+3+2 - Pump
+  1486. 11/8 3+3+3+2 - Skank
+  1487. 11/8 3+3+3+2 - Arp up
+  1488. 11/8 3+3+3+2 - Arp down
+  1489. 11/8 3+3+3+2 - Arp up-down
+  1490. 11/8 3+3+3+2 - Arp 1-5-8
+  1491. 11/8 3+3+3+2 - Arp fast
+  1492. 11/8 3+3+3+2 - Arp fast up-down
+  1493. 11/8 3+3+3+2 - Arp triplet
+  1494. 11/8 3+3+3+2 - Alberti
+  1495. 11/8 3+3+3+2 - Alberti fast
+  1496. 11/8 3+3+3+2 - Rolling
+  1497. 11/8 3+3+3+2 - Strum
+  1498. 11/8 3+3+3+2 - Strum DDU
+  1499. 11/8 3+3+3+2 - Folk strum
+  1500. 11/8 3+3+3+2 - Veena
+  1501. 11/8 3+3+3+2 - Root-fifth
+  1502. 11/8 3+3+3+2 - Gospel
+  1503. 11/8 3+3+3+2 - Funk stabs
+  1504. 11/8 3+3+3+2 - Ballad arp
+  1505. 11/8 3+3+3+2 - Piano ballad
+  1506. 11/8 3+3+3+2 - Bossa
+  1507. 11/8 3+3+3+2 - Charleston
+  1508. 11/8 3+3+3+2 - Tresillo
+  1509. 11/8 3+3+3+2 - Reggaeton
+  1510. 11/8 3+3+3+2 - Sparkle
+  1511. 11/8 3+3+3+2 - Pedal
+  1512. 11/8 3+3+3+2 - Bass only
+  1513. 11/8 3+3+3+2 - Octave bass
+  1514. 12/4 Ektaal / Chautal - Pad
+  1515. 12/4 Ektaal / Chautal - Pad groups
+  1516. 12/4 Ektaal / Chautal - Harmonium
+  1517. 12/4 Ektaal / Chautal - Oom-pah
+  1518. 12/4 Ektaal / Chautal - Pulse
+  1519. 12/4 Ektaal / Chautal - Pump
+  1520. 12/4 Ektaal / Chautal - Skank
+  1521. 12/4 Ektaal / Chautal - Arp up
+  1522. 12/4 Ektaal / Chautal - Arp down
+  1523. 12/4 Ektaal / Chautal - Arp 1-5-8
+  1524. 12/4 Ektaal / Chautal - Arp fast
+  1525. 12/4 Ektaal / Chautal - Arp fast up-down
+  1526. 12/4 Ektaal / Chautal - Arp triplet
+  1527. 12/4 Ektaal / Chautal - Alberti
+  1528. 12/4 Ektaal / Chautal - Alberti fast
+  1529. 12/4 Ektaal / Chautal - Rolling
+  1530. 12/4 Ektaal / Chautal - Strum
+  1531. 12/4 Ektaal / Chautal - Strum DDU
+  1532. 12/4 Ektaal / Chautal - Folk strum
+  1533. 12/4 Ektaal / Chautal - Tanpura
+  1534. 12/4 Ektaal / Chautal - Veena
+  1535. 12/4 Ektaal / Chautal - Root-fifth
+  1536. 12/4 Ektaal / Chautal - Gospel
+  1537. 12/4 Ektaal / Chautal - Funk stabs
+  1538. 12/4 Ektaal / Chautal - Ballad arp
+  1539. 12/4 Ektaal / Chautal - Piano ballad
+  1540. 12/4 Ektaal / Chautal - Bossa
+  1541. 12/4 Ektaal / Chautal - Charleston
+  1542. 12/4 Ektaal / Chautal - Tresillo
+  1543. 12/4 Ektaal / Chautal - Reggaeton
+  1544. 12/4 Ektaal / Chautal - Sparkle
+  1545. 12/4 Ektaal / Chautal - Pedal
+  1546. 12/4 Ektaal / Chautal - Bass only
+  1547. 12/4 Ektaal / Chautal - Octave bass
+  1548. 12/4 4+4+4 - Pad groups
+  1549. 12/4 4+4+4 - Harmonium
+  1550. 12/4 4+4+4 - Block
+  1551. 12/4 4+4+4 - Oom-pah
+  1552. 12/4 4+4+4 - Pulse
+  1553. 12/4 4+4+4 - Pump
+  1554. 12/4 4+4+4 - Skank
+  1555. 12/4 4+4+4 - Arp up
+  1556. 12/4 4+4+4 - Arp down
+  1557. 12/4 4+4+4 - Arp up-down
+  1558. 12/4 4+4+4 - Arp 1-5-8
+  1559. 12/4 4+4+4 - Arp fast
+  1560. 12/4 4+4+4 - Arp fast up-down
+  1561. 12/4 4+4+4 - Arp triplet
+  1562. 12/4 4+4+4 - Alberti
+  1563. 12/4 4+4+4 - Alberti fast
+  1564. 12/4 4+4+4 - Rolling
+  1565. 12/4 4+4+4 - Strum
+  1566. 12/4 4+4+4 - Strum DDU
+  1567. 12/4 4+4+4 - Folk strum
+  1568. 12/4 4+4+4 - Veena
+  1569. 12/4 4+4+4 - Root-fifth
+  1570. 12/4 4+4+4 - Gospel
+  1571. 12/4 4+4+4 - Funk stabs
+  1572. 12/4 4+4+4 - Ballad arp
+  1573. 12/4 4+4+4 - Piano ballad
+  1574. 12/4 4+4+4 - Bossa
+  1575. 12/4 4+4+4 - Charleston
+  1576. 12/4 4+4+4 - Tresillo
+  1577. 12/4 4+4+4 - Reggaeton
+  1578. 12/4 4+4+4 - Sync pop
+  1579. 12/4 4+4+4 - Sparkle
+  1580. 12/4 4+4+4 - Pedal
+  1581. 12/4 4+4+4 - Bass only
+  1582. 12/4 4+4+4 - Octave bass
+  1583. 12/4 6+6 - Pad groups
+  1584. 12/4 6+6 - Harmonium
+  1585. 12/4 6+6 - Block
+  1586. 12/4 6+6 - Oom-pah
+  1587. 12/4 6+6 - Pulse
+  1588. 12/4 6+6 - Pump
+  1589. 12/4 6+6 - Skank
+  1590. 12/4 6+6 - Arp up
+  1591. 12/4 6+6 - Arp down
+  1592. 12/4 6+6 - Arp up-down
+  1593. 12/4 6+6 - Arp 1-5-8
+  1594. 12/4 6+6 - Arp fast
+  1595. 12/4 6+6 - Arp fast up-down
+  1596. 12/4 6+6 - Arp triplet
+  1597. 12/4 6+6 - Alberti
+  1598. 12/4 6+6 - Alberti fast
+  1599. 12/4 6+6 - Rolling
+  1600. 12/4 6+6 - Strum
+  1601. 12/4 6+6 - Strum DDU
+  1602. 12/4 6+6 - Folk strum
+  1603. 12/4 6+6 - Veena
+  1604. 12/4 6+6 - Root-fifth
+  1605. 12/4 6+6 - Gospel
+  1606. 12/4 6+6 - Funk stabs
+  1607. 12/4 6+6 - Ballad arp
+  1608. 12/4 6+6 - Piano ballad
+  1609. 12/4 6+6 - Bossa
+  1610. 12/4 6+6 - Charleston
+  1611. 12/4 6+6 - Tresillo
+  1612. 12/4 6+6 - Reggaeton
+  1613. 12/4 6+6 - Sync pop
+  1614. 12/4 6+6 - Sparkle
+  1615. 12/4 6+6 - Pedal
+  1616. 12/4 6+6 - Bass only
+  1617. 12/4 6+6 - Octave bass
+  1618. 12/4 Chatusra Ata - Pad groups
+  1619. 12/4 Chatusra Ata - Harmonium
+  1620. 12/4 Chatusra Ata - Block
+  1621. 12/4 Chatusra Ata - Oom-pah
+  1622. 12/4 Chatusra Ata - Pulse
+  1623. 12/4 Chatusra Ata - Pump
+  1624. 12/4 Chatusra Ata - Skank
+  1625. 12/4 Chatusra Ata - Arp up
+  1626. 12/4 Chatusra Ata - Arp down
+  1627. 12/4 Chatusra Ata - Arp up-down
+  1628. 12/4 Chatusra Ata - Arp 1-5-8
+  1629. 12/4 Chatusra Ata - Arp fast
+  1630. 12/4 Chatusra Ata - Arp fast up-down
+  1631. 12/4 Chatusra Ata - Arp triplet
+  1632. 12/4 Chatusra Ata - Alberti
+  1633. 12/4 Chatusra Ata - Alberti fast
+  1634. 12/4 Chatusra Ata - Rolling
+  1635. 12/4 Chatusra Ata - Strum
+  1636. 12/4 Chatusra Ata - Strum DDU
+  1637. 12/4 Chatusra Ata - Folk strum
+  1638. 12/4 Chatusra Ata - Veena
+  1639. 12/4 Chatusra Ata - Root-fifth
+  1640. 12/4 Chatusra Ata - Gospel
+  1641. 12/4 Chatusra Ata - Funk stabs
+  1642. 12/4 Chatusra Ata - Ballad arp
+  1643. 12/4 Chatusra Ata - Piano ballad
+  1644. 12/4 Chatusra Ata - Bossa
+  1645. 12/4 Chatusra Ata - Charleston
+  1646. 12/4 Chatusra Ata - Tresillo
+  1647. 12/4 Chatusra Ata - Reggaeton
+  1648. 12/4 Chatusra Ata - Sync pop
+  1649. 12/4 Chatusra Ata - Sparkle
+  1650. 12/4 Chatusra Ata - Pedal
+  1651. 12/4 Chatusra Ata - Bass only
+  1652. 12/4 Chatusra Ata - Octave bass
+  1653. 12/8 3+3+3+3 - Pad
+  1654. 12/8 3+3+3+3 - Pad groups
+  1655. 12/8 3+3+3+3 - Harmonium
+  1656. 12/8 3+3+3+3 - Block
+  1657. 12/8 3+3+3+3 - Oom-pah
+  1658. 12/8 3+3+3+3 - Pulse
+  1659. 12/8 3+3+3+3 - Pump
+  1660. 12/8 3+3+3+3 - Skank
+  1661. 12/8 3+3+3+3 - Arp up
+  1662. 12/8 3+3+3+3 - Arp down
+  1663. 12/8 3+3+3+3 - Arp up-down
+  1664. 12/8 3+3+3+3 - Arp 1-5-8
+  1665. 12/8 3+3+3+3 - Arp fast
+  1666. 12/8 3+3+3+3 - Arp fast up-down
+  1667. 12/8 3+3+3+3 - Arp triplet
+  1668. 12/8 3+3+3+3 - Alberti
+  1669. 12/8 3+3+3+3 - Alberti fast
+  1670. 12/8 3+3+3+3 - Rolling
+  1671. 12/8 3+3+3+3 - Strum
+  1672. 12/8 3+3+3+3 - Strum DDU
+  1673. 12/8 3+3+3+3 - Folk strum
+  1674. 12/8 3+3+3+3 - Tanpura
+  1675. 12/8 3+3+3+3 - Veena
+  1676. 12/8 3+3+3+3 - Root-fifth
+  1677. 12/8 3+3+3+3 - Gospel
+  1678. 12/8 3+3+3+3 - Funk stabs
+  1679. 12/8 3+3+3+3 - Ballad arp
+  1680. 12/8 3+3+3+3 - Piano ballad
+  1681. 12/8 3+3+3+3 - Bossa
+  1682. 12/8 3+3+3+3 - Charleston
+  1683. 12/8 3+3+3+3 - Reggaeton
+  1684. 12/8 3+3+3+3 - Sparkle
+  1685. 12/8 3+3+3+3 - Pedal
+  1686. 12/8 3+3+3+3 - Bass only
+  1687. 12/8 3+3+3+3 - Octave bass
+  1688. 13/4 Sankeerna Triputa - Pad
+  1689. 13/4 Sankeerna Triputa - Pad groups
+  1690. 13/4 Sankeerna Triputa - Harmonium
+  1691. 13/4 Sankeerna Triputa - Block
+  1692. 13/4 Sankeerna Triputa - Oom-pah
+  1693. 13/4 Sankeerna Triputa - Pulse
+  1694. 13/4 Sankeerna Triputa - Pump
+  1695. 13/4 Sankeerna Triputa - Skank
+  1696. 13/4 Sankeerna Triputa - Arp up
+  1697. 13/4 Sankeerna Triputa - Arp down
+  1698. 13/4 Sankeerna Triputa - Arp up-down
+  1699. 13/4 Sankeerna Triputa - Arp 1-5-8
+  1700. 13/4 Sankeerna Triputa - Arp fast
+  1701. 13/4 Sankeerna Triputa - Arp fast up-down
+  1702. 13/4 Sankeerna Triputa - Arp triplet
+  1703. 13/4 Sankeerna Triputa - Alberti
+  1704. 13/4 Sankeerna Triputa - Alberti fast
+  1705. 13/4 Sankeerna Triputa - Rolling
+  1706. 13/4 Sankeerna Triputa - Strum
+  1707. 13/4 Sankeerna Triputa - Strum DDU
+  1708. 13/4 Sankeerna Triputa - Folk strum
+  1709. 13/4 Sankeerna Triputa - Tanpura
+  1710. 13/4 Sankeerna Triputa - Veena
+  1711. 13/4 Sankeerna Triputa - Root-fifth
+  1712. 13/4 Sankeerna Triputa - Gospel
+  1713. 13/4 Sankeerna Triputa - Funk stabs
+  1714. 13/4 Sankeerna Triputa - Ballad arp
+  1715. 13/4 Sankeerna Triputa - Piano ballad
+  1716. 13/4 Sankeerna Triputa - Bossa
+  1717. 13/4 Sankeerna Triputa - Charleston
+  1718. 13/4 Sankeerna Triputa - Tresillo
+  1719. 13/4 Sankeerna Triputa - Reggaeton
+  1720. 13/4 Sankeerna Triputa - Sync pop
+  1721. 13/4 Sankeerna Triputa - Sparkle
+  1722. 13/4 Sankeerna Triputa - Pedal
+  1723. 13/4 Sankeerna Triputa - Bass only
+  1724. 13/4 Sankeerna Triputa - Octave bass
+  1725. 13/4 4+4+5 - Pad groups
+  1726. 13/4 4+4+5 - Harmonium
+  1727. 13/4 4+4+5 - Block
+  1728. 13/4 4+4+5 - Oom-pah
+  1729. 13/4 4+4+5 - Pulse
+  1730. 13/4 4+4+5 - Pump
+  1731. 13/4 4+4+5 - Skank
+  1732. 13/4 4+4+5 - Arp up
+  1733. 13/4 4+4+5 - Arp down
+  1734. 13/4 4+4+5 - Arp up-down
+  1735. 13/4 4+4+5 - Arp 1-5-8
+  1736. 13/4 4+4+5 - Arp fast
+  1737. 13/4 4+4+5 - Arp fast up-down
+  1738. 13/4 4+4+5 - Arp triplet
+  1739. 13/4 4+4+5 - Alberti
+  1740. 13/4 4+4+5 - Alberti fast
+  1741. 13/4 4+4+5 - Rolling
+  1742. 13/4 4+4+5 - Strum
+  1743. 13/4 4+4+5 - Strum DDU
+  1744. 13/4 4+4+5 - Folk strum
+  1745. 13/4 4+4+5 - Veena
+  1746. 13/4 4+4+5 - Root-fifth
+  1747. 13/4 4+4+5 - Gospel
+  1748. 13/4 4+4+5 - Funk stabs
+  1749. 13/4 4+4+5 - Ballad arp
+  1750. 13/4 4+4+5 - Piano ballad
+  1751. 13/4 4+4+5 - Bossa
+  1752. 13/4 4+4+5 - Charleston
+  1753. 13/4 4+4+5 - Tresillo
+  1754. 13/4 4+4+5 - Reggaeton
+  1755. 13/4 4+4+5 - Sync pop
+  1756. 13/4 4+4+5 - Sparkle
+  1757. 13/4 4+4+5 - Pedal
+  1758. 13/4 4+4+5 - Bass only
+  1759. 13/4 4+4+5 - Octave bass
+  1760. 13/8 3+3+3+2+2 - Pad
+  1761. 13/8 3+3+3+2+2 - Pad groups
+  1762. 13/8 3+3+3+2+2 - Harmonium
+  1763. 13/8 3+3+3+2+2 - Block
+  1764. 13/8 3+3+3+2+2 - Oom-pah
+  1765. 13/8 3+3+3+2+2 - Pulse
+  1766. 13/8 3+3+3+2+2 - Pump
+  1767. 13/8 3+3+3+2+2 - Skank
+  1768. 13/8 3+3+3+2+2 - Arp up
+  1769. 13/8 3+3+3+2+2 - Arp down
+  1770. 13/8 3+3+3+2+2 - Arp up-down
+  1771. 13/8 3+3+3+2+2 - Arp 1-5-8
+  1772. 13/8 3+3+3+2+2 - Arp fast
+  1773. 13/8 3+3+3+2+2 - Arp fast up-down
+  1774. 13/8 3+3+3+2+2 - Arp triplet
+  1775. 13/8 3+3+3+2+2 - Alberti
+  1776. 13/8 3+3+3+2+2 - Alberti fast
+  1777. 13/8 3+3+3+2+2 - Rolling
+  1778. 13/8 3+3+3+2+2 - Strum
+  1779. 13/8 3+3+3+2+2 - Strum DDU
+  1780. 13/8 3+3+3+2+2 - Folk strum
+  1781. 13/8 3+3+3+2+2 - Tanpura
+  1782. 13/8 3+3+3+2+2 - Veena
+  1783. 13/8 3+3+3+2+2 - Root-fifth
+  1784. 13/8 3+3+3+2+2 - Gospel
+  1785. 13/8 3+3+3+2+2 - Funk stabs
+  1786. 13/8 3+3+3+2+2 - Ballad arp
+  1787. 13/8 3+3+3+2+2 - Piano ballad
+  1788. 13/8 3+3+3+2+2 - Bossa
+  1789. 13/8 3+3+3+2+2 - Charleston
+  1790. 13/8 3+3+3+2+2 - Tresillo
+  1791. 13/8 3+3+3+2+2 - Reggaeton
+  1792. 13/8 3+3+3+2+2 - Sparkle
+  1793. 13/8 3+3+3+2+2 - Pedal
+  1794. 13/8 3+3+3+2+2 - Bass only
+  1795. 13/8 3+3+3+2+2 - Octave bass
+  1796. 14/4 Deepchandi - Pad
+  1797. 14/4 Deepchandi - Pad groups
+  1798. 14/4 Deepchandi - Harmonium
+  1799. 14/4 Deepchandi - Block
+  1800. 14/4 Deepchandi - Oom-pah
+  1801. 14/4 Deepchandi - Pulse
+  1802. 14/4 Deepchandi - Pump
+  1803. 14/4 Deepchandi - Skank
+  1804. 14/4 Deepchandi - Arp up
+  1805. 14/4 Deepchandi - Arp down
+  1806. 14/4 Deepchandi - Arp up-down
+  1807. 14/4 Deepchandi - Arp 1-5-8
+  1808. 14/4 Deepchandi - Arp fast
+  1809. 14/4 Deepchandi - Arp fast up-down
+  1810. 14/4 Deepchandi - Arp triplet
+  1811. 14/4 Deepchandi - Alberti
+  1812. 14/4 Deepchandi - Alberti fast
+  1813. 14/4 Deepchandi - Rolling
+  1814. 14/4 Deepchandi - Strum
+  1815. 14/4 Deepchandi - Strum DDU
+  1816. 14/4 Deepchandi - Folk strum
+  1817. 14/4 Deepchandi - Tanpura
+  1818. 14/4 Deepchandi - Veena
+  1819. 14/4 Deepchandi - Root-fifth
+  1820. 14/4 Deepchandi - Gospel
+  1821. 14/4 Deepchandi - Funk stabs
+  1822. 14/4 Deepchandi - Ballad arp
+  1823. 14/4 Deepchandi - Piano ballad
+  1824. 14/4 Deepchandi - Bossa
+  1825. 14/4 Deepchandi - Charleston
+  1826. 14/4 Deepchandi - Tresillo
+  1827. 14/4 Deepchandi - Reggaeton
+  1828. 14/4 Deepchandi - Sync pop
+  1829. 14/4 Deepchandi - Sparkle
+  1830. 14/4 Deepchandi - Pedal
+  1831. 14/4 Deepchandi - Bass only
+  1832. 14/4 Deepchandi - Octave bass
+  1833. 14/4 Dhamar - Pad groups
+  1834. 14/4 Dhamar - Harmonium
+  1835. 14/4 Dhamar - Block
+  1836. 14/4 Dhamar - Oom-pah
+  1837. 14/4 Dhamar - Pulse
+  1838. 14/4 Dhamar - Pump
+  1839. 14/4 Dhamar - Skank
+  1840. 14/4 Dhamar - Arp up
+  1841. 14/4 Dhamar - Arp down
+  1842. 14/4 Dhamar - Arp up-down
+  1843. 14/4 Dhamar - Arp 1-5-8
+  1844. 14/4 Dhamar - Arp fast
+  1845. 14/4 Dhamar - Arp fast up-down
+  1846. 14/4 Dhamar - Arp triplet
+  1847. 14/4 Dhamar - Alberti
+  1848. 14/4 Dhamar - Alberti fast
+  1849. 14/4 Dhamar - Rolling
+  1850. 14/4 Dhamar - Strum
+  1851. 14/4 Dhamar - Strum DDU
+  1852. 14/4 Dhamar - Folk strum
+  1853. 14/4 Dhamar - Veena
+  1854. 14/4 Dhamar - Root-fifth
+  1855. 14/4 Dhamar - Gospel
+  1856. 14/4 Dhamar - Funk stabs
+  1857. 14/4 Dhamar - Ballad arp
+  1858. 14/4 Dhamar - Piano ballad
+  1859. 14/4 Dhamar - Bossa
+  1860. 14/4 Dhamar - Charleston
+  1861. 14/4 Dhamar - Tresillo
+  1862. 14/4 Dhamar - Sync pop
+  1863. 14/4 Dhamar - Sparkle
+  1864. 14/4 Dhamar - Pedal
+  1865. 14/4 Dhamar - Bass only
+  1866. 14/4 Dhamar - Octave bass
+  1867. 14/4 Ada Chautal - Pad groups
+  1868. 14/4 Ada Chautal - Harmonium
+  1869. 14/4 Ada Chautal - Block
+  1870. 14/4 Ada Chautal - Oom-pah
+  1871. 14/4 Ada Chautal - Pulse
+  1872. 14/4 Ada Chautal - Pump
+  1873. 14/4 Ada Chautal - Skank
+  1874. 14/4 Ada Chautal - Arp up
+  1875. 14/4 Ada Chautal - Arp down
+  1876. 14/4 Ada Chautal - Arp up-down
+  1877. 14/4 Ada Chautal - Arp 1-5-8
+  1878. 14/4 Ada Chautal - Arp fast
+  1879. 14/4 Ada Chautal - Arp fast up-down
+  1880. 14/4 Ada Chautal - Arp triplet
+  1881. 14/4 Ada Chautal - Alberti
+  1882. 14/4 Ada Chautal - Alberti fast
+  1883. 14/4 Ada Chautal - Rolling
+  1884. 14/4 Ada Chautal - Strum
+  1885. 14/4 Ada Chautal - Strum DDU
+  1886. 14/4 Ada Chautal - Folk strum
+  1887. 14/4 Ada Chautal - Veena
+  1888. 14/4 Ada Chautal - Root-fifth
+  1889. 14/4 Ada Chautal - Gospel
+  1890. 14/4 Ada Chautal - Funk stabs
+  1891. 14/4 Ada Chautal - Ballad arp
+  1892. 14/4 Ada Chautal - Piano ballad
+  1893. 14/4 Ada Chautal - Bossa
+  1894. 14/4 Ada Chautal - Charleston
+  1895. 14/4 Ada Chautal - Tresillo
+  1896. 14/4 Ada Chautal - Reggaeton
+  1897. 14/4 Ada Chautal - Sync pop
+  1898. 14/4 Ada Chautal - Sparkle
+  1899. 14/4 Ada Chautal - Pedal
+  1900. 14/4 Ada Chautal - Bass only
+  1901. 14/4 Ada Chautal - Octave bass
+  1902. 14/4 Chatusra Dhruva - Pad groups
+  1903. 14/4 Chatusra Dhruva - Harmonium
+  1904. 14/4 Chatusra Dhruva - Block
+  1905. 14/4 Chatusra Dhruva - Oom-pah
+  1906. 14/4 Chatusra Dhruva - Pulse
+  1907. 14/4 Chatusra Dhruva - Pump
+  1908. 14/4 Chatusra Dhruva - Skank
+  1909. 14/4 Chatusra Dhruva - Arp up
+  1910. 14/4 Chatusra Dhruva - Arp down
+  1911. 14/4 Chatusra Dhruva - Arp up-down
+  1912. 14/4 Chatusra Dhruva - Arp 1-5-8
+  1913. 14/4 Chatusra Dhruva - Arp fast
+  1914. 14/4 Chatusra Dhruva - Arp fast up-down
+  1915. 14/4 Chatusra Dhruva - Arp triplet
+  1916. 14/4 Chatusra Dhruva - Alberti
+  1917. 14/4 Chatusra Dhruva - Alberti fast
+  1918. 14/4 Chatusra Dhruva - Rolling
+  1919. 14/4 Chatusra Dhruva - Strum
+  1920. 14/4 Chatusra Dhruva - Strum DDU
+  1921. 14/4 Chatusra Dhruva - Folk strum
+  1922. 14/4 Chatusra Dhruva - Veena
+  1923. 14/4 Chatusra Dhruva - Root-fifth
+  1924. 14/4 Chatusra Dhruva - Gospel
+  1925. 14/4 Chatusra Dhruva - Funk stabs
+  1926. 14/4 Chatusra Dhruva - Ballad arp
+  1927. 14/4 Chatusra Dhruva - Piano ballad
+  1928. 14/4 Chatusra Dhruva - Bossa
+  1929. 14/4 Chatusra Dhruva - Charleston
+  1930. 14/4 Chatusra Dhruva - Tresillo
+  1931. 14/4 Chatusra Dhruva - Reggaeton
+  1932. 14/4 Chatusra Dhruva - Sync pop
+  1933. 14/4 Chatusra Dhruva - Sparkle
+  1934. 14/4 Chatusra Dhruva - Pedal
+  1935. 14/4 Chatusra Dhruva - Bass only
+  1936. 14/4 Chatusra Dhruva - Octave bass
+  1937. 14/4 Khanda Ata - Pad groups
+  1938. 14/4 Khanda Ata - Harmonium
+  1939. 14/4 Khanda Ata - Block
+  1940. 14/4 Khanda Ata - Oom-pah
+  1941. 14/4 Khanda Ata - Pulse
+  1942. 14/4 Khanda Ata - Pump
+  1943. 14/4 Khanda Ata - Skank
+  1944. 14/4 Khanda Ata - Arp up
+  1945. 14/4 Khanda Ata - Arp down
+  1946. 14/4 Khanda Ata - Arp up-down
+  1947. 14/4 Khanda Ata - Arp 1-5-8
+  1948. 14/4 Khanda Ata - Arp fast
+  1949. 14/4 Khanda Ata - Arp fast up-down
+  1950. 14/4 Khanda Ata - Arp triplet
+  1951. 14/4 Khanda Ata - Alberti
+  1952. 14/4 Khanda Ata - Alberti fast
+  1953. 14/4 Khanda Ata - Rolling
+  1954. 14/4 Khanda Ata - Strum
+  1955. 14/4 Khanda Ata - Strum DDU
+  1956. 14/4 Khanda Ata - Folk strum
+  1957. 14/4 Khanda Ata - Veena
+  1958. 14/4 Khanda Ata - Root-fifth
+  1959. 14/4 Khanda Ata - Gospel
+  1960. 14/4 Khanda Ata - Funk stabs
+  1961. 14/4 Khanda Ata - Ballad arp
+  1962. 14/4 Khanda Ata - Piano ballad
+  1963. 14/4 Khanda Ata - Bossa
+  1964. 14/4 Khanda Ata - Charleston
+  1965. 14/4 Khanda Ata - Tresillo
+  1966. 14/4 Khanda Ata - Reggaeton
+  1967. 14/4 Khanda Ata - Sync pop
+  1968. 14/4 Khanda Ata - Sparkle
+  1969. 14/4 Khanda Ata - Pedal
+  1970. 14/4 Khanda Ata - Bass only
+  1971. 14/4 Khanda Ata - Octave bass
+  1972. 15/4 Pancham Sawari - Pad
+  1973. 15/4 Pancham Sawari - Pad groups
+  1974. 15/4 Pancham Sawari - Harmonium
+  1975. 15/4 Pancham Sawari - Block
+  1976. 15/4 Pancham Sawari - Oom-pah
+  1977. 15/4 Pancham Sawari - Pulse
+  1978. 15/4 Pancham Sawari - Pump
+  1979. 15/4 Pancham Sawari - Skank
+  1980. 15/4 Pancham Sawari - Arp up
+  1981. 15/4 Pancham Sawari - Arp down
+  1982. 15/4 Pancham Sawari - Arp up-down
+  1983. 15/4 Pancham Sawari - Arp 1-5-8
+  1984. 15/4 Pancham Sawari - Arp fast
+  1985. 15/4 Pancham Sawari - Arp fast up-down
+  1986. 15/4 Pancham Sawari - Arp triplet
+  1987. 15/4 Pancham Sawari - Alberti
+  1988. 15/4 Pancham Sawari - Alberti fast
+  1989. 15/4 Pancham Sawari - Rolling
+  1990. 15/4 Pancham Sawari - Strum
+  1991. 15/4 Pancham Sawari - Strum DDU
+  1992. 15/4 Pancham Sawari - Folk strum
+  1993. 15/4 Pancham Sawari - Tanpura
+  1994. 15/4 Pancham Sawari - Veena
+  1995. 15/4 Pancham Sawari - Root-fifth
+  1996. 15/4 Pancham Sawari - Gospel
+  1997. 15/4 Pancham Sawari - Funk stabs
+  1998. 15/4 Pancham Sawari - Ballad arp
+  1999. 15/4 Pancham Sawari - Piano ballad
+  2000. 15/4 Pancham Sawari - Bossa
+  2001. 15/4 Pancham Sawari - Charleston
+  2002. 15/4 Pancham Sawari - Tresillo
+  2003. 15/4 Pancham Sawari - Reggaeton
+  2004. 15/4 Pancham Sawari - Sync pop
+  2005. 15/4 Pancham Sawari - Sparkle
+  2006. 15/4 Pancham Sawari - Pedal
+  2007. 15/4 Pancham Sawari - Bass only
+  2008. 15/4 Pancham Sawari - Octave bass
+  2009. 15/4 5+5+5 - Pad groups
+  2010. 15/4 5+5+5 - Harmonium
+  2011. 15/4 5+5+5 - Block
+  2012. 15/4 5+5+5 - Oom-pah
+  2013. 15/4 5+5+5 - Pulse
+  2014. 15/4 5+5+5 - Pump
+  2015. 15/4 5+5+5 - Skank
+  2016. 15/4 5+5+5 - Arp up
+  2017. 15/4 5+5+5 - Arp down
+  2018. 15/4 5+5+5 - Arp up-down
+  2019. 15/4 5+5+5 - Arp 1-5-8
+  2020. 15/4 5+5+5 - Arp fast
+  2021. 15/4 5+5+5 - Arp fast up-down
+  2022. 15/4 5+5+5 - Arp triplet
+  2023. 15/4 5+5+5 - Alberti
+  2024. 15/4 5+5+5 - Alberti fast
+  2025. 15/4 5+5+5 - Rolling
+  2026. 15/4 5+5+5 - Strum
+  2027. 15/4 5+5+5 - Strum DDU
+  2028. 15/4 5+5+5 - Folk strum
+  2029. 15/4 5+5+5 - Veena
+  2030. 15/4 5+5+5 - Root-fifth
+  2031. 15/4 5+5+5 - Gospel
+  2032. 15/4 5+5+5 - Funk stabs
+  2033. 15/4 5+5+5 - Ballad arp
+  2034. 15/4 5+5+5 - Piano ballad
+  2035. 15/4 5+5+5 - Bossa
+  2036. 15/4 5+5+5 - Charleston
+  2037. 15/4 5+5+5 - Tresillo
+  2038. 15/4 5+5+5 - Reggaeton
+  2039. 15/4 5+5+5 - Sync pop
+  2040. 15/4 5+5+5 - Sparkle
+  2041. 15/4 5+5+5 - Pedal
+  2042. 15/4 5+5+5 - Bass only
+  2043. 15/4 5+5+5 - Octave bass
+  2044. 15/8 3+3+3+3+3 - Pad
+  2045. 15/8 3+3+3+3+3 - Pad groups
+  2046. 15/8 3+3+3+3+3 - Harmonium
+  2047. 15/8 3+3+3+3+3 - Block
+  2048. 15/8 3+3+3+3+3 - Oom-pah
+  2049. 15/8 3+3+3+3+3 - Pulse
+  2050. 15/8 3+3+3+3+3 - Pump
+  2051. 15/8 3+3+3+3+3 - Skank
+  2052. 15/8 3+3+3+3+3 - Arp up
+  2053. 15/8 3+3+3+3+3 - Arp down
+  2054. 15/8 3+3+3+3+3 - Arp up-down
+  2055. 15/8 3+3+3+3+3 - Arp 1-5-8
+  2056. 15/8 3+3+3+3+3 - Arp fast
+  2057. 15/8 3+3+3+3+3 - Arp fast up-down
+  2058. 15/8 3+3+3+3+3 - Arp triplet
+  2059. 15/8 3+3+3+3+3 - Alberti
+  2060. 15/8 3+3+3+3+3 - Alberti fast
+  2061. 15/8 3+3+3+3+3 - Rolling
+  2062. 15/8 3+3+3+3+3 - Strum
+  2063. 15/8 3+3+3+3+3 - Strum DDU
+  2064. 15/8 3+3+3+3+3 - Folk strum
+  2065. 15/8 3+3+3+3+3 - Tanpura
+  2066. 15/8 3+3+3+3+3 - Veena
+  2067. 15/8 3+3+3+3+3 - Root-fifth
+  2068. 15/8 3+3+3+3+3 - Gospel
+  2069. 15/8 3+3+3+3+3 - Funk stabs
+  2070. 15/8 3+3+3+3+3 - Ballad arp
+  2071. 15/8 3+3+3+3+3 - Piano ballad
+  2072. 15/8 3+3+3+3+3 - Bossa
+  2073. 15/8 3+3+3+3+3 - Charleston
+  2074. 15/8 3+3+3+3+3 - Reggaeton
+  2075. 15/8 3+3+3+3+3 - Sparkle
+  2076. 15/8 3+3+3+3+3 - Pedal
+  2077. 15/8 3+3+3+3+3 - Bass only
+  2078. 15/8 3+3+3+3+3 - Octave bass
+  2079. 16/4 Teentaal / Tilwada - Pad
+  2080. 16/4 Teentaal / Tilwada - Pad groups
+  2081. 16/4 Teentaal / Tilwada - Harmonium
+  2082. 16/4 Teentaal / Tilwada - Block
+  2083. 16/4 Teentaal / Tilwada - Oom-pah
+  2084. 16/4 Teentaal / Tilwada - Pulse
+  2085. 16/4 Teentaal / Tilwada - Pump
+  2086. 16/4 Teentaal / Tilwada - Skank
+  2087. 16/4 Teentaal / Tilwada - Arp up
+  2088. 16/4 Teentaal / Tilwada - Arp down
+  2089. 16/4 Teentaal / Tilwada - Arp up-down
+  2090. 16/4 Teentaal / Tilwada - Arp 1-5-8
+  2091. 16/4 Teentaal / Tilwada - Arp fast
+  2092. 16/4 Teentaal / Tilwada - Arp fast up-down
+  2093. 16/4 Teentaal / Tilwada - Arp triplet
+  2094. 16/4 Teentaal / Tilwada - Alberti
+  2095. 16/4 Teentaal / Tilwada - Alberti fast
+  2096. 16/4 Teentaal / Tilwada - Rolling
+  2097. 16/4 Teentaal / Tilwada - Strum
+  2098. 16/4 Teentaal / Tilwada - Strum DDU
+  2099. 16/4 Teentaal / Tilwada - Folk strum
+  2100. 16/4 Teentaal / Tilwada - Tanpura
+  2101. 16/4 Teentaal / Tilwada - Veena
+  2102. 16/4 Teentaal / Tilwada - Root-fifth
+  2103. 16/4 Teentaal / Tilwada - Gospel
+  2104. 16/4 Teentaal / Tilwada - Funk stabs
+  2105. 16/4 Teentaal / Tilwada - Ballad arp
+  2106. 16/4 Teentaal / Tilwada - Piano ballad
+  2107. 16/4 Teentaal / Tilwada - Bossa
+  2108. 16/4 Teentaal / Tilwada - Charleston
+  2109. 16/4 Teentaal / Tilwada - Tresillo
+  2110. 16/4 Teentaal / Tilwada - Reggaeton
+  2111. 16/4 Teentaal / Tilwada - Sync pop
+  2112. 16/4 Teentaal / Tilwada - Sparkle
+  2113. 16/4 Teentaal / Tilwada - Pedal
+  2114. 16/4 Teentaal / Tilwada - Bass only
+  2115. 16/4 Teentaal / Tilwada - Octave bass
+  2116. 16/4 8+8 - Pad groups
+  2117. 16/4 8+8 - Harmonium
+  2118. 16/4 8+8 - Block
+  2119. 16/4 8+8 - Oom-pah
+  2120. 16/4 8+8 - Pulse
+  2121. 16/4 8+8 - Pump
+  2122. 16/4 8+8 - Skank
+  2123. 16/4 8+8 - Arp up
+  2124. 16/4 8+8 - Arp down
+  2125. 16/4 8+8 - Arp up-down
+  2126. 16/4 8+8 - Arp 1-5-8
+  2127. 16/4 8+8 - Arp fast
+  2128. 16/4 8+8 - Arp fast up-down
+  2129. 16/4 8+8 - Arp triplet
+  2130. 16/4 8+8 - Alberti
+  2131. 16/4 8+8 - Alberti fast
+  2132. 16/4 8+8 - Rolling
+  2133. 16/4 8+8 - Strum
+  2134. 16/4 8+8 - Strum DDU
+  2135. 16/4 8+8 - Folk strum
+  2136. 16/4 8+8 - Veena
+  2137. 16/4 8+8 - Root-fifth
+  2138. 16/4 8+8 - Gospel
+  2139. 16/4 8+8 - Funk stabs
+  2140. 16/4 8+8 - Ballad arp
+  2141. 16/4 8+8 - Piano ballad
+  2142. 16/4 8+8 - Bossa
+  2143. 16/4 8+8 - Charleston
+  2144. 16/4 8+8 - Tresillo
+  2145. 16/4 8+8 - Reggaeton
+  2146. 16/4 8+8 - Sync pop
+  2147. 16/4 8+8 - Sparkle
+  2148. 16/4 8+8 - Pedal
+  2149. 16/4 8+8 - Bass only
+  2150. 16/4 8+8 - Octave bass
+  2151. 16/4 Misra Matya - Pad groups
+  2152. 16/4 Misra Matya - Harmonium
+  2153. 16/4 Misra Matya - Block
+  2154. 16/4 Misra Matya - Oom-pah
+  2155. 16/4 Misra Matya - Pulse
+  2156. 16/4 Misra Matya - Pump
+  2157. 16/4 Misra Matya - Skank
+  2158. 16/4 Misra Matya - Arp up
+  2159. 16/4 Misra Matya - Arp down
+  2160. 16/4 Misra Matya - Arp up-down
+  2161. 16/4 Misra Matya - Arp 1-5-8
+  2162. 16/4 Misra Matya - Arp fast
+  2163. 16/4 Misra Matya - Arp fast up-down
+  2164. 16/4 Misra Matya - Arp triplet
+  2165. 16/4 Misra Matya - Alberti
+  2166. 16/4 Misra Matya - Alberti fast
+  2167. 16/4 Misra Matya - Rolling
+  2168. 16/4 Misra Matya - Strum
+  2169. 16/4 Misra Matya - Strum DDU
+  2170. 16/4 Misra Matya - Folk strum
+  2171. 16/4 Misra Matya - Veena
+  2172. 16/4 Misra Matya - Root-fifth
+  2173. 16/4 Misra Matya - Gospel
+  2174. 16/4 Misra Matya - Funk stabs
+  2175. 16/4 Misra Matya - Ballad arp
+  2176. 16/4 Misra Matya - Piano ballad
+  2177. 16/4 Misra Matya - Bossa
+  2178. 16/4 Misra Matya - Charleston
+  2179. 16/4 Misra Matya - Tresillo
+  2180. 16/4 Misra Matya - Reggaeton
+  2181. 16/4 Misra Matya - Sync pop
+  2182. 16/4 Misra Matya - Sparkle
+  2183. 16/4 Misra Matya - Pedal
+  2184. 16/4 Misra Matya - Bass only
+  2185. 16/4 Misra Matya - Octave bass
+  2186. 16/8 3+3+2+3+3+2 - Pad
+  2187. 16/8 3+3+2+3+3+2 - Pad groups
+  2188. 16/8 3+3+2+3+3+2 - Harmonium
+  2189. 16/8 3+3+2+3+3+2 - Block
+  2190. 16/8 3+3+2+3+3+2 - Oom-pah
+  2191. 16/8 3+3+2+3+3+2 - Pulse
+  2192. 16/8 3+3+2+3+3+2 - Pump
+  2193. 16/8 3+3+2+3+3+2 - Skank
+  2194. 16/8 3+3+2+3+3+2 - Arp up
+  2195. 16/8 3+3+2+3+3+2 - Arp down
+  2196. 16/8 3+3+2+3+3+2 - Arp up-down
+  2197. 16/8 3+3+2+3+3+2 - Arp 1-5-8
+  2198. 16/8 3+3+2+3+3+2 - Arp fast
+  2199. 16/8 3+3+2+3+3+2 - Arp fast up-down
+  2200. 16/8 3+3+2+3+3+2 - Arp triplet
+  2201. 16/8 3+3+2+3+3+2 - Alberti
+  2202. 16/8 3+3+2+3+3+2 - Alberti fast
+  2203. 16/8 3+3+2+3+3+2 - Rolling
+  2204. 16/8 3+3+2+3+3+2 - Strum
+  2205. 16/8 3+3+2+3+3+2 - Strum DDU
+  2206. 16/8 3+3+2+3+3+2 - Folk strum
+  2207. 16/8 3+3+2+3+3+2 - Tanpura
+  2208. 16/8 3+3+2+3+3+2 - Veena
+  2209. 16/8 3+3+2+3+3+2 - Root-fifth
+  2210. 16/8 3+3+2+3+3+2 - Gospel
+  2211. 16/8 3+3+2+3+3+2 - Funk stabs
+  2212. 16/8 3+3+2+3+3+2 - Ballad arp
+  2213. 16/8 3+3+2+3+3+2 - Piano ballad
+  2214. 16/8 3+3+2+3+3+2 - Bossa
+  2215. 16/8 3+3+2+3+3+2 - Charleston
+  2216. 16/8 3+3+2+3+3+2 - Tresillo
+  2217. 16/8 3+3+2+3+3+2 - Reggaeton
+  2218. 16/8 3+3+2+3+3+2 - Sparkle
+  2219. 16/8 3+3+2+3+3+2 - Pedal
+  2220. 16/8 3+3+2+3+3+2 - Bass only
+  2221. 16/8 3+3+2+3+3+2 - Octave bass
+  2222. 16/8 Teentaal - Pad groups
+  2223. 16/8 Teentaal - Harmonium
+  2224. 16/8 Teentaal - Block
+  2225. 16/8 Teentaal - Oom-pah
+  2226. 16/8 Teentaal - Pulse
+  2227. 16/8 Teentaal - Pump
+  2228. 16/8 Teentaal - Skank
+  2229. 16/8 Teentaal - Arp up
+  2230. 16/8 Teentaal - Arp down
+  2231. 16/8 Teentaal - Arp up-down
+  2232. 16/8 Teentaal - Arp 1-5-8
+  2233. 16/8 Teentaal - Arp fast
+  2234. 16/8 Teentaal - Arp fast up-down
+  2235. 16/8 Teentaal - Arp triplet
+  2236. 16/8 Teentaal - Alberti
+  2237. 16/8 Teentaal - Alberti fast
+  2238. 16/8 Teentaal - Rolling
+  2239. 16/8 Teentaal - Strum
+  2240. 16/8 Teentaal - Strum DDU
+  2241. 16/8 Teentaal - Folk strum
+  2242. 16/8 Teentaal - Veena
+  2243. 16/8 Teentaal - Root-fifth
+  2244. 16/8 Teentaal - Gospel
+  2245. 16/8 Teentaal - Funk stabs
+  2246. 16/8 Teentaal - Ballad arp
+  2247. 16/8 Teentaal - Piano ballad
+  2248. 16/8 Teentaal - Bossa
+  2249. 16/8 Teentaal - Charleston
+  2250. 16/8 Teentaal - Tresillo
+  2251. 16/8 Teentaal - Reggaeton
+  2252. 16/8 Teentaal - Sync pop
+  2253. 16/8 Teentaal - Sparkle
+  2254. 16/8 Teentaal - Pedal
+  2255. 16/8 Teentaal - Bass only
+  2256. 16/8 Teentaal - Octave bass
+  2257. 18/4 Misra Ata - Pad
+  2258. 18/4 Misra Ata - Pad groups
+  2259. 18/4 Misra Ata - Harmonium
+  2260. 18/4 Misra Ata - Block
+  2261. 18/4 Misra Ata - Oom-pah
+  2262. 18/4 Misra Ata - Pulse
+  2263. 18/4 Misra Ata - Pump
+  2264. 18/4 Misra Ata - Skank
+  2265. 18/4 Misra Ata - Arp up
+  2266. 18/4 Misra Ata - Arp down
+  2267. 18/4 Misra Ata - Arp up-down
+  2268. 18/4 Misra Ata - Arp 1-5-8
+  2269. 18/4 Misra Ata - Arp fast
+  2270. 18/4 Misra Ata - Arp fast up-down
+  2271. 18/4 Misra Ata - Arp triplet
+  2272. 18/4 Misra Ata - Alberti
+  2273. 18/4 Misra Ata - Alberti fast
+  2274. 18/4 Misra Ata - Rolling
+  2275. 18/4 Misra Ata - Strum
+  2276. 18/4 Misra Ata - Strum DDU
+  2277. 18/4 Misra Ata - Folk strum
+  2278. 18/4 Misra Ata - Tanpura
+  2279. 18/4 Misra Ata - Veena
+  2280. 18/4 Misra Ata - Root-fifth
+  2281. 18/4 Misra Ata - Gospel
+  2282. 18/4 Misra Ata - Funk stabs
+  2283. 18/4 Misra Ata - Ballad arp
+  2284. 18/4 Misra Ata - Piano ballad
+  2285. 18/4 Misra Ata - Bossa
+  2286. 18/4 Misra Ata - Charleston
+  2287. 18/4 Misra Ata - Tresillo
+  2288. 18/4 Misra Ata - Reggaeton
+  2289. 18/4 Misra Ata - Sync pop
+  2290. 18/4 Misra Ata - Sparkle
+  2291. 18/4 Misra Ata - Pedal
+  2292. 18/4 Misra Ata - Bass only
+  2293. 18/4 Misra Ata - Octave bass
+  2294. 18/8 6+6+6 - Pad
+  2295. 18/8 6+6+6 - Pad groups
+  2296. 18/8 6+6+6 - Harmonium
+  2297. 18/8 6+6+6 - Block
+  2298. 18/8 6+6+6 - Oom-pah
+  2299. 18/8 6+6+6 - Pulse
+  2300. 18/8 6+6+6 - Pump
+  2301. 18/8 6+6+6 - Skank
+  2302. 18/8 6+6+6 - Arp up
+  2303. 18/8 6+6+6 - Arp down
+  2304. 18/8 6+6+6 - Arp up-down
+  2305. 18/8 6+6+6 - Arp 1-5-8
+  2306. 18/8 6+6+6 - Arp fast
+  2307. 18/8 6+6+6 - Arp fast up-down
+  2308. 18/8 6+6+6 - Arp triplet
+  2309. 18/8 6+6+6 - Alberti
+  2310. 18/8 6+6+6 - Alberti fast
+  2311. 18/8 6+6+6 - Rolling
+  2312. 18/8 6+6+6 - Strum
+  2313. 18/8 6+6+6 - Strum DDU
+  2314. 18/8 6+6+6 - Folk strum
+  2315. 18/8 6+6+6 - Tanpura
+  2316. 18/8 6+6+6 - Veena
+  2317. 18/8 6+6+6 - Root-fifth
+  2318. 18/8 6+6+6 - Gospel
+  2319. 18/8 6+6+6 - Funk stabs
+  2320. 18/8 6+6+6 - Ballad arp
+  2321. 18/8 6+6+6 - Piano ballad
+  2322. 18/8 6+6+6 - Bossa
+  2323. 18/8 6+6+6 - Charleston
+  2324. 18/8 6+6+6 - Tresillo
+  2325. 18/8 6+6+6 - Reggaeton
+  2326. 18/8 6+6+6 - Sync pop
+  2327. 18/8 6+6+6 - Sparkle
+  2328. 18/8 6+6+6 - Pedal
+  2329. 18/8 6+6+6 - Bass only
+  2330. 18/8 6+6+6 - Octave bass
+  2331. 18/8 3+3+3+3+3+3 - Pad groups
+  2332. 18/8 3+3+3+3+3+3 - Harmonium
+  2333. 18/8 3+3+3+3+3+3 - Block
+  2334. 18/8 3+3+3+3+3+3 - Oom-pah
+  2335. 18/8 3+3+3+3+3+3 - Pulse
+  2336. 18/8 3+3+3+3+3+3 - Pump
+  2337. 18/8 3+3+3+3+3+3 - Skank
+  2338. 18/8 3+3+3+3+3+3 - Arp up
+  2339. 18/8 3+3+3+3+3+3 - Arp down
+  2340. 18/8 3+3+3+3+3+3 - Arp up-down
+  2341. 18/8 3+3+3+3+3+3 - Arp 1-5-8
+  2342. 18/8 3+3+3+3+3+3 - Arp fast
+  2343. 18/8 3+3+3+3+3+3 - Arp fast up-down
+  2344. 18/8 3+3+3+3+3+3 - Arp triplet
+  2345. 18/8 3+3+3+3+3+3 - Alberti
+  2346. 18/8 3+3+3+3+3+3 - Alberti fast
+  2347. 18/8 3+3+3+3+3+3 - Rolling
+  2348. 18/8 3+3+3+3+3+3 - Strum
+  2349. 18/8 3+3+3+3+3+3 - Strum DDU
+  2350. 18/8 3+3+3+3+3+3 - Folk strum
+  2351. 18/8 3+3+3+3+3+3 - Veena
+  2352. 18/8 3+3+3+3+3+3 - Root-fifth
+  2353. 18/8 3+3+3+3+3+3 - Gospel
+  2354. 18/8 3+3+3+3+3+3 - Funk stabs
+  2355. 18/8 3+3+3+3+3+3 - Ballad arp
+  2356. 18/8 3+3+3+3+3+3 - Piano ballad
+  2357. 18/8 3+3+3+3+3+3 - Bossa
+  2358. 18/8 3+3+3+3+3+3 - Charleston
+  2359. 18/8 3+3+3+3+3+3 - Sparkle
+  2360. 18/8 3+3+3+3+3+3 - Pedal
+  2361. 18/8 3+3+3+3+3+3 - Bass only
+  2362. 18/8 3+3+3+3+3+3 - Octave bass
+  2363. 20/4 5+5+5+5 - Pad
+  2364. 20/4 5+5+5+5 - Pad groups
+  2365. 20/4 5+5+5+5 - Harmonium
+  2366. 20/4 5+5+5+5 - Block
+  2367. 20/4 5+5+5+5 - Oom-pah
+  2368. 20/4 5+5+5+5 - Pulse
+  2369. 20/4 5+5+5+5 - Pump
+  2370. 20/4 5+5+5+5 - Skank
+  2371. 20/4 5+5+5+5 - Arp up
+  2372. 20/4 5+5+5+5 - Arp down
+  2373. 20/4 5+5+5+5 - Arp up-down
+  2374. 20/4 5+5+5+5 - Arp 1-5-8
+  2375. 20/4 5+5+5+5 - Arp fast
+  2376. 20/4 5+5+5+5 - Arp fast up-down
+  2377. 20/4 5+5+5+5 - Arp triplet
+  2378. 20/4 5+5+5+5 - Alberti
+  2379. 20/4 5+5+5+5 - Alberti fast
+  2380. 20/4 5+5+5+5 - Rolling
+  2381. 20/4 5+5+5+5 - Strum
+  2382. 20/4 5+5+5+5 - Strum DDU
+  2383. 20/4 5+5+5+5 - Folk strum
+  2384. 20/4 5+5+5+5 - Tanpura
+  2385. 20/4 5+5+5+5 - Veena
+  2386. 20/4 5+5+5+5 - Root-fifth
+  2387. 20/4 5+5+5+5 - Gospel
+  2388. 20/4 5+5+5+5 - Funk stabs
+  2389. 20/4 5+5+5+5 - Ballad arp
+  2390. 20/4 5+5+5+5 - Piano ballad
+  2391. 20/4 5+5+5+5 - Bossa
+  2392. 20/4 5+5+5+5 - Charleston
+  2393. 20/4 5+5+5+5 - Tresillo
+  2394. 20/4 5+5+5+5 - Reggaeton
+  2395. 20/4 5+5+5+5 - Sync pop
+  2396. 20/4 5+5+5+5 - Sparkle
+  2397. 20/4 5+5+5+5 - Pedal
+  2398. 20/4 5+5+5+5 - Bass only
+  2399. 20/4 5+5+5+5 - Octave bass
+  2400. 20/4 4+4+4+4+4 - Pad groups
+  2401. 20/4 4+4+4+4+4 - Harmonium
+  2402. 20/4 4+4+4+4+4 - Block
+  2403. 20/4 4+4+4+4+4 - Oom-pah
+  2404. 20/4 4+4+4+4+4 - Pulse
+  2405. 20/4 4+4+4+4+4 - Pump
+  2406. 20/4 4+4+4+4+4 - Skank
+  2407. 20/4 4+4+4+4+4 - Arp up
+  2408. 20/4 4+4+4+4+4 - Arp down
+  2409. 20/4 4+4+4+4+4 - Arp up-down
+  2410. 20/4 4+4+4+4+4 - Arp 1-5-8
+  2411. 20/4 4+4+4+4+4 - Arp fast
+  2412. 20/4 4+4+4+4+4 - Arp fast up-down
+  2413. 20/4 4+4+4+4+4 - Arp triplet
+  2414. 20/4 4+4+4+4+4 - Alberti
+  2415. 20/4 4+4+4+4+4 - Alberti fast
+  2416. 20/4 4+4+4+4+4 - Rolling
+  2417. 20/4 4+4+4+4+4 - Strum
+  2418. 20/4 4+4+4+4+4 - Strum DDU
+  2419. 20/4 4+4+4+4+4 - Folk strum
+  2420. 20/4 4+4+4+4+4 - Veena
+  2421. 20/4 4+4+4+4+4 - Root-fifth
+  2422. 20/4 4+4+4+4+4 - Gospel
+  2423. 20/4 4+4+4+4+4 - Funk stabs
+  2424. 20/4 4+4+4+4+4 - Ballad arp
+  2425. 20/4 4+4+4+4+4 - Piano ballad
+  2426. 20/4 4+4+4+4+4 - Bossa
+  2427. 20/4 4+4+4+4+4 - Charleston
+  2428. 20/4 4+4+4+4+4 - Tresillo
+  2429. 20/4 4+4+4+4+4 - Reggaeton
+  2430. 20/4 4+4+4+4+4 - Sync pop
+  2431. 20/4 4+4+4+4+4 - Sparkle
+  2432. 20/4 4+4+4+4+4 - Pedal
+  2433. 20/4 4+4+4+4+4 - Bass only
+  2434. 20/4 4+4+4+4+4 - Octave bass
+  2435. 20/4 Sankeerna Matya - Pad groups
+  2436. 20/4 Sankeerna Matya - Harmonium
+  2437. 20/4 Sankeerna Matya - Block
+  2438. 20/4 Sankeerna Matya - Oom-pah
+  2439. 20/4 Sankeerna Matya - Pulse
+  2440. 20/4 Sankeerna Matya - Pump
+  2441. 20/4 Sankeerna Matya - Skank
+  2442. 20/4 Sankeerna Matya - Arp up
+  2443. 20/4 Sankeerna Matya - Arp down
+  2444. 20/4 Sankeerna Matya - Arp up-down
+  2445. 20/4 Sankeerna Matya - Arp 1-5-8
+  2446. 20/4 Sankeerna Matya - Arp fast
+  2447. 20/4 Sankeerna Matya - Arp fast up-down
+  2448. 20/4 Sankeerna Matya - Arp triplet
+  2449. 20/4 Sankeerna Matya - Alberti
+  2450. 20/4 Sankeerna Matya - Alberti fast
+  2451. 20/4 Sankeerna Matya - Rolling
+  2452. 20/4 Sankeerna Matya - Strum
+  2453. 20/4 Sankeerna Matya - Strum DDU
+  2454. 20/4 Sankeerna Matya - Folk strum
+  2455. 20/4 Sankeerna Matya - Veena
+  2456. 20/4 Sankeerna Matya - Root-fifth
+  2457. 20/4 Sankeerna Matya - Gospel
+  2458. 20/4 Sankeerna Matya - Funk stabs
+  2459. 20/4 Sankeerna Matya - Ballad arp
+  2460. 20/4 Sankeerna Matya - Piano ballad
+  2461. 20/4 Sankeerna Matya - Bossa
+  2462. 20/4 Sankeerna Matya - Charleston
+  2463. 20/4 Sankeerna Matya - Tresillo
+  2464. 20/4 Sankeerna Matya - Reggaeton
+  2465. 20/4 Sankeerna Matya - Sync pop
+  2466. 20/4 Sankeerna Matya - Sparkle
+  2467. 20/4 Sankeerna Matya - Pedal
+  2468. 20/4 Sankeerna Matya - Bass only
+  2469. 20/4 Sankeerna Matya - Octave bass
+  2470. 24/4 8+8+8 - Pad
+  2471. 24/4 8+8+8 - Pad groups
+  2472. 24/4 8+8+8 - Harmonium
+  2473. 24/4 8+8+8 - Block
+  2474. 24/4 8+8+8 - Oom-pah
+  2475. 24/4 8+8+8 - Pulse
+  2476. 24/4 8+8+8 - Pump
+  2477. 24/4 8+8+8 - Skank
+  2478. 24/4 8+8+8 - Arp up
+  2479. 24/4 8+8+8 - Arp down
+  2480. 24/4 8+8+8 - Arp up-down
+  2481. 24/4 8+8+8 - Arp 1-5-8
+  2482. 24/4 8+8+8 - Arp fast
+  2483. 24/4 8+8+8 - Arp fast up-down
+  2484. 24/4 8+8+8 - Arp triplet
+  2485. 24/4 8+8+8 - Alberti
+  2486. 24/4 8+8+8 - Alberti fast
+  2487. 24/4 8+8+8 - Rolling
+  2488. 24/4 8+8+8 - Strum
+  2489. 24/4 8+8+8 - Strum DDU
+  2490. 24/4 8+8+8 - Folk strum
+  2491. 24/4 8+8+8 - Tanpura
+  2492. 24/4 8+8+8 - Veena
+  2493. 24/4 8+8+8 - Root-fifth
+  2494. 24/4 8+8+8 - Gospel
+  2495. 24/4 8+8+8 - Funk stabs
+  2496. 24/4 8+8+8 - Ballad arp
+  2497. 24/4 8+8+8 - Piano ballad
+  2498. 24/4 8+8+8 - Bossa
+  2499. 24/4 8+8+8 - Charleston
+  2500. 24/4 8+8+8 - Tresillo
+  2501. 24/4 8+8+8 - Reggaeton
+  2502. 24/4 8+8+8 - Sync pop
+  2503. 24/4 8+8+8 - Sparkle
+  2504. 24/4 8+8+8 - Pedal
+  2505. 24/4 8+8+8 - Bass only
+  2506. 24/4 8+8+8 - Octave bass
+  2507. 24/4 4+4+4+4+4+4 - Pad groups
+  2508. 24/4 4+4+4+4+4+4 - Harmonium
+  2509. 24/4 4+4+4+4+4+4 - Block
+  2510. 24/4 4+4+4+4+4+4 - Oom-pah
+  2511. 24/4 4+4+4+4+4+4 - Pulse
+  2512. 24/4 4+4+4+4+4+4 - Pump
+  2513. 24/4 4+4+4+4+4+4 - Skank
+  2514. 24/4 4+4+4+4+4+4 - Arp up
+  2515. 24/4 4+4+4+4+4+4 - Arp down
+  2516. 24/4 4+4+4+4+4+4 - Arp up-down
+  2517. 24/4 4+4+4+4+4+4 - Arp 1-5-8
+  2518. 24/4 4+4+4+4+4+4 - Arp fast
+  2519. 24/4 4+4+4+4+4+4 - Arp fast up-down
+  2520. 24/4 4+4+4+4+4+4 - Arp triplet
+  2521. 24/4 4+4+4+4+4+4 - Alberti
+  2522. 24/4 4+4+4+4+4+4 - Alberti fast
+  2523. 24/4 4+4+4+4+4+4 - Rolling
+  2524. 24/4 4+4+4+4+4+4 - Strum
+  2525. 24/4 4+4+4+4+4+4 - Strum DDU
+  2526. 24/4 4+4+4+4+4+4 - Folk strum
+  2527. 24/4 4+4+4+4+4+4 - Veena
+  2528. 24/4 4+4+4+4+4+4 - Root-fifth
+  2529. 24/4 4+4+4+4+4+4 - Gospel
+  2530. 24/4 4+4+4+4+4+4 - Funk stabs
+  2531. 24/4 4+4+4+4+4+4 - Ballad arp
+  2532. 24/4 4+4+4+4+4+4 - Piano ballad
+  2533. 24/4 4+4+4+4+4+4 - Bossa
+  2534. 24/4 4+4+4+4+4+4 - Charleston
+  2535. 24/4 4+4+4+4+4+4 - Tresillo
+  2536. 24/4 4+4+4+4+4+4 - Reggaeton
+  2537. 24/4 4+4+4+4+4+4 - Sync pop
+  2538. 24/4 4+4+4+4+4+4 - Sparkle
+  2539. 24/4 4+4+4+4+4+4 - Pedal
+  2540. 24/4 4+4+4+4+4+4 - Bass only
+  2541. 24/4 4+4+4+4+4+4 - Octave bass
+  2542. 24/8 6+6+6+6 - Pad
+  2543. 24/8 6+6+6+6 - Pad groups
+  2544. 24/8 6+6+6+6 - Harmonium
+  2545. 24/8 6+6+6+6 - Block
+  2546. 24/8 6+6+6+6 - Oom-pah
+  2547. 24/8 6+6+6+6 - Pulse
+  2548. 24/8 6+6+6+6 - Pump
+  2549. 24/8 6+6+6+6 - Skank
+  2550. 24/8 6+6+6+6 - Arp up
+  2551. 24/8 6+6+6+6 - Arp down
+  2552. 24/8 6+6+6+6 - Arp up-down
+  2553. 24/8 6+6+6+6 - Arp 1-5-8
+  2554. 24/8 6+6+6+6 - Arp fast
+  2555. 24/8 6+6+6+6 - Arp fast up-down
+  2556. 24/8 6+6+6+6 - Arp triplet
+  2557. 24/8 6+6+6+6 - Alberti
+  2558. 24/8 6+6+6+6 - Alberti fast
+  2559. 24/8 6+6+6+6 - Rolling
+  2560. 24/8 6+6+6+6 - Strum
+  2561. 24/8 6+6+6+6 - Strum DDU
+  2562. 24/8 6+6+6+6 - Folk strum
+  2563. 24/8 6+6+6+6 - Tanpura
+  2564. 24/8 6+6+6+6 - Veena
+  2565. 24/8 6+6+6+6 - Root-fifth
+  2566. 24/8 6+6+6+6 - Gospel
+  2567. 24/8 6+6+6+6 - Funk stabs
+  2568. 24/8 6+6+6+6 - Ballad arp
+  2569. 24/8 6+6+6+6 - Piano ballad
+  2570. 24/8 6+6+6+6 - Bossa
+  2571. 24/8 6+6+6+6 - Charleston
+  2572. 24/8 6+6+6+6 - Tresillo
+  2573. 24/8 6+6+6+6 - Reggaeton
+  2574. 24/8 6+6+6+6 - Sync pop
+  2575. 24/8 6+6+6+6 - Sparkle
+  2576. 24/8 6+6+6+6 - Pedal
+  2577. 24/8 6+6+6+6 - Bass only
+  2578. 24/8 6+6+6+6 - Octave bass
+  2579. 24/8 12+12 - Pad groups
+  2580. 24/8 12+12 - Harmonium
+  2581. 24/8 12+12 - Block
+  2582. 24/8 12+12 - Oom-pah
+  2583. 24/8 12+12 - Pulse
+  2584. 24/8 12+12 - Pump
+  2585. 24/8 12+12 - Skank
+  2586. 24/8 12+12 - Arp up
+  2587. 24/8 12+12 - Arp down
+  2588. 24/8 12+12 - Arp up-down
+  2589. 24/8 12+12 - Arp 1-5-8
+  2590. 24/8 12+12 - Arp fast
+  2591. 24/8 12+12 - Arp fast up-down
+  2592. 24/8 12+12 - Arp triplet
+  2593. 24/8 12+12 - Alberti
+  2594. 24/8 12+12 - Alberti fast
+  2595. 24/8 12+12 - Rolling
+  2596. 24/8 12+12 - Strum
+  2597. 24/8 12+12 - Strum DDU
+  2598. 24/8 12+12 - Folk strum
+  2599. 24/8 12+12 - Veena
+  2600. 24/8 12+12 - Root-fifth
+  2601. 24/8 12+12 - Gospel
+  2602. 24/8 12+12 - Funk stabs
+  2603. 24/8 12+12 - Ballad arp
+  2604. 24/8 12+12 - Piano ballad
+  2605. 24/8 12+12 - Bossa
+  2606. 24/8 12+12 - Charleston
+  2607. 24/8 12+12 - Tresillo
+  2608. 24/8 12+12 - Reggaeton
+  2609. 24/8 12+12 - Sync pop
+  2610. 24/8 12+12 - Sparkle
+  2611. 24/8 12+12 - Pedal
+  2612. 24/8 12+12 - Bass only
+  2613. 24/8 12+12 - Octave bass

@@ -1,0 +1,199 @@
+desc:Accessible Hiss Reducer
+tags:accessible restoration noise hiss vocal
+author:Accessible JS Plugins
+version:5.1
+
+slider1:0<0,15,1{Light Hiss,Medium Hiss,Strong Hiss,Narration - Quiet Room Hiss,Podcast - Fan Hiss,Old Recording Cleanup,Tape Hiss,Preserve Air - Gentle,Between Words - Aggressive,Microphone Self-Noise,Vocal - Subtle,Heavy Cleanup,Phone Recording,Laptop Microphone,Natural - Very Gentle,Custom}>Preset
+slider2:6000<2000,12000,10:log>Hiss band from (Hz)
+slider3:-60<-90,-20,0.5>Threshold (dB)
+slider4:8<0,30,0.5>Maximum reduction (dB)
+slider5:120<10,1000,1:log>Release (ms)
+slider6:0<0,1,1{Off,On}>Listen to the removed hiss
+slider7:0<0,30,0.1>Reduction readout (dB)
+slider8:0<0,1,1{Off,Learning - play only the hiss}>Learn hiss
+
+@init
+ext_noinit = 1;
+prs = 4000000;
+prs[0] = 6000;
+prs[1] = -60;
+prs[2] = 8;
+prs[3] = 120;
+prs[4] = 5000;
+prs[5] = -55;
+prs[6] = 12;
+prs[7] = 100;
+prs[8] = 4500;
+prs[9] = -48;
+prs[10] = 18;
+prs[11] = 90;
+prs[12] = 6000;
+prs[13] = -60;
+prs[14] = 10;
+prs[15] = 150;
+prs[16] = 5000;
+prs[17] = -52;
+prs[18] = 14;
+prs[19] = 100;
+prs[20] = 4000;
+prs[21] = -45;
+prs[22] = 20;
+prs[23] = 100;
+prs[24] = 7000;
+prs[25] = -55;
+prs[26] = 15;
+prs[27] = 120;
+prs[28] = 9000;
+prs[29] = -60;
+prs[30] = 8;
+prs[31] = 150;
+prs[32] = 4000;
+prs[33] = -42;
+prs[34] = 24;
+prs[35] = 70;
+prs[36] = 8000;
+prs[37] = -65;
+prs[38] = 10;
+prs[39] = 200;
+prs[40] = 7000;
+prs[41] = -62;
+prs[42] = 6;
+prs[43] = 150;
+prs[44] = 3500;
+prs[45] = -40;
+prs[46] = 24;
+prs[47] = 80;
+prs[48] = 5000;
+prs[49] = -50;
+prs[50] = 12;
+prs[51] = 120;
+prs[52] = 4500;
+prs[53] = -48;
+prs[54] = 14;
+prs[55] = 110;
+prs[56] = 7000;
+prs[57] = -62;
+prs[58] = 5;
+prs[59] = 200;
+function load_preset(m) local(i) (
+  i = m*4;
+  slider2 = prs[i+0];
+  slider3 = prs[i+1];
+  slider4 = prs[i+2];
+  slider5 = prs[i+3];
+  sliderchange(30);
+);
+
+// type 0 peak, 1 low shelf, 2 high shelf
+function bq_set(c, type, f, db, q) local(A,w0,cs,sn,al,a0,sA) (
+  f = min(f, srate*0.45);
+  A = exp(db*0.0575646273248511);
+  w0 = 2*$pi*f/srate; cs = cos(w0); sn = sin(w0);
+  type == 0 ? (
+    al = sn/(2*q);
+    a0 = 1+al/A;
+    c[0] = (1+al*A)/a0; c[1] = -2*cs/a0; c[2] = (1-al*A)/a0; c[3] = -2*cs/a0; c[4] = (1-al/A)/a0;
+  ) : type == 1 ? (
+    sA = sqrt(A)*sn*1.41421356237;
+    a0 = (A+1)+(A-1)*cs+sA;
+    c[0] = A*((A+1)-(A-1)*cs+sA)/a0;
+    c[1] = 2*A*((A-1)-(A+1)*cs)/a0;
+    c[2] = A*((A+1)-(A-1)*cs-sA)/a0;
+    c[3] = -2*((A-1)+(A+1)*cs)/a0;
+    c[4] = ((A+1)+(A-1)*cs-sA)/a0;
+  ) : (
+    sA = sqrt(A)*sn*1.41421356237;
+    a0 = (A+1)-(A-1)*cs+sA;
+    c[0] = A*((A+1)+(A-1)*cs+sA)/a0;
+    c[1] = -2*A*((A-1)+(A+1)*cs)/a0;
+    c[2] = A*((A+1)+(A-1)*cs-sA)/a0;
+    c[3] = 2*((A-1)-(A+1)*cs)/a0;
+    c[4] = ((A+1)-(A-1)*cs-sA)/a0;
+  );
+);
+function bq_lp(c, f, q) local(w0,cs,al,a0) (
+  w0 = 2*$pi*f/srate; cs = cos(w0); al = sin(w0)/(2*q);
+  a0 = 1+al;
+  c[0] = (1-cs)*0.5/a0; c[1] = (1-cs)/a0; c[2] = (1-cs)*0.5/a0; c[3] = -2*cs/a0; c[4] = (1-al)/a0;
+);
+function bq_hp(c, f, q) local(w0,cs,al,a0) (
+  w0 = 2*$pi*f/srate; cs = cos(w0); al = sin(w0)/(2*q);
+  a0 = 1+al;
+  c[0] = (1+cs)*0.5/a0; c[1] = -(1+cs)/a0; c[2] = (1+cs)*0.5/a0; c[3] = -2*cs/a0; c[4] = (1-al)/a0;
+);
+function bq_bp(c, f, q) local(w0,cs,al,a0) (
+  w0 = 2*$pi*f/srate; cs = cos(w0); al = sin(w0)/(2*q);
+  a0 = 1+al;
+  c[0] = al/a0; c[1] = 0; c[2] = -al/a0; c[3] = -2*cs/a0; c[4] = (1-al)/a0;
+);
+function bq_run(c, s, x) local(y) (
+  y = c[0]*x + c[1]*s[0] + c[2]*s[1] - c[3]*s[2] - c[4]*s[3];
+  s[1] = s[0]; s[0] = x; s[3] = s[2]; s[2] = y;
+  y;
+);
+
+
+hc = 0; sbL = 20; sbR = 40;
+
+
+@slider
+loaded ? (
+  slider1 != last_mode ? (
+    slider1 < 15 ? load_preset(slider1);
+    last_mode = slider1;
+  );
+) : (
+  last_mode = slider1;
+  loaded = 1;
+);
+
+slider8 > 0.5 ? (
+  !learning ? ( learning = 1; lmax = -120; );
+) : (
+  learning ? (
+    // threshold a little above the loudest hiss heard while learning
+    lmax > -110 ? ( slider3 = max(-90, min(-20, floor((lmax + 4)*2 + 0.5)*0.5)); sliderchange(4); );
+    learning = 0;
+  );
+);
+bq_hp(hc, min(slider2, srate*0.45), 0.7071);
+thr = slider3;
+depth = slider4;
+ac = exp(-1/(0.002*srate));
+rc = exp(-1/(slider5*0.001*srate));
+dec = exp(-1/(0.03*srate));   // steady detector: the hiss level does not flutter, so the background does not "breathe"
+
+
+@block
+
+cnt += samplesblock;
+cnt > srate*0.2 ? (
+  slider7 = gmax;
+  sliderchange(64);
+  cnt = 0;
+  gmax = 0;
+);
+
+
+@sample
+
+hl = bq_run(hc, sbL, spl0);
+hr = bq_run(hc, sbR, spl1);
+d = max(abs(hl), abs(hr));
+env = d > env ? d : d + dec*(env - d);
+lvl = 20*log10(max(env, 0.000000001));
+learning && lvl > lmax ? lmax = lvl;
+// soft knee (6 dB): the reduction fades in gently around the threshold
+red = lvl >= thr + 3 ? 0 : (lvl <= thr - 3 ? thr - lvl : sqr(thr + 3 - lvl)/12);
+red > depth ? red = depth;
+gs = red > gs ? red + rc*(gs - red) : red + ac*(gs - red);
+gs > gmax ? gmax = gs;
+gain = exp(-gs*0.115129254649702);
+slider6 > 0.5 ? (
+  spl0 = hl*(1 - gain);
+  spl1 = hr*(1 - gain);
+) : (
+  spl0 = spl0 - hl*(1 - gain);
+  spl1 = spl1 - hr*(1 - gain);
+);
+

@@ -1,0 +1,189 @@
+desc:Accessible Voice Clarity (Presence and Air)
+tags:accessible exciter clarity vocal
+author:Accessible JS Plugins
+version:5.1
+
+slider1:0<0,14,1{Vocal - Gentle Presence,Vocal - Clear and Forward,Vocal - Airy Shine,Vocal - Radio Presence,Narration - Crisp Clarity,Narration - Audiobook Subtle,Podcast - Intelligibility,Dull Recording Rescue,Phone Recording Enhance,Subtle Sparkle,Acoustic Guitar Shine,Sitar Sparkle,Flute or Violin Air,Strong Enhance,Custom}>Preset
+slider2:3500<1500,8000,10:log>Presence frequency (Hz)
+slider3:25<0,100,1>Presence amount (percent)
+slider4:9000<6000,14000,100:log>Air frequency (Hz)
+slider5:15<0,100,1>Air amount (percent)
+slider6:0<0,1,1{Soft,Bright}>Character
+slider7:0<-12,12,0.5>Output gain (dB)
+
+@init
+ext_noinit = 1;
+prs = 4000000;
+prs[0] = 3500;
+prs[1] = 25;
+prs[2] = 9000;
+prs[3] = 15;
+prs[4] = 0;
+prs[5] = 3000;
+prs[6] = 40;
+prs[7] = 9000;
+prs[8] = 20;
+prs[9] = 0;
+prs[10] = 4000;
+prs[11] = 25;
+prs[12] = 10000;
+prs[13] = 45;
+prs[14] = 0;
+prs[15] = 3000;
+prs[16] = 50;
+prs[17] = 8000;
+prs[18] = 25;
+prs[19] = 1;
+prs[20] = 3200;
+prs[21] = 40;
+prs[22] = 9000;
+prs[23] = 15;
+prs[24] = 0;
+prs[25] = 3000;
+prs[26] = 25;
+prs[27] = 9000;
+prs[28] = 10;
+prs[29] = 0;
+prs[30] = 2800;
+prs[31] = 45;
+prs[32] = 8500;
+prs[33] = 20;
+prs[34] = 0;
+prs[35] = 3500;
+prs[36] = 55;
+prs[37] = 9000;
+prs[38] = 45;
+prs[39] = 1;
+prs[40] = 2500;
+prs[41] = 60;
+prs[42] = 7000;
+prs[43] = 30;
+prs[44] = 1;
+prs[45] = 5000;
+prs[46] = 15;
+prs[47] = 11000;
+prs[48] = 25;
+prs[49] = 0;
+prs[50] = 4500;
+prs[51] = 30;
+prs[52] = 10000;
+prs[53] = 30;
+prs[54] = 0;
+prs[55] = 5000;
+prs[56] = 35;
+prs[57] = 11000;
+prs[58] = 35;
+prs[59] = 1;
+prs[60] = 5000;
+prs[61] = 20;
+prs[62] = 12000;
+prs[63] = 40;
+prs[64] = 0;
+prs[65] = 3000;
+prs[66] = 70;
+prs[67] = 9000;
+prs[68] = 50;
+prs[69] = 1;
+function load_preset(m) local(i) (
+  i = m*5;
+  slider2 = prs[i+0];
+  slider3 = prs[i+1];
+  slider4 = prs[i+2];
+  slider5 = prs[i+3];
+  slider6 = prs[i+4];
+  sliderchange(62);
+);
+
+// type 0 peak, 1 low shelf, 2 high shelf
+function bq_set(c, type, f, db, q) local(A,w0,cs,sn,al,a0,sA) (
+  f = min(f, srate*0.45);
+  A = exp(db*0.0575646273248511);
+  w0 = 2*$pi*f/srate; cs = cos(w0); sn = sin(w0);
+  type == 0 ? (
+    al = sn/(2*q);
+    a0 = 1+al/A;
+    c[0] = (1+al*A)/a0; c[1] = -2*cs/a0; c[2] = (1-al*A)/a0; c[3] = -2*cs/a0; c[4] = (1-al/A)/a0;
+  ) : type == 1 ? (
+    sA = sqrt(A)*sn*1.41421356237;
+    a0 = (A+1)+(A-1)*cs+sA;
+    c[0] = A*((A+1)-(A-1)*cs+sA)/a0;
+    c[1] = 2*A*((A-1)-(A+1)*cs)/a0;
+    c[2] = A*((A+1)-(A-1)*cs-sA)/a0;
+    c[3] = -2*((A-1)+(A+1)*cs)/a0;
+    c[4] = ((A+1)+(A-1)*cs-sA)/a0;
+  ) : (
+    sA = sqrt(A)*sn*1.41421356237;
+    a0 = (A+1)-(A-1)*cs+sA;
+    c[0] = A*((A+1)+(A-1)*cs+sA)/a0;
+    c[1] = -2*A*((A-1)+(A+1)*cs)/a0;
+    c[2] = A*((A+1)+(A-1)*cs-sA)/a0;
+    c[3] = 2*((A-1)-(A+1)*cs)/a0;
+    c[4] = ((A+1)-(A-1)*cs-sA)/a0;
+  );
+);
+function bq_lp(c, f, q) local(w0,cs,al,a0) (
+  w0 = 2*$pi*f/srate; cs = cos(w0); al = sin(w0)/(2*q);
+  a0 = 1+al;
+  c[0] = (1-cs)*0.5/a0; c[1] = (1-cs)/a0; c[2] = (1-cs)*0.5/a0; c[3] = -2*cs/a0; c[4] = (1-al)/a0;
+);
+function bq_hp(c, f, q) local(w0,cs,al,a0) (
+  w0 = 2*$pi*f/srate; cs = cos(w0); al = sin(w0)/(2*q);
+  a0 = 1+al;
+  c[0] = (1+cs)*0.5/a0; c[1] = -(1+cs)/a0; c[2] = (1+cs)*0.5/a0; c[3] = -2*cs/a0; c[4] = (1-al)/a0;
+);
+function bq_bp(c, f, q) local(w0,cs,al,a0) (
+  w0 = 2*$pi*f/srate; cs = cos(w0); al = sin(w0)/(2*q);
+  a0 = 1+al;
+  c[0] = al/a0; c[1] = 0; c[2] = -al/a0; c[3] = -2*cs/a0; c[4] = (1-al)/a0;
+);
+function bq_run(c, s, x) local(y) (
+  y = c[0]*x + c[1]*s[0] + c[2]*s[1] - c[3]*s[2] - c[4]*s[3];
+  s[1] = s[0]; s[0] = x; s[3] = s[2]; s[2] = y;
+  y;
+);
+
+
+c1 = 0; c2 = 10;
+sA = 100; sB = 110; sC = 120; sD = 130; sE = 200; sF = 210; sG = 220; sH = 230;
+
+
+@slider
+loaded ? (
+  slider1 != last_mode ? (
+    slider1 < 14 ? load_preset(slider1);
+    last_mode = slider1;
+  );
+) : (
+  last_mode = slider1;
+  loaded = 1;
+);
+
+bq_hp(c1, min(slider2, srate*0.45), 0.7071);
+bq_hp(c2, min(slider4, srate*0.45), 0.7071);
+pa = slider3*0.01;
+aa = slider5*0.01;
+G = slider6 > 0.5 ? 12 : 4;
+og = exp(slider7*0.115129254649702);
+
+
+@sample
+
+// left
+p = bq_run(c1, sA, spl0);
+h1 = p/(1 + G*abs(p));
+h1 = bq_run(c1, sB, h1);
+a = bq_run(c2, sC, spl0);
+h2 = a/(1 + G*abs(a));
+h2 = bq_run(c2, sD, h2);
+oL = spl0 + pa*h1 + aa*h2;
+// right
+p = bq_run(c1, sE, spl1);
+h1 = p/(1 + G*abs(p));
+h1 = bq_run(c1, sF, h1);
+a = bq_run(c2, sG, spl1);
+h2 = a/(1 + G*abs(a));
+h2 = bq_run(c2, sH, h2);
+oR = spl1 + pa*h1 + aa*h2;
+spl0 = oL*og;
+spl1 = oR*og;
+

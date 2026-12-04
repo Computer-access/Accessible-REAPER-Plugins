@@ -1,0 +1,126 @@
+desc:Accessible Warmth Saturator
+tags:accessible saturation warmth vocal
+author:Accessible JS Plugins
+version:5.1
+
+slider1:0<0,15,1{Subtle Warmth,Vocal - Gentle Warmth,Vocal - Tape Glow,Vocal - Tube Presence,Narration - Slight Warmth,Podcast - Rich Voice,Drums - Tape Punch,Drums - Crunch,Guitar - Warm Break-up,Sitar - Rich Overtones,Bass - Thickener,Piano - Soft Warmth,Mix - Tape Glue,Heavy Saturation,Lo-Fi Dirty,Custom}>Preset
+slider2:0<0,2,1{Soft tube,Tape,Warm even harmonics}>Type
+slider3:4<0,24,0.5>Drive (dB)
+slider4:14000<2000,20000,100:log>Tone (Hz)
+slider5:40<0,100,1>Mix (percent)
+slider6:0<-12,12,0.5>Output trim (dB)
+
+@init
+ext_noinit = 1;
+prs = 4000000;
+prs[0] = 0;
+prs[1] = 4;
+prs[2] = 14000;
+prs[3] = 40;
+prs[4] = 0;
+prs[5] = 6;
+prs[6] = 12000;
+prs[7] = 45;
+prs[8] = 1;
+prs[9] = 8;
+prs[10] = 10000;
+prs[11] = 50;
+prs[12] = 2;
+prs[13] = 8;
+prs[14] = 12000;
+prs[15] = 45;
+prs[16] = 0;
+prs[17] = 3;
+prs[18] = 10000;
+prs[19] = 35;
+prs[20] = 1;
+prs[21] = 6;
+prs[22] = 9000;
+prs[23] = 45;
+prs[24] = 1;
+prs[25] = 10;
+prs[26] = 12000;
+prs[27] = 60;
+prs[28] = 0;
+prs[29] = 16;
+prs[30] = 9000;
+prs[31] = 50;
+prs[32] = 2;
+prs[33] = 12;
+prs[34] = 8000;
+prs[35] = 60;
+prs[36] = 2;
+prs[37] = 8;
+prs[38] = 12000;
+prs[39] = 50;
+prs[40] = 1;
+prs[41] = 10;
+prs[42] = 5000;
+prs[43] = 60;
+prs[44] = 0;
+prs[45] = 4;
+prs[46] = 14000;
+prs[47] = 40;
+prs[48] = 1;
+prs[49] = 5;
+prs[50] = 16000;
+prs[51] = 40;
+prs[52] = 0;
+prs[53] = 20;
+prs[54] = 8000;
+prs[55] = 100;
+prs[56] = 2;
+prs[57] = 22;
+prs[58] = 5000;
+prs[59] = 100;
+function load_preset(m) local(i) (
+  i = m*4;
+  slider2 = prs[i+0];
+  slider3 = prs[i+1];
+  slider4 = prs[i+2];
+  slider5 = prs[i+3];
+  sliderchange(30);
+);
+
+function ws(x, t) (
+  t < 0.5 ? (
+    x/(1 + abs(x));
+  ) : t < 1.5 ? (
+    abs(x) > 3 ? (x > 0 ? 1 : -1) : x*(27 + x*x)/(27 + 9*x*x);
+  ) : (
+    (x + 0.3)/(1 + abs(x + 0.3)) - 0.3/1.3;
+  );
+);
+
+
+@slider
+loaded ? (
+  slider1 != last_mode ? (
+    slider1 < 15 ? load_preset(slider1);
+    last_mode = slider1;
+  );
+) : (
+  last_mode = slider1;
+  loaded = 1;
+);
+
+g = exp(slider3*0.115129254649702);
+comp = 1/sqrt(g);
+wtype = slider2;
+lpa = 1 - exp(-2*$pi*min(slider4, srate*0.45)/srate);
+dcr = 1 - exp(-2*$pi*15/srate);
+mixv = slider5*0.01;
+og = exp(slider6*0.115129254649702);
+
+
+@sample
+
+yL = ws(spl0*g, wtype)*comp;
+lpL += lpa*(yL - lpL); yL = lpL;
+dcL += dcr*(yL - dcL); yL = yL - dcL;
+yR = ws(spl1*g, wtype)*comp;
+lpR += lpa*(yR - lpR); yR = lpR;
+dcR += dcr*(yR - dcR); yR = yR - dcR;
+spl0 = (spl0*(1 - mixv) + yL*mixv)*og;
+spl1 = (spl1*(1 - mixv) + yR*mixv)*og;
+

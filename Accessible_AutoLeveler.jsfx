@@ -1,0 +1,134 @@
+desc:Accessible Auto Leveler (Voice Rider)
+tags:accessible dynamics leveler vocal
+author:Accessible JS Plugins
+version:5.1
+
+slider1:0<0,13,1{Voice - Gentle,Voice - Medium,Voice - Strong Even,Narration - Audiobook Smooth,Narration - Even Phrases,Podcast - Single Speaker,Podcast - Multiple Speakers,Interview - Quiet and Loud Guests,Lecture - Distance Changes,Presentation - Fast Leveler,Singing - Very Gentle,Quiet Recording Lift,Loud Recording Tame,Custom}>Preset
+slider2:-20<-40,-6,0.5>Target level (dB)
+slider3:6<0,24,0.5>Maximum boost (dB)
+slider4:6<0,24,0.5>Maximum cut (dB)
+slider5:1000<100,5000,10:log>Response time (ms)
+slider6:-55<-80,-30,0.5>Hold below (dB)
+slider7:0<-24,24,0.1>Gain change readout (dB)
+
+@init
+ext_noinit = 1;
+prs = 4000000;
+prs[0] = -20;
+prs[1] = 6;
+prs[2] = 6;
+prs[3] = 1000;
+prs[4] = -55;
+prs[5] = -20;
+prs[6] = 9;
+prs[7] = 9;
+prs[8] = 600;
+prs[9] = -55;
+prs[10] = -18;
+prs[11] = 12;
+prs[12] = 12;
+prs[13] = 350;
+prs[14] = -52;
+prs[15] = -22;
+prs[16] = 8;
+prs[17] = 8;
+prs[18] = 1500;
+prs[19] = -58;
+prs[20] = -20;
+prs[21] = 10;
+prs[22] = 10;
+prs[23] = 800;
+prs[24] = -55;
+prs[25] = -20;
+prs[26] = 9;
+prs[27] = 9;
+prs[28] = 700;
+prs[29] = -55;
+prs[30] = -20;
+prs[31] = 12;
+prs[32] = 12;
+prs[33] = 400;
+prs[34] = -52;
+prs[35] = -20;
+prs[36] = 15;
+prs[37] = 12;
+prs[38] = 500;
+prs[39] = -55;
+prs[40] = -22;
+prs[41] = 14;
+prs[42] = 10;
+prs[43] = 900;
+prs[44] = -58;
+prs[45] = -20;
+prs[46] = 12;
+prs[47] = 12;
+prs[48] = 250;
+prs[49] = -50;
+prs[50] = -18;
+prs[51] = 4;
+prs[52] = 4;
+prs[53] = 2000;
+prs[54] = -55;
+prs[55] = -24;
+prs[56] = 18;
+prs[57] = 3;
+prs[58] = 1200;
+prs[59] = -60;
+prs[60] = -18;
+prs[61] = 3;
+prs[62] = 15;
+prs[63] = 600;
+prs[64] = -50;
+function load_preset(m) local(i) (
+  i = m*5;
+  slider2 = prs[i+0];
+  slider3 = prs[i+1];
+  slider4 = prs[i+2];
+  slider5 = prs[i+3];
+  slider6 = prs[i+4];
+  sliderchange(62);
+);
+
+gdb = 0;
+
+
+@slider
+loaded ? (
+  slider1 != last_mode ? (
+    slider1 < 13 ? load_preset(slider1);
+    last_mode = slider1;
+  );
+) : (
+  last_mode = slider1;
+  loaded = 1;
+);
+
+c200 = 1 - exp(-1/(0.2*srate));
+rc = 1 - exp(-1/(slider5*0.001*srate));
+tgt = slider2; bst = slider3; cutm = slider4; flr = slider6;
+
+
+@block
+
+cnt += samplesblock;
+cnt > srate*0.2 ? (
+  slider7 = gdb;
+  sliderchange(64);
+  cnt = 0;
+);
+
+
+@sample
+
+msq += ((spl0*spl0 + spl1*spl1)*0.5 - msq)*c200;
+lvl = 10*log10(msq + 0.0000000000001);
+lvl > flr ? (
+  des = tgt - lvl;
+  des > bst ? des = bst;
+  des < -cutm ? des = -cutm;
+  gdb += (des - gdb)*rc;
+);
+gl = exp(gdb*0.115129254649702);
+spl0 *= gl;
+spl1 *= gl;
+

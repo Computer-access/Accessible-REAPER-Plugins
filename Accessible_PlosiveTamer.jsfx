@@ -1,0 +1,172 @@
+desc:Accessible Plosive Tamer (Pop Reducer)
+tags:accessible dynamics plosive pop vocal
+author:Accessible JS Plugins
+version:5.1
+
+slider1:0<0,11,1{Vocal - Light Pop Control,Vocal - Medium Pop Control,Vocal - Strong Pop Control,Podcast - Close Mic,Narration - Close Mic,Male Deep Voice,Female Voice,Singing - Gentle,Wind Gust Reduction,Mic Handling Thump,Extreme Pops Rescue,Custom}>Preset
+slider2:120<60,300,5>Pop frequency (Hz)
+slider3:-20<-60,0,0.5>Threshold (dB)
+slider4:3<1.5,20,0.1>Strength (ratio)
+slider5:8<0,30,0.5>Maximum reduction (dB)
+slider6:60<10,300,1:log>Release (ms)
+slider7:0<0,1,1{Off,On}>Listen to the removed pops
+slider8:0<0,30,0.1>Reduction readout (dB)
+
+@init
+ext_noinit = 1;
+prs = 4000000;
+prs[0] = 120;
+prs[1] = -20;
+prs[2] = 3;
+prs[3] = 8;
+prs[4] = 120;
+prs[5] = -24;
+prs[6] = 4;
+prs[7] = 12;
+prs[8] = 120;
+prs[9] = -28;
+prs[10] = 6;
+prs[11] = 18;
+prs[12] = 130;
+prs[13] = -26;
+prs[14] = 5;
+prs[15] = 14;
+prs[16] = 120;
+prs[17] = -26;
+prs[18] = 4;
+prs[19] = 12;
+prs[20] = 100;
+prs[21] = -22;
+prs[22] = 4;
+prs[23] = 12;
+prs[24] = 160;
+prs[25] = -24;
+prs[26] = 4;
+prs[27] = 12;
+prs[28] = 110;
+prs[29] = -18;
+prs[30] = 3;
+prs[31] = 8;
+prs[32] = 180;
+prs[33] = -30;
+prs[34] = 6;
+prs[35] = 20;
+prs[36] = 90;
+prs[37] = -30;
+prs[38] = 6;
+prs[39] = 18;
+prs[40] = 140;
+prs[41] = -32;
+prs[42] = 10;
+prs[43] = 24;
+function load_preset(m) local(i) (
+  i = m*4;
+  slider2 = prs[i+0];
+  slider3 = prs[i+1];
+  slider4 = prs[i+2];
+  slider5 = prs[i+3];
+  sliderchange(30);
+);
+
+// type 0 peak, 1 low shelf, 2 high shelf
+function bq_set(c, type, f, db, q) local(A,w0,cs,sn,al,a0,sA) (
+  f = min(f, srate*0.45);
+  A = exp(db*0.0575646273248511);
+  w0 = 2*$pi*f/srate; cs = cos(w0); sn = sin(w0);
+  type == 0 ? (
+    al = sn/(2*q);
+    a0 = 1+al/A;
+    c[0] = (1+al*A)/a0; c[1] = -2*cs/a0; c[2] = (1-al*A)/a0; c[3] = -2*cs/a0; c[4] = (1-al/A)/a0;
+  ) : type == 1 ? (
+    sA = sqrt(A)*sn*1.41421356237;
+    a0 = (A+1)+(A-1)*cs+sA;
+    c[0] = A*((A+1)-(A-1)*cs+sA)/a0;
+    c[1] = 2*A*((A-1)-(A+1)*cs)/a0;
+    c[2] = A*((A+1)-(A-1)*cs-sA)/a0;
+    c[3] = -2*((A-1)+(A+1)*cs)/a0;
+    c[4] = ((A+1)+(A-1)*cs-sA)/a0;
+  ) : (
+    sA = sqrt(A)*sn*1.41421356237;
+    a0 = (A+1)-(A-1)*cs+sA;
+    c[0] = A*((A+1)+(A-1)*cs+sA)/a0;
+    c[1] = -2*A*((A-1)+(A+1)*cs)/a0;
+    c[2] = A*((A+1)+(A-1)*cs-sA)/a0;
+    c[3] = 2*((A-1)-(A+1)*cs)/a0;
+    c[4] = ((A+1)-(A-1)*cs-sA)/a0;
+  );
+);
+function bq_lp(c, f, q) local(w0,cs,al,a0) (
+  w0 = 2*$pi*f/srate; cs = cos(w0); al = sin(w0)/(2*q);
+  a0 = 1+al;
+  c[0] = (1-cs)*0.5/a0; c[1] = (1-cs)/a0; c[2] = (1-cs)*0.5/a0; c[3] = -2*cs/a0; c[4] = (1-al)/a0;
+);
+function bq_hp(c, f, q) local(w0,cs,al,a0) (
+  w0 = 2*$pi*f/srate; cs = cos(w0); al = sin(w0)/(2*q);
+  a0 = 1+al;
+  c[0] = (1+cs)*0.5/a0; c[1] = -(1+cs)/a0; c[2] = (1+cs)*0.5/a0; c[3] = -2*cs/a0; c[4] = (1-al)/a0;
+);
+function bq_bp(c, f, q) local(w0,cs,al,a0) (
+  w0 = 2*$pi*f/srate; cs = cos(w0); al = sin(w0)/(2*q);
+  a0 = 1+al;
+  c[0] = al/a0; c[1] = 0; c[2] = -al/a0; c[3] = -2*cs/a0; c[4] = (1-al)/a0;
+);
+function bq_run(c, s, x) local(y) (
+  y = c[0]*x + c[1]*s[0] + c[2]*s[1] - c[3]*s[2] - c[4]*s[3];
+  s[1] = s[0]; s[0] = x; s[3] = s[2]; s[2] = y;
+  y;
+);
+
+
+lc = 0; sbL = 20; sbR = 40;
+
+
+@slider
+loaded ? (
+  slider1 != last_mode ? (
+    slider1 < 11 ? load_preset(slider1);
+    last_mode = slider1;
+  );
+) : (
+  last_mode = slider1;
+  loaded = 1;
+);
+
+bq_lp(lc, min(slider2, srate*0.45), 0.7071);
+thr = slider3;
+ratio = slider4;
+maxr = slider5;
+ac = exp(-1/(0.001*srate));
+rc = exp(-1/(slider6*0.001*srate));
+dec = exp(-1/(0.005*srate));
+
+
+@block
+
+cnt += samplesblock;
+cnt > srate*0.2 ? (
+  slider8 = gmax;
+  sliderchange(128);
+  cnt = 0;
+  gmax = 0;
+);
+
+
+@sample
+
+lowL = bq_run(lc, sbL, spl0);
+lowR = bq_run(lc, sbR, spl1);
+d = max(abs(lowL), abs(lowR));
+env = d > env ? d : d + dec*(env - d);
+over = 20*log10(max(env, 0.000000001)) - thr;
+gr = over > 0 ? min(maxr, over*(1 - 1/ratio)) : 0;
+gs = gr > gs ? gr + ac*(gs - gr) : gr + rc*(gs - gr);
+gs > gmax ? gmax = gs;
+gain = exp(-gs*0.115129254649702);
+slider7 > 0.5 ? (
+  spl0 = lowL*(1 - gain);
+  spl1 = lowR*(1 - gain);
+) : (
+  spl0 = (spl0 - lowL) + lowL*gain;
+  spl1 = (spl1 - lowR) + lowR*gain;
+);
+

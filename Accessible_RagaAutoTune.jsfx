@@ -1,0 +1,950 @@
+desc:Accessible Raga AutoTune (pitch correction)
+tags:accessible pitch correction autotune raga indian carnatic hindustani vocal
+author:Accessible JS Plugins
+version:5.1
+about:
+  Raga AutoTune - monophonic pitch corrector for Indian music.
+  * Sa (tonic) + Equal / Just (Shruti) intonation
+  * 100 presets (Indian ragas, Western scales, auto-correction styles) - pick one first
+  * MIDI Follow mode and MIDI Learn mode to create your own scale
+  * MIDI Melody mode: the voice is re-pitched to the keys you play
+    (Natural = keeps your gamakas, Full Auto = fully follows the keys)
+  * Formant preserve + Throat Length (formant shift), PSOLA based
+  * Gamaka-preserving correction and Meend (glide) protection
+  * Indian-style vibrato: Light / Andolan / Kampita / Custom
+  * Tempo sync using Laya and Tala (matra based)
+  Mono / solo voice or instrument only. Insert on a vocal track.
+
+in_pin:Left
+in_pin:Right
+out_pin:Left
+out_pin:Right
+
+slider1:0<0,100,1{Manual (My Own Settings),[India] Bilawal / Shankarabharanam - Khayal,[India] Yaman / Kalyani - Khayal,[India] Yaman - Slow Alap (Male),[India] Yaman - Fast Taan (Female),[India] Kalyani - Carnatic Kriti,[India] Khamaj - Thumri,[India] Harikambhoji - Carnatic Kriti,[India] Kafi - Bhajan,[India] Kharaharapriya - Carnatic Kriti,[India] Bhimpalasi - Khayal,[India] Asavari / Natabhairavi - Khayal,[India] Darbari Kanada - Slow Alap (Male),[India] Bhairav - Khayal,[India] Mayamalavagowla - Carnatic Lessons,[India] Ahir Bhairav / Chakravakam - Khayal,[India] Todi - Khayal,[India] Shubhapantuvarali - Carnatic Kriti,[India] Purvi / Pantuvarali - Khayal,[India] Marwa - Slow Alap,[India] Puriya Dhanashree - Khayal,[India] Shree - Dhrupad Alap,[India] Lalit - Khayal,[India] Bhairavi - Thumri,[India] Hanumatodi - Carnatic Kriti,[India] Bhoopali / Mohanam - Khayal,[India] Mohanam - Carnatic Kriti,[India] Bhoopali - Devotional Bhajan,[India] Durga / Shuddha Saveri - Bhajan,[India] Malkauns / Hindolam - Slow Alap,[India] Hindolam - Carnatic Kriti,[India] Hamsadhwani - Carnatic Kriti,[India] Bihag - Khayal,[India] Charukesi - Carnatic Kriti,[India] Vachaspati - Carnatic Kriti,[India] Madhyamavati / Megh - Khayal,[India] Abhogi - Carnatic Kriti,[India] Desh - Thumri,[India] Bageshri - Thumri,[India] Kedar - Khayal,[India] Hameer - Khayal,[India] Chandrakauns - Slow Alap,[India] Kalavati - Khayal,[India] Jog - Thumri,[India] Tilak Kamod - Thumri,[India] Pilu - Ghazal / Thumri,[India] Keeravani - Carnatic Kriti,[India] Bairagi - Bhajan,[India] Sarang - Khayal,[India] Hindol - Khayal,[India] Rageshree - Khayal,[India] Gunakali - Dhrupad Alap,[India] Film Playback - Major Tight,[India] Film Playback - Yaman Tight,[India] Film Playback - Bhairavi Tight,[India] Film Playback - Kafi Soft,[India] Folk Lavani / Baul - Bhoopali,[India] Folk Dhun - Kafi,[India] Qawwali - Bhairavi,[India] Ghazal - Yaman Kalyan,[India] Ghazal - Bhairavi,[India] Kirtan / Bhajan - Bilawal,[India] Carnatic Alapana - Slow Free (Kalyani),[India] Carnatic Swara Kalpana - Fast (Shankarabharanam),[West] Major - Pop Polished,[West] Major - Natural Transparent,[West] Major - Opera / Classical,[West] Major - Choir / Ensemble,[West] Major - Country,[West] Major - R&B Smooth,[West] Major - Musical Theatre,[West] Natural Minor - Pop Ballad,[West] Natural Minor - Rock,[West] Natural Minor - Dark Trap Melodic,[West] Harmonic Minor - Classical,[West] Melodic Minor - Jazz,[West] Major Pentatonic - Folk / Acoustic,[West] Minor Pentatonic - Blues Rock,[West] Blues Scale - Soul / Blues,[West] Major Blues - Gospel,[West] Dorian - Funk / Jazz,[West] Mixolydian - Classic Rock,[West] Lydian - Cinematic / Dreamy,[West] Phrygian - Flamenco / Metal,[West] Phrygian Dominant - Spanish / Arabic,[West] Whole Tone - Dreamy / Experimental,[West] Diminished - Jazz Tension,[West] Hungarian Minor - Gypsy,[West] Locrian - Experimental,[West] Major - Hard Tune (Robot),[West] Natural Minor - Hard Tune (Robot),[Auto] Chromatic - Gentle Polish (Natural),[Auto] Chromatic - Studio Transparent,[Auto] Chromatic - Pop Tight,[Auto] Chromatic - Hard Tune (Robot Effect),[Auto] Chromatic - Rap Melodic,[Auto] Chromatic - Light Touch (Fix Only Bad Notes),[Auto] Chromatic - Slow Drift Fix (Long Notes),[Auto] Chromatic - Vibrato Friendly,[Auto] Chromatic - Fast Runs / Speech,[Auto] Chromatic - Instrument / Whistle}>Preset
+slider2:0<0,11,1{C,C#/Db,D,D#/Eb,E,F,F#/Gb,G,G#/Ab,A,A#/Bb,B}>Sa (root note)
+slider3:0<-50,50,1>Sa fine tune (cents)
+slider4:440<415,466,0.1>Reference A4 (Hz)
+slider5:0<0,1,1{Equal Temperament,Just Intonation (Shruti)}>Tuning
+slider6:100<0,100,1>Strength (percent)
+slider7:60<0,1000,1>Retune speed (ms)
+slider8:10<0,100,1>Tolerance (cents)
+slider9:50<0,100,1>Keep gamaka (percent)
+slider10:30<0,80,1>Hysteresis (cents)
+slider11:1<0,1,1{Off,On}>Meend protection
+slider12:6<2,30,0.5>Meend speed (semitones per second)
+slider13:1<0,1,1{Off,On}>Note Sa (S)
+slider14:0<0,1,1{Off,On}>Note komal Re (r)
+slider15:1<0,1,1{Off,On}>Note Re (R)
+slider16:0<0,1,1{Off,On}>Note komal Ga (g)
+slider17:1<0,1,1{Off,On}>Note Ga (G)
+slider18:1<0,1,1{Off,On}>Note Ma (m)
+slider19:0<0,1,1{Off,On}>Note tivra Ma (M)
+slider20:1<0,1,1{Off,On}>Note Pa (P)
+slider21:0<0,1,1{Off,On}>Note komal Dha (d)
+slider22:1<0,1,1{Off,On}>Note Dha (D)
+slider23:0<0,1,1{Off,On}>Note komal Ni (n)
+slider24:1<0,1,1{Off,On}>Note Ni (N)
+slider25:0<0,3,1{Wide (70-1100 Hz),Low Voice (70-450 Hz),Mid / Female (120-800 Hz),Custom Range}>Vocal range
+slider26:70<40,400,1>Lowest pitch (Hz)
+slider27:1000<300,2000,10>Highest pitch (Hz)
+slider28:60<0,100,1>Detect sensitivity (percent)
+slider29:-55<-80,-20,1>Noise gate (dB)
+slider30:100<0,100,1>Formant preserve (percent)
+slider31:0<-12,12,0.5>Throat length
+slider32:0<0,4,1{Off,Light (Khayal),Andolan (Slow Swing),Kampita (Shake),Custom}>Vibrato
+slider33:5<0.5,9,0.1>Vibrato rate (Hz)
+slider34:30<0,150,1>Vibrato depth (cents)
+slider35:250<0,2000,10>Vibrato delay (ms)
+slider36:300<10,2000,10>Vibrato fade-in (ms)
+slider37:25<0,100,1>Vibrato variation (percent)
+slider38:0<0,3,1{Off,Vibrato Rate,Retune Speed,Both}>Tempo sync
+slider39:1<0,3,1{Vilambit (x0.5),Madhya (x1),Drut (x2),Ati-Drut (x4)}>Laya
+slider40:0<0,7,1{Teentaal (16),Jhaptaal (10),Ektaal (12),Rupak (7),Dadra (6),Keherwa (8),Adi (8),Khanda Chapu (5)}>Tala
+slider41:1<0,5,1{0.5,1,2,3,4,6}>Vibrato cycles per matra
+slider42:2<0,4,1{1/16,1/8,1/4,1/2,1}>Retune time (matra)
+slider43:0<0,3,1{Off (Use Notes Above),Follow Held MIDI Notes (Snap),Learn Scale from MIDI Notes,Melody (Voice Follows MIDI Keys)}>MIDI mode
+slider44:0<0,1,1{-,CLEAR}>Clear MIDI notes
+slider45:1<0,1,1{Exact Note (voice sings the key),Nearest Octave (keeps voice register)}>Melody octave
+slider46:0<0,1,1{Hold Last Note,No Correction (Pass Through)}>No key held
+slider47:0<-24,24,1>Melody transpose (semitones)
+slider48:40<0,1000,1>Glide time (ms)
+slider49:2<0,12,1>Pitch bend range (semitones)
+slider50:0<0,1,1{Natural (keeps my gamakas),Full Auto (completely follows the keys)}>Correction style
+slider51:100<0,100,1>Mix (percent)
+slider52:0<-12,12,0.1>Output gain (dB)
+slider53:0<0,1,1{Active,Bypass}>Bypass
+
+@init
+ext_noinit = 1;
+pi2 = 2*$pi;
+LN2 = log(2);
+
+// ---------- memory map ----------
+DBS = 32768; DBM = DBS - 1;     // delay buffers
+DECS = 4096; DECM = DECS - 1;   // decimated analysis buffer
+bufL = 0;
+bufR = DBS;
+dec = 2*DBS;
+yarr = dec + DECS;
+darr = yarr + DECS;
+cmarr = darr + 2048;
+masks = cmarr + 2048;
+cet = masks + 32;
+cji = cet + 12;
+cents = cji + 12;
+chist = cents + 12;
+heldcnt = chist + 64;
+tabs = heldcnt + 16;
+sgc = tabs + 64;
+rname = sgc + 16;
+tnm = rname + 32;
+mstack = tnm + 16;      // MIDI note stack (last-note priority)
+gact = mstack + 32;     // PSOLA grain pool (24 grains)
+gs0 = gact + 32;
+grho = gs0 + 32;
+gLo = grho + 32;
+gage = gLo + 32;
+bufM = gage + 32;      // mono high-passed copy used to align grains
+presets = bufM + DBS;  // 100 presets x 16 values
+pname = presets + 128*16;
+
+// ---------- 100 presets ----------
+function pdef(q, a,b,c,d,e,f,g,h,k,l,m,n)
+( q[0]=a; q[1]=b; q[2]=c; q[3]=d; q[4]=e; q[5]=f; q[6]=g; q[7]=h; q[8]=k; q[9]=l; q[10]=m; q[11]=n; );
+pname[0] = "Manual (My Own Settings)";
+pdef(presets + 1*16, 2741, 1, 90, 88, 14, 70, 1, 5, 35, 0, 100, 0);
+pname[1] = "[India] Bilawal / Shankarabharanam - Khayal";
+pdef(presets + 2*16, 2773, 1, 90, 88, 14, 70, 1, 5, 35, 0, 100, 0);
+pname[2] = "[India] Yaman / Kalyani - Khayal";
+pdef(presets + 3*16, 2773, 1, 180, 75, 20, 85, 1, 4, 40, 0, 100, 1);
+pname[3] = "[India] Yaman - Slow Alap (Male)";
+pdef(presets + 4*16, 2773, 1, 28, 95, 10, 25, 0, 12, 20, 0, 100, 2);
+pname[4] = "[India] Yaman - Fast Taan (Female)";
+pdef(presets + 5*16, 2773, 1, 55, 92, 10, 55, 1, 7, 30, 0, 100, 0);
+pname[5] = "[India] Kalyani - Carnatic Kriti";
+pdef(presets + 6*16, 3765, 1, 120, 80, 16, 75, 1, 5, 35, 0, 100, 0);
+pname[6] = "[India] Khamaj - Thumri";
+pdef(presets + 7*16, 1717, 1, 55, 92, 10, 55, 1, 7, 30, 0, 100, 0);
+pname[7] = "[India] Harikambhoji - Carnatic Kriti";
+pdef(presets + 8*16, 1709, 1, 70, 90, 12, 55, 1, 6, 30, 0, 100, 0);
+pname[8] = "[India] Kafi - Bhajan";
+pdef(presets + 9*16, 1709, 1, 55, 92, 10, 55, 1, 7, 30, 0, 100, 0);
+pname[9] = "[India] Kharaharapriya - Carnatic Kriti";
+pdef(presets + 10*16, 1709, 1, 90, 88, 14, 70, 1, 5, 35, 0, 100, 0);
+pname[10] = "[India] Bhimpalasi - Khayal";
+pdef(presets + 11*16, 1453, 1, 90, 88, 14, 70, 1, 5, 35, 0, 100, 0);
+pname[11] = "[India] Asavari / Natabhairavi - Khayal";
+pdef(presets + 12*16, 1453, 1, 180, 75, 20, 85, 1, 4, 40, 0, 100, 1);
+pname[12] = "[India] Darbari Kanada - Slow Alap (Male)";
+pdef(presets + 13*16, 2483, 1, 90, 88, 14, 70, 1, 5, 35, 0, 100, 0);
+pname[13] = "[India] Bhairav - Khayal";
+pdef(presets + 14*16, 2483, 1, 55, 92, 10, 55, 1, 7, 30, 0, 100, 0);
+pname[14] = "[India] Mayamalavagowla - Carnatic Lessons";
+pdef(presets + 15*16, 1715, 1, 90, 88, 14, 70, 1, 5, 35, 0, 100, 0);
+pname[15] = "[India] Ahir Bhairav / Chakravakam - Khayal";
+pdef(presets + 16*16, 2507, 1, 90, 88, 14, 70, 1, 5, 35, 0, 100, 0);
+pname[16] = "[India] Todi - Khayal";
+pdef(presets + 17*16, 2507, 1, 55, 92, 10, 55, 1, 7, 30, 0, 100, 0);
+pname[17] = "[India] Shubhapantuvarali - Carnatic Kriti";
+pdef(presets + 18*16, 2515, 1, 90, 88, 14, 70, 1, 5, 35, 0, 100, 0);
+pname[18] = "[India] Purvi / Pantuvarali - Khayal";
+pdef(presets + 19*16, 2643, 1, 180, 75, 20, 85, 1, 4, 40, 0, 100, 0);
+pname[19] = "[India] Marwa - Slow Alap";
+pdef(presets + 20*16, 2515, 1, 90, 88, 14, 70, 1, 5, 35, 0, 100, 0);
+pname[20] = "[India] Puriya Dhanashree - Khayal";
+pdef(presets + 21*16, 2515, 1, 180, 75, 20, 85, 1, 4, 40, 0, 100, 0);
+pname[21] = "[India] Shree - Dhrupad Alap";
+pdef(presets + 22*16, 2419, 1, 90, 88, 14, 70, 1, 5, 35, 0, 100, 0);
+pname[22] = "[India] Lalit - Khayal";
+pdef(presets + 23*16, 1451, 1, 120, 80, 16, 75, 1, 5, 35, 0, 100, 0);
+pname[23] = "[India] Bhairavi - Thumri";
+pdef(presets + 24*16, 1451, 1, 55, 92, 10, 55, 1, 7, 30, 0, 100, 0);
+pname[24] = "[India] Hanumatodi - Carnatic Kriti";
+pdef(presets + 25*16, 661, 1, 90, 88, 14, 70, 1, 5, 35, 0, 100, 0);
+pname[25] = "[India] Bhoopali / Mohanam - Khayal";
+pdef(presets + 26*16, 661, 1, 55, 92, 10, 55, 1, 7, 30, 0, 100, 0);
+pname[26] = "[India] Mohanam - Carnatic Kriti";
+pdef(presets + 27*16, 661, 1, 70, 90, 12, 55, 1, 6, 30, 0, 100, 0);
+pname[27] = "[India] Bhoopali - Devotional Bhajan";
+pdef(presets + 28*16, 677, 1, 70, 90, 12, 55, 1, 6, 30, 0, 100, 0);
+pname[28] = "[India] Durga / Shuddha Saveri - Bhajan";
+pdef(presets + 29*16, 1321, 1, 180, 75, 20, 85, 1, 4, 40, 0, 100, 0);
+pname[29] = "[India] Malkauns / Hindolam - Slow Alap";
+pdef(presets + 30*16, 1321, 1, 55, 92, 10, 55, 1, 7, 30, 0, 100, 0);
+pname[30] = "[India] Hindolam - Carnatic Kriti";
+pdef(presets + 31*16, 2197, 1, 55, 92, 10, 55, 1, 7, 30, 0, 100, 0);
+pname[31] = "[India] Hamsadhwani - Carnatic Kriti";
+pdef(presets + 32*16, 2805, 1, 90, 88, 14, 70, 1, 5, 35, 0, 100, 0);
+pname[32] = "[India] Bihag - Khayal";
+pdef(presets + 33*16, 1461, 1, 55, 92, 10, 55, 1, 7, 30, 0, 100, 0);
+pname[33] = "[India] Charukesi - Carnatic Kriti";
+pdef(presets + 34*16, 1749, 1, 55, 92, 10, 55, 1, 7, 30, 0, 100, 0);
+pname[34] = "[India] Vachaspati - Carnatic Kriti";
+pdef(presets + 35*16, 1189, 1, 90, 88, 14, 70, 1, 5, 35, 0, 100, 0);
+pname[35] = "[India] Madhyamavati / Megh - Khayal";
+pdef(presets + 36*16, 557, 1, 55, 92, 10, 55, 1, 7, 30, 0, 100, 0);
+pname[36] = "[India] Abhogi - Carnatic Kriti";
+pdef(presets + 37*16, 3765, 1, 120, 80, 16, 75, 1, 5, 35, 0, 100, 0);
+pname[37] = "[India] Desh - Thumri";
+pdef(presets + 38*16, 1709, 1, 120, 80, 16, 75, 1, 5, 35, 0, 100, 0);
+pname[38] = "[India] Bageshri - Thumri";
+pdef(presets + 39*16, 2805, 1, 90, 88, 14, 70, 1, 5, 35, 0, 100, 0);
+pname[39] = "[India] Kedar - Khayal";
+pdef(presets + 40*16, 3829, 1, 90, 88, 14, 70, 1, 5, 35, 0, 100, 0);
+pname[40] = "[India] Hameer - Khayal";
+pdef(presets + 41*16, 2345, 1, 180, 75, 20, 85, 1, 4, 40, 0, 100, 0);
+pname[41] = "[India] Chandrakauns - Slow Alap";
+pdef(presets + 42*16, 1681, 1, 90, 88, 14, 70, 1, 5, 35, 0, 100, 0);
+pname[42] = "[India] Kalavati - Khayal";
+pdef(presets + 43*16, 1209, 1, 120, 80, 16, 75, 1, 5, 35, 0, 100, 0);
+pname[43] = "[India] Jog - Thumri";
+pdef(presets + 44*16, 3765, 1, 120, 80, 16, 75, 1, 5, 35, 0, 100, 0);
+pname[44] = "[India] Tilak Kamod - Thumri";
+pdef(presets + 45*16, 4031, 1, 120, 80, 16, 75, 1, 5, 35, 0, 100, 0);
+pname[45] = "[India] Pilu - Ghazal / Thumri";
+pdef(presets + 46*16, 2477, 1, 55, 92, 10, 55, 1, 7, 30, 0, 100, 0);
+pname[46] = "[India] Keeravani - Carnatic Kriti";
+pdef(presets + 47*16, 1187, 1, 70, 90, 12, 55, 1, 6, 30, 0, 100, 0);
+pname[47] = "[India] Bairagi - Bhajan";
+pdef(presets + 48*16, 3237, 1, 90, 88, 14, 70, 1, 5, 35, 0, 100, 0);
+pname[48] = "[India] Sarang - Khayal";
+pdef(presets + 49*16, 2641, 1, 90, 88, 14, 70, 1, 5, 35, 0, 100, 0);
+pname[49] = "[India] Hindol - Khayal";
+pdef(presets + 50*16, 1589, 1, 90, 88, 14, 70, 1, 5, 35, 0, 100, 0);
+pname[50] = "[India] Rageshree - Khayal";
+pdef(presets + 51*16, 419, 1, 180, 75, 20, 85, 1, 4, 40, 0, 100, 0);
+pname[51] = "[India] Gunakali - Dhrupad Alap";
+pdef(presets + 52*16, 2741, 0, 35, 96, 8, 35, 1, 8, 25, 0, 100, 0);
+pname[52] = "[India] Film Playback - Major Tight";
+pdef(presets + 53*16, 2773, 0, 35, 96, 8, 35, 1, 8, 25, 0, 100, 0);
+pname[53] = "[India] Film Playback - Yaman Tight";
+pdef(presets + 54*16, 1451, 0, 35, 96, 8, 35, 1, 8, 25, 0, 100, 0);
+pname[54] = "[India] Film Playback - Bhairavi Tight";
+pdef(presets + 55*16, 1709, 0, 35, 96, 8, 35, 1, 8, 25, 0, 100, 0);
+pname[55] = "[India] Film Playback - Kafi Soft";
+pdef(presets + 56*16, 661, 0, 110, 70, 22, 80, 1, 5, 40, 0, 100, 0);
+pname[56] = "[India] Folk Lavani / Baul - Bhoopali";
+pdef(presets + 57*16, 1709, 0, 110, 70, 22, 80, 1, 5, 40, 0, 100, 0);
+pname[57] = "[India] Folk Dhun - Kafi";
+pdef(presets + 58*16, 1451, 1, 120, 80, 16, 75, 1, 5, 35, 0, 100, 0);
+pname[58] = "[India] Qawwali - Bhairavi";
+pdef(presets + 59*16, 2773, 1, 120, 80, 16, 75, 1, 5, 35, 0, 100, 0);
+pname[59] = "[India] Ghazal - Yaman Kalyan";
+pdef(presets + 60*16, 1451, 1, 120, 80, 16, 75, 1, 5, 35, 0, 100, 0);
+pname[60] = "[India] Ghazal - Bhairavi";
+pdef(presets + 61*16, 2741, 1, 70, 90, 12, 55, 1, 6, 30, 0, 100, 0);
+pname[61] = "[India] Kirtan / Bhajan - Bilawal";
+pdef(presets + 62*16, 2773, 1, 200, 70, 22, 88, 1, 4, 45, 2, 100, 0);
+pname[62] = "[India] Carnatic Alapana - Slow Free (Kalyani)";
+pdef(presets + 63*16, 2741, 1, 28, 95, 10, 25, 0, 12, 20, 0, 100, 0);
+pname[63] = "[India] Carnatic Swara Kalpana - Fast (Shankarabharanam)";
+pdef(presets + 64*16, 2741, 0, 40, 95, 8, 30, 1, 10, 20, 0, 100, 0);
+pname[64] = "[West] Major - Pop Polished";
+pdef(presets + 65*16, 2741, 0, 140, 70, 20, 65, 1, 8, 35, 0, 100, 0);
+pname[65] = "[West] Major - Natural Transparent";
+pdef(presets + 66*16, 2741, 0, 100, 82, 12, 70, 1, 5, 35, 1, 100, 0);
+pname[66] = "[West] Major - Opera / Classical";
+pdef(presets + 67*16, 2741, 0, 130, 80, 12, 50, 1, 5, 35, 0, 100, 0);
+pname[67] = "[West] Major - Choir / Ensemble";
+pdef(presets + 68*16, 2741, 0, 70, 85, 12, 55, 1, 7, 30, 0, 100, 0);
+pname[68] = "[West] Major - Country";
+pdef(presets + 69*16, 2741, 0, 95, 80, 14, 75, 1, 6, 35, 0, 100, 0);
+pname[69] = "[West] Major - R&B Smooth";
+pdef(presets + 70*16, 2741, 0, 100, 82, 12, 70, 1, 5, 35, 1, 100, 0);
+pname[70] = "[West] Major - Musical Theatre";
+pdef(presets + 71*16, 1453, 0, 40, 95, 8, 30, 1, 10, 20, 0, 100, 0);
+pname[71] = "[West] Natural Minor - Pop Ballad";
+pdef(presets + 72*16, 1453, 0, 65, 88, 10, 45, 1, 8, 25, 0, 100, 0);
+pname[72] = "[West] Natural Minor - Rock";
+pdef(presets + 73*16, 1453, 0, 15, 100, 3, 10, 0, 12, 10, 0, 100, 0);
+pname[73] = "[West] Natural Minor - Dark Trap Melodic";
+pdef(presets + 74*16, 2477, 0, 100, 82, 12, 70, 1, 5, 35, 1, 100, 0);
+pname[74] = "[West] Harmonic Minor - Classical";
+pdef(presets + 75*16, 2733, 0, 110, 70, 18, 75, 1, 6, 40, 0, 100, 0);
+pname[75] = "[West] Melodic Minor - Jazz";
+pdef(presets + 76*16, 661, 0, 140, 70, 20, 65, 1, 8, 35, 0, 100, 0);
+pname[76] = "[West] Major Pentatonic - Folk / Acoustic";
+pdef(presets + 77*16, 1193, 0, 65, 88, 10, 45, 1, 8, 25, 0, 100, 0);
+pname[77] = "[West] Minor Pentatonic - Blues Rock";
+pdef(presets + 78*16, 1257, 0, 95, 80, 14, 75, 1, 6, 35, 0, 100, 0);
+pname[78] = "[West] Blues Scale - Soul / Blues";
+pdef(presets + 79*16, 669, 0, 85, 82, 14, 70, 1, 5, 35, 1, 100, 0);
+pname[79] = "[West] Major Blues - Gospel";
+pdef(presets + 80*16, 1709, 0, 110, 70, 18, 75, 1, 6, 40, 0, 100, 0);
+pname[80] = "[West] Dorian - Funk / Jazz";
+pdef(presets + 81*16, 1717, 0, 65, 88, 10, 45, 1, 8, 25, 0, 100, 0);
+pname[81] = "[West] Mixolydian - Classic Rock";
+pdef(presets + 82*16, 2773, 0, 140, 70, 20, 65, 1, 8, 35, 0, 100, 0);
+pname[82] = "[West] Lydian - Cinematic / Dreamy";
+pdef(presets + 83*16, 1451, 0, 65, 88, 10, 45, 1, 8, 25, 0, 100, 0);
+pname[83] = "[West] Phrygian - Flamenco / Metal";
+pdef(presets + 84*16, 1459, 0, 95, 80, 14, 75, 1, 6, 35, 0, 100, 0);
+pname[84] = "[West] Phrygian Dominant - Spanish / Arabic";
+pdef(presets + 85*16, 1365, 0, 140, 70, 20, 65, 1, 8, 35, 0, 100, 0);
+pname[85] = "[West] Whole Tone - Dreamy / Experimental";
+pdef(presets + 86*16, 1755, 0, 110, 70, 18, 75, 1, 6, 40, 0, 100, 0);
+pname[86] = "[West] Diminished - Jazz Tension";
+pdef(presets + 87*16, 2509, 0, 95, 80, 14, 75, 1, 6, 35, 0, 100, 0);
+pname[87] = "[West] Hungarian Minor - Gypsy";
+pdef(presets + 88*16, 1387, 0, 140, 70, 20, 65, 1, 8, 35, 0, 100, 0);
+pname[88] = "[West] Locrian - Experimental";
+pdef(presets + 89*16, 2741, 0, 10, 100, 0, 0, 0, 12, 5, 0, 100, 0);
+pname[89] = "[West] Major - Hard Tune (Robot)";
+pdef(presets + 90*16, 1453, 0, 10, 100, 0, 0, 0, 12, 5, 0, 100, 0);
+pname[90] = "[West] Natural Minor - Hard Tune (Robot)";
+pdef(presets + 91*16, 4095, 0, 160, 65, 18, 65, 1, 8, 35, 0, 100, 0);
+pname[91] = "[Auto] Chromatic - Gentle Polish (Natural)";
+pdef(presets + 92*16, 4095, 0, 140, 70, 20, 65, 1, 8, 35, 0, 100, 0);
+pname[92] = "[Auto] Chromatic - Studio Transparent";
+pdef(presets + 93*16, 4095, 0, 40, 95, 8, 30, 1, 10, 20, 0, 100, 0);
+pname[93] = "[Auto] Chromatic - Pop Tight";
+pdef(presets + 94*16, 4095, 0, 10, 100, 0, 0, 0, 12, 5, 0, 100, 0);
+pname[94] = "[Auto] Chromatic - Hard Tune (Robot Effect)";
+pdef(presets + 95*16, 4095, 0, 15, 100, 3, 10, 0, 12, 10, 0, 100, 0);
+pname[95] = "[Auto] Chromatic - Rap Melodic";
+pdef(presets + 96*16, 4095, 0, 200, 50, 30, 80, 1, 6, 40, 0, 100, 0);
+pname[96] = "[Auto] Chromatic - Light Touch (Fix Only Bad Notes)";
+pdef(presets + 97*16, 4095, 0, 300, 60, 25, 75, 1, 5, 45, 0, 100, 0);
+pname[97] = "[Auto] Chromatic - Slow Drift Fix (Long Notes)";
+pdef(presets + 98*16, 4095, 0, 120, 80, 15, 90, 1, 6, 35, 0, 100, 0);
+pname[98] = "[Auto] Chromatic - Vibrato Friendly";
+pdef(presets + 99*16, 4095, 0, 25, 95, 8, 20, 0, 14, 15, 0, 100, 0);
+pname[99] = "[Auto] Chromatic - Fast Runs / Speech";
+pdef(presets + 100*16, 4095, 0, 30, 95, 6, 20, 0, 14, 20, 0, 100, 0);
+pname[100] = "[Auto] Chromatic - Instrument / Whistle";
+
+tnm[0]="C"; tnm[1]="C#"; tnm[2]="D"; tnm[3]="D#"; tnm[4]="E"; tnm[5]="F";
+tnm[6]="F#"; tnm[7]="G"; tnm[8]="G#"; tnm[9]="A"; tnm[10]="A#"; tnm[11]="B";
+
+// sargam letters S r R g G m M P d D n N
+sgc[0]=83; sgc[1]=114; sgc[2]=82; sgc[3]=103; sgc[4]=71; sgc[5]=109;
+sgc[6]=77; sgc[7]=80;  sgc[8]=100; sgc[9]=68; sgc[10]=110; sgc[11]=78;
+
+// ---------- tuning tables (cents above Sa) ----------
+i = 0; loop(12, cet[i] = i*100; i += 1);
+cji[0]=0;       cji[1]=111.73;  cji[2]=203.91;  cji[3]=315.64;
+cji[4]=386.31;  cji[5]=498.04;  cji[6]=590.22;  cji[7]=701.96;
+cji[8]=813.69;  cji[9]=884.36;  cji[10]=996.09; cji[11]=1088.27;
+
+// ---------- small tables ----------
+tlay = tabs;        tlay[0]=0.5; tlay[1]=1; tlay[2]=2; tlay[3]=4;
+tcyc = tabs + 4;    tcyc[0]=0.5; tcyc[1]=1; tcyc[2]=2; tcyc[3]=3; tcyc[4]=4; tcyc[5]=6;
+tfrac = tabs + 10;  tfrac[0]=0.0625; tfrac[1]=0.125; tfrac[2]=0.25; tfrac[3]=0.5; tfrac[4]=1;
+ttala = tabs + 16;  ttala[0]=16; ttala[1]=10; ttala[2]=12; ttala[3]=7; ttala[4]=6; ttala[5]=8; ttala[6]=8; ttala[7]=5;
+thzmin = tabs + 24; thzmin[0]=70; thzmin[1]=70;  thzmin[2]=120; thzmin[3]=70;
+thzmax = tabs + 28; thzmax[0]=1100; thzmax[1]=450; thzmax[2]=800; thzmax[3]=1000;
+
+// ---------- timing constants ----------
+D = max(1, floor(srate/16000 + 0.5));      // decimation factor for pitch analysis
+fsd = srate/D;
+hopD = max(8, floor(0.005*fsd + 0.5));     // ~5 ms analysis hop
+hop_sec = hopD*D/srate;
+hpc = 1 - exp(-pi2*50/srate);
+envrel = exp(-1/(0.06*srate));
+Ld = floor(0.036*srate) + 2;   // fixed latency (reported to REAPER via PDC)
+pdc_delay = Ld; pdc_bot_ch = 0; pdc_top_ch = 2;
+kv = 1 - exp(-1/(0.02*srate));
+kvb = 1 - exp(-1/(0.010*srate));
+kq = 1 - exp(-1/(0.008*srate));
+
+// ---------- state ----------
+win = 0.025*srate; win_t = win;
+wp = 0; ph1 = 0; ph2 = 0.5;
+sh = 0; goal = 0;
+c = 0; Tsm = 0.005;
+unv_cnt = 100; pv = 0;
+cur_k = -9999; lastbk = -9999;
+lastsel = -2; lastmode = 0; learn_first = 0;
+mcnt = 0; lastmel = -1; mel_bend = 0; mel_note = -1; mel_valid = 0; bt_s = 0;
+sp_ctr = 0; anchor = 0; anchor_ok = 0; gnext = 0; wpa = 0;
+va_mult = 1; vr_mult = 1; lfo = 0;
+vb = 0; hi = 0;
+jcnt = 0; Tsec_ok = 0.005; qs = 1; qsm = 1; wq = 1; tg_ok = 1; need = 0; shv = 0;
+tmax = 300; tmin = 12; N = 300;
+
+// ---------- 4-point Hermite interpolation ----------
+function herm(buf, pos) local(i0, fr, ym, y0, y1, y2, c1, c2, c3)
+(
+  i0 = floor(pos);
+  fr = pos - i0;
+  ym = buf[(i0 - 1) & 32767];
+  y0 = buf[i0 & 32767];
+  y1 = buf[(i0 + 1) & 32767];
+  y2 = buf[(i0 + 2) & 32767];
+  c1 = 0.5*(y1 - ym);
+  c2 = ym - 2.5*y0 + 2*y1 - 0.5*y2;
+  c3 = 0.5*(y2 - ym) + 1.5*(y0 - y1);
+  ((c3*fr + c2)*fr + c1)*fr + y0;
+);
+
+// energy of a waveform segment
+function eng(buf, pa, hw, stp) local(j, sm, dd, cnt)
+(
+  sm = 0; j = -hw;
+  cnt = floor(2*hw/stp) + 1;
+  loop(cnt,
+    dd = buf[(pa + j) & 32767];
+    sm += dd*dd;
+    j += stp;
+  );
+  sm;
+);
+
+// sum of squared differences between two waveform segments (grain alignment)
+function ssd(buf, pa, pb, hw, stp) local(j, sm, dd, cnt)
+(
+  sm = 0; j = -hw;
+  cnt = floor(2*hw/stp) + 1;
+  loop(cnt,
+    dd = buf[(pa + j) & 32767] - buf[(pb + j) & 32767];
+    sm += dd*dd;
+    j += stp;
+  );
+  sm;
+);
+
+@block
+// ================= MIDI =================
+mode = floor(slider43 + 0.5);
+(mode != lastmode) ? (
+  (mode == 2) ? ( learn_first = 1; );
+  lastmode = mode;
+);
+tonic = floor(slider2 + 0.5);
+
+while (midirecv(moff, m1, m2, m3)) (
+  midisend(moff, m1, m2, m3);          // pass MIDI through
+  mst = m1 & 240;
+  mon  = (mst == 144 && m3 > 0);
+  mof  = (mst == 128) || (mst == 144 && m3 == 0);
+  mpc  = m2 % 12;
+  (mst == 224) ? ( mel_bend = (((m3*128 + m2) - 8192)/8192)*slider49; );
+  (mst == 176 && (m2 == 123 || m2 == 120)) ? (
+    mcnt = 0; i = 0; loop(12, heldcnt[i] = 0; i += 1);
+  );
+  (mon || mof) ? (
+    sj = 0; sw = 0;
+    loop(mcnt, (mstack[sj] != m2) ? ( mstack[sw] = mstack[sj]; sw += 1; ); sj += 1; );
+    mcnt = sw;
+    (mon && mcnt < 30) ? ( mstack[mcnt] = m2; mcnt += 1; );
+  );
+  mon ? (
+    heldcnt[mpc] += 1;
+    (mode == 2) ? (
+      learn_first ? (
+        i = 0; loop(12, slider(13 + i) = 0; i += 1);
+        slider2 = mpc; tonic = mpc; learn_first = 0;
+        sliderchange(2 + 4095*4096);
+      );
+      rel = mpc - tonic; rel += (rel < 0)*12;
+      slider(13 + rel) = 1;
+      sliderchange(2^(12 + rel));
+      (slider1 != 0) ? ( slider1 = 0; lastsel = 0; sliderchange(slider1); );
+    );
+  );
+  mof ? ( heldcnt[mpc] = max(0, heldcnt[mpc] - 1); );
+);
+
+// ---- melody target note (last-note priority) ----
+mel_cur = (mcnt > 0) ? mstack[mcnt - 1] : -1;
+(mel_cur >= 0) ? ( lastmel = mel_cur; );
+mel_sel = mel_cur;
+(mel_sel < 0 && slider46 < 0.5) ? ( mel_sel = lastmel; );
+mel_note = (mel_sel >= 0) ? max(0, min(127, mel_sel + floor(slider47 + 0.5))) : -1;
+oct_near = slider45 >= 0.5;
+
+// ================= preset selection <-> note toggles =================
+sel = floor(slider1 + 0.5);
+(lastsel == -2) ? ( lastsel = sel; );     // first run: keep the saved settings as they are
+(sel != lastsel) ? (
+  (sel > 0) ? (
+    pq = presets + sel*16;
+    pm = pq[0];
+    i = 0; loop(12, slider(13 + i) = (pm & (2^i)) ? 1 : 0; i += 1);
+    slider5  = pq[1];
+    slider7  = pq[2];
+    slider6  = pq[3];
+    slider8  = pq[4];
+    slider9  = pq[5];
+    slider11 = pq[6];
+    slider12 = pq[7];
+    slider10 = pq[8];
+    slider32 = pq[9];
+    slider30 = pq[10];
+    slider25 = pq[11];
+    sliderchange(4095*4096);
+    sliderchange(slider5);  sliderchange(slider6);  sliderchange(slider7);
+    sliderchange(slider8);  sliderchange(slider9);  sliderchange(slider10);
+    sliderchange(slider11); sliderchange(slider12); sliderchange(slider25);
+    sliderchange(slider30); sliderchange(slider32);
+  );
+  lastsel = sel;
+) : (
+  (sel > 0) ? (
+    pm = presets[sel*16];
+    cm = 0; i = 0; loop(12, (slider(13 + i) >= 0.5) ? ( cm += 2^i; ); i += 1);
+    (cm != pm) ? ( slider1 = 0; lastsel = 0; sliderchange(slider1); );   // you edited the notes -> Manual
+  );
+);
+
+// gather current toggle mask
+curmask = 0; i = 0;
+loop(12, (slider(13 + i) >= 0.5) ? ( curmask += 2^i; ); i += 1);
+
+// clear all notes
+(slider44 >= 0.5) ? (
+  i = 0; loop(12, slider(13 + i) = 0; i += 1);
+  slider1 = 0; lastsel = 0; slider44 = 0; curmask = 0;
+  learn_first = (mode == 2);
+  sliderchange(4095*4096);
+  sliderchange(slider1); sliderchange(slider44);
+);
+
+// active note mask
+actmask = curmask;
+(mode == 1) ? (
+  hm = 0; i = 0;
+  loop(12,
+    (heldcnt[i] > 0) ? ( rel = i - tonic; rel += (rel < 0)*12; hm |= 2^rel; );
+    i += 1);
+  actmask = hm;
+);
+
+(mode == 3) ? (
+  actmask = 0;
+  (mel_note >= 0) ? ( rel = (mel_note - 60 - tonic) % 12; rel += (rel < 0)*12; actmask = 2^rel; );
+);
+
+// ================= tuning =================
+fsa = slider4 * 2^((60 + tonic - 69)/12 + slider3/1200);
+tuning = floor(slider5 + 0.5);
+i = 0; loop(12, cents[i] = tuning ? cji[i] : cet[i]; i += 1);
+
+// ================= correction parameters =================
+strength = slider6/100;
+tol = slider8/100;
+preserve = slider9/100;
+tcs = 0.008 + preserve*0.25;
+alpha_c = 1 - exp(-hop_sec/tcs);
+meend_on = slider11 >= 0.5;
+meend_thr = slider12;
+hyst = slider10/100;
+
+// ================= tempo / laya =================
+sync = floor(slider38 + 0.5);
+bpm = (tempo > 20) ? tempo : 120;
+lay = tlay[floor(slider39 + 0.5)];
+matra_sec = 60/bpm/lay;
+tala_len = ttala[floor(slider40 + 0.5)];
+
+retune_ms = (mode == 3) ? slider48 : slider7;
+(sync == 2 || sync == 3) ? ( retune_ms = 1000*matra_sec*tfrac[floor(slider42 + 0.5)]; );
+ks = 1 - exp(-1/(max(retune_ms, 8)*0.001*srate));   // never faster than 8 ms (avoids zipper/click)
+
+// ---- melody style + formant engine ----
+full_auto = (mode == 3) && (slider50 >= 0.5);
+kgl = 1;
+(full_auto) ? (
+  tcs = 0.006; alpha_c = 1 - exp(-hop_sec/tcs);
+  kgl = (retune_ms <= 0.5) ? 1 : 1 - exp(-hop_sec/(retune_ms*0.001));
+  ks = 1 - exp(-1/(0.006*srate));
+);
+lead_sec = 0.02;
+fpres = slider30/100;
+throat = slider31;
+use_psola = 1;
+
+// ================= vibrato =================
+vs = floor(slider32 + 0.5);
+vdepth = 0; vrate = 5; vdelay = 250; vfade = 300;
+(vs == 1) ? ( vrate = 5.0; vdepth = 22; vdelay = 300; vfade = 400; );
+(vs == 2) ? ( vrate = 2.6; vdepth = 45; vdelay = 150; vfade = 500; );
+(vs == 3) ? ( vrate = 5.5; vdepth = 70; vdelay = 80;  vfade = 150; );
+(vs == 4) ? ( vrate = slider33; vdepth = slider34; vdelay = slider35; vfade = slider36; );
+(vs > 0 && (sync == 1 || sync == 3)) ? (
+  vrate = (bpm/60)*lay*tcyc[floor(slider41 + 0.5)];
+);
+vrate = max(0.3, min(12, vrate));
+vvar = slider37/100;
+
+// ================= pitch detection =================
+vr = floor(slider25 + 0.5);
+minhz = thzmin[vr]; maxhz = thzmax[vr];
+(vr == 3) ? ( minhz = slider26; maxhz = slider27; );
+tmin = max(3, floor(fsd/maxhz));
+tmax = min(1500, ceil(fsd/minhz));
+tmax = max(tmax, tmin + 8);
+N = tmax;
+thr = 0.35 - 0.25*slider28/100;
+gate_lin = 10^(slider29/20);
+
+mixamt = slider51/100;
+outg = 10^(slider52/20);
+byp = slider53 >= 0.5;
+
+@sample
+// ---------- write input ----------
+wp = (wp + 1) & DBM;
+wpa += 1;                 // non-wrapping write counter (used by the grain engine)
+bufL[wp] = spl0;
+bufR[wp] = spl1;
+mono = 0.5*(spl0 + spl1);
+lp += hpc*(mono - lp);
+hpm = mono - lp;
+bufM[wp] = hpm;
+a = abs(mono);
+env = (a > env) ? a : env*envrel;
+
+// ---------- decimate for analysis ----------
+acc += hpm;
+dcnt += 1;
+(dcnt >= D) ? (
+  dec[dp] = acc/D;
+  dp = (dp + 1) & DECM;
+  acc = 0; dcnt = 0;
+  hcnt += 1;
+  (hcnt >= hopD) ? (
+    hcnt = 0;
+
+    // ----- copy analysis window -----
+    W = 2*tmax;
+    j = 0; base = dp - W;
+    loop(W, yarr[j] = dec[(base + j) & DECM]; j += 1);
+
+    // ----- YIN difference function -----
+    tau = 1;
+    loop(tmax,
+      s = 0; j = 0;
+      loop(N, t = yarr[j] - yarr[j + tau]; s += t*t; j += 1);
+      darr[tau] = s;
+      tau += 1);
+
+    // ----- cumulative mean normalised difference -----
+    sum = 0; tau = 1;
+    loop(tmax,
+      sum += darr[tau];
+      cmarr[tau] = (sum > 0.000000000001) ? darr[tau]*tau/sum : 1;
+      tau += 1);
+
+    // ----- pick period -----
+    found = 0; tau = tmin;
+    while (tau < tmax - 1 && !found) (
+      (cmarr[tau] < thr) ? (
+        while (tau + 1 < tmax - 1 && cmarr[tau + 1] < cmarr[tau]) ( tau += 1; );
+        found = 1;
+      ) : ( tau += 1; );
+    );
+    (!found) ? (
+      mn = 1000000000; tau = tmin; bt0 = tmin;
+      while (tau < tmax - 1) (
+        (cmarr[tau] < mn) ? ( mn = cmarr[tau]; bt0 = tau; );
+        tau += 1;
+      );
+      (mn < thr*1.6) ? ( tau = bt0; found = 1; );
+    );
+
+    vflag = found && (env > gate_lin);
+
+    (vflag) ? (
+      // parabolic interpolation
+      pa = darr[tau - 1]; pb = darr[tau]; pc = darr[tau + 1];
+      den = pa - 2*pb + pc;
+      sft = (abs(den) > 0.000000001) ? 0.5*(pa - pc)/den : 0;
+      sft = max(-1, min(1, sft));
+      tauf = tau + sft;
+      f0 = fsd/tauf;
+      praw = 12*log(f0/fsa)/LN2;
+      Tsec = tauf/fsd;
+
+      // reject isolated octave / harmonic jumps (a real jump must persist 3 frames)
+      (unv_cnt <= 3 && abs(praw - pm1) > 3.5 && jcnt < 3) ? (
+        jcnt += 1; praw = pm1; Tsec = Tsec_ok;
+      ) : ( jcnt = 0; Tsec_ok = Tsec; );
+
+      // new note onset (after a real gap)
+      (unv_cnt > 3) ? (
+        c = praw; cur_k = -9999; lastbk = -9999; stable_ms = 0; Tsm = Tsec;
+        pm1 = praw; pm2 = praw; pv = 2; mel_valid = 0; pmed_prev = praw; vel_f = 0;
+        i = 0; loop(64, chist[i] = praw; i += 1);
+      );
+      unv_cnt = 0;
+
+      // 3-point median filter against octave glitches
+      med = max(min(praw, pm1), min(max(praw, pm1), pm2));
+      pm2 = pm1; pm1 = praw;
+
+      // gamaka-preserving "note centre"
+      // Full Auto: extrapolate pitch ahead to cancel analysis latency (flattens natural vibrato)
+      vel_f += 0.5*((med - pmed_prev)/hop_sec - vel_f);
+      pmed_prev = med;
+      (full_auto) ? ( target_c = med + vel_f*lead_sec; ) : ( target_c = med; );
+      c += alpha_c*(target_c - c);
+      Tsm += 0.2*(Tsec - Tsm);
+
+      // glide detection (change of centre over ~120 ms)
+      hi = (hi + 1) & 63;
+      chist[hi] = c;
+      vel = (c - chist[(hi - 24) & 63])/(24*hop_sec);
+      is_meend = meend_on && (mode != 3) && (abs(vel) > meend_thr);
+      is_meend ? ( cur_k = -9999; );
+
+      // ----- choose target note -----
+      bk = -9999; bt = c;
+      (mode == 3) ? (
+        // ----- MIDI melody: voice follows the keyboard -----
+        (mel_note >= 0) ? (
+          k = mel_note - 60 - tonic;
+          kk = k - 12*floor(k/12);
+          t0 = 12*floor(k/12) + cents[kk]*0.01;
+          oct_near ? ( t0 = cents[kk]*0.01 + 12*floor((c - cents[kk]*0.01)/12 + 0.5); );
+          bt = t0 + mel_bend; bk = mel_note;
+          (full_auto) ? (
+            (mel_valid == 0) ? ( bt_s = bt; );
+            bt_s += kgl*(bt - bt_s);
+            err = max(-36, min(36, bt_s - c));
+          ) : ( err = max(-24, min(24, bt - c)); );
+          goal = err*strength;
+          mel_valid = 1;
+        ) : ( bt = c; bk = -9999; goal = 0; mel_valid = 0; );
+      ) : (
+      (actmask != 0) ? (
+        kc = floor(c + 0.5);
+        best = 1000000000; bk = kc; bt = c;
+        k = kc - 6;
+        loop(13,
+          kk = k - 12*floor(k/12);
+          (actmask & (2^kk)) ? (
+            tt = 12*floor(k/12) + cents[kk]*0.01;
+            dd = abs(c - tt);
+            (dd < best) ? ( best = dd; bk = k; bt = tt; );
+          );
+          k += 1;
+        );
+        (cur_k > -9000) ? (
+          kk = cur_k - 12*floor(cur_k/12);
+          (actmask & (2^kk)) ? (
+            tt = 12*floor(cur_k/12) + cents[kk]*0.01;
+            (abs(c - tt) <= best + hyst) ? ( bk = cur_k; bt = tt; );
+          );
+        );
+        cur_k = bk;
+      );
+
+      err = bt - c;
+      goal = (is_meend || actmask == 0) ? 0 : err*strength*max(0, min(1, (abs(err) - tol)/max(tol*0.5, 0.02)));   // soft knee, no step at tolerance edge
+      );
+
+      // vibrato readiness
+      (is_meend || bk != lastbk) ? ( stable_ms = 0; ) : ( stable_ms += hop_sec*1000; );
+      lastbk = bk;
+      vib_target = (vdepth > 0 && stable_ms > vdelay) ?
+        vdepth*0.01*min(1, (stable_ms - vdelay)/max(vfade, 1)) : 0;
+
+      // pitch-synchronous window length
+      mm = max(1, floor(0.025/(2*Tsm) + 0.5));
+      win_t = 2*mm*Tsm*srate;
+
+      // display values
+      disp_c = c; disp_t = bt; disp_k = bk; disp_praw = praw;
+    ) : (
+      pv = 0;
+      unv_cnt += 1;
+      (unv_cnt > 20) ? ( goal = 0; vib_target = 0; stable_ms = 0; );
+    );
+  );
+);
+
+// ---------- per-sample correction ----------
+sh += ks*(goal - sh);
+vib_amp += kv*(vib_target - vib_amp);
+lfo += vrate*vr_mult/srate;
+(lfo >= 1) ? (
+  lfo -= 1;
+  vr_mult = 1 + vvar*(rand(1) - 0.5)*0.5;
+  va_mult = 1 + vvar*(rand(1) - 0.5)*0.8;
+);
+vib = vib_amp*va_mult*sin(pi2*lfo);
+shv = sh + vib;
+rr = 2^(shv/12);
+
+// "need": how much processed signal is required. If the voice is already in tune the
+// clean delayed dry signal is used, so in-tune notes get zero processing artefacts.
+need = (abs(throat) > 0.001) ? 1 : max(0, min(1, (abs(shv) - 0.01)/0.04));
+
+// ===== formant-preserving PSOLA grain shifter (waveform-aligned grains) =====
+rho = 2^((throat + (1 - fpres)*shv)/12);
+rho = max(0.5, min(2, rho));
+sp_ctr -= 1;
+(sp_ctr <= 0) ? (
+  Tg = max(24, Tsm*srate);
+  tg_ok = (Tg*2.4 + 6 <= Ld);
+  Pout = Tg/rr;
+  Lo = max(2*Tg/rho, 1.6*Pout);
+  Lo = min(Lo, 8000);
+  Hs = Lo*rho*0.5;
+  desired = wpa - (Ld - Hs);          // wet latency == dry latency (Ld)
+  (need < 0.001 || tg_ok == 0 || anchor_ok == 0 || abs(desired - anchor) > 2*Tg) ? (
+    anchor = desired; anchor_ok = 1; qs = 1;  // free sync while wet signal is not audible
+  ) : (
+    cand = anchor + floor((desired - anchor)/Tg + 0.5)*Tg;
+    ci = floor(cand); ai = floor(anchor);
+    (abs(cand - anchor) > 0.5) ? (
+      Rr = max(2, floor(Tg*0.25));
+      hw = floor(Tg*0.5);
+      stp = max(1, floor(Tg/96));
+      cst = max(1, floor(Rr/16));
+      (ci + Rr + hw + 4 < wpa) ? (
+        bests = 0; bestv = 1000000000000; sx = 0 - Rr;
+        loop(floor(2*Rr/cst) + 1,
+          vv = ssd(bufM, ci + sx, ai, hw, stp);
+          (vv < bestv) ? ( bestv = vv; bests = sx; );
+          sx += cst;
+        );
+        (cst > 1) ? (
+          sx = bests - cst + 1;
+          loop(2*cst - 1,
+            vv = ssd(bufM, ci + sx, ai, hw, stp);
+            (vv < bestv) ? ( bestv = vv; bests = sx; );
+            sx += 1;
+          );
+        );
+        // sub-sample refinement (parabolic)
+        pa2 = ssd(bufM, ci + bests - 1, ai, hw, stp);
+        pc2 = ssd(bufM, ci + bests + 1, ai, hw, stp);
+        den2 = pa2 - 2*bestv + pc2;
+        dl = (den2 > 0.000000000001) ? max(-0.5, min(0.5, 0.5*(pa2 - pc2)/den2)) : 0;
+        anchor = anchor + ((ci + bests + dl) - ai);
+        // how periodic (voiced/clean) is the signal here? noisy/breathy parts fade to dry
+        ee = eng(bufM, ai, hw, stp);
+        rq = bestv/(2*ee + 0.000000001);
+        qs += 0.3*(max(0, min(1, (0.6 - rq)/0.3)) - qs);
+      ) : ( anchor = cand; );
+    ) : ( anchor = cand; );
+  );
+  slot = -1; gi = 0;
+  loop(24, (slot < 0 && gact[gi] == 0) ? ( slot = gi; ); gi += 1; );
+  (slot < 0) ? ( slot = gnext; gnext = (gnext + 1) % 24; );
+  gact[slot] = 1; gs0[slot] = anchor - Hs; grho[slot] = rho;
+  gLo[slot] = Lo; gage[slot] = 0;
+  sp_ctr += Pout;
+);
+wetL = 0; wetR = 0; wsum = 0; gi = 0;
+loop(24,
+  (gact[gi]) ? (
+    gnn = gage[gi];
+    wgt = 0.5 - 0.5*cos(pi2*gnn/gLo[gi]);
+    sp = min(gs0[gi] + gnn*grho[gi], wpa - 2);
+    wetL += wgt*herm(bufL, sp);
+    wetR += wgt*herm(bufR, sp);
+    wsum += wgt;
+    gage[gi] = gnn + 1;
+    (gnn + 1 >= gLo[gi]) ? ( gact[gi] = 0; );
+  );
+  gi += 1;
+);
+wsraw = wsum; wq = min(1, wsraw*1.5);
+wsum = max(wsum, 0.2);
+wetL /= wsum; wetR /= wsum;
+dryL = bufL[(wp - Ld) & DBM];
+dryR = bufR[(wp - Ld) & DBM];
+
+vtarget = (unv_cnt <= 4) ? 1 : 0;
+vb += kvb*(vtarget - vb);
+qsm += kq*(qs - qsm);
+wm = byp ? 0 : mixamt*vb*need*tg_ok*qsm*wq;
+
+spl0 = (dryL + wm*(wetL - dryL))*outg;
+spl1 = (dryR + wm*(wetR - dryR))*outg;
+
+@gfx 640 300
+gfx_clear = 22 + 24*256 + 32*65536;
+gfx_setfont(1, "Arial", 16);
+gfx_set(1, 1, 1, 1);
+gfx_x = 16; gfx_y = 10;
+gfx_drawstr("Raga AutoTune");
+
+// raga name
+gsel = floor(slider1 + 0.5);
+gfx_x = 16; gfx_y = 34;
+gfx_set(0.95, 0.75, 0.3, 1);
+gfx_drawstr(pname[gsel]);
+gfx_set(0.7, 0.8, 0.9, 1);
+sprintf(#gs, "   |   Sa = %s", tnm[floor(slider2 + 0.5)]);
+gfx_drawstr(#gs);
+
+// note boxes
+gi = 0;
+loop(12,
+  gx = 16 + gi*50;
+  (actmask & (2^gi)) ? ( gfx_set(0.80, 0.28, 0.20, 1); ) : ( gfx_set(0.20, 0.23, 0.30, 1); );
+  gfx_rect(gx, 64, 44, 44);
+  gfx_set(1, 1, 1, 1);
+  gfx_x = gx + 18; gfx_y = 77;
+  gfx_drawchar(sgc[gi]);
+  (disp_k > -9000 && unv_cnt <= 3 && (disp_k - 12*floor(disp_k/12)) == gi) ? (
+    gfx_set(0.95, 0.75, 0.3, 1);
+    gfx_rect(gx, 110, 44, 5);
+  );
+  gi += 1;
+);
+
+// detected / target
+gfx_set(1, 1, 1, 1);
+gfx_x = 16; gfx_y = 126;
+(unv_cnt <= 3) ? (
+  gk = floor(disp_c + 0.5);
+  goct = floor(gk/12);
+  gnote = gk - 12*goct;
+  gfx_drawstr("Singing: ");
+  gfx_drawchar(sgc[gnote]);
+  (goct < 0) ? ( gfx_drawstr("  (Mandra)"); ) : ( (goct > 0) ? ( gfx_drawstr("  (Taar)"); ) : ( gfx_drawstr("  (Madhya)"); ); );
+  gcents = (disp_c - disp_t)*100;
+  sprintf(#gs, "     off target by %+.0f cents", gcents);
+  gfx_drawstr(#gs);
+) : (
+  gfx_set(0.6, 0.6, 0.6, 1);
+  gfx_drawstr("Singing: -  (no pitch / silence)");
+);
+
+// tuning meter (+-50 cents)
+gfx_set(0.20, 0.23, 0.30, 1);
+gfx_rect(16, 156, 600, 14);
+gfx_set(0.9, 0.9, 0.9, 1);
+gfx_rect(314, 154, 4, 18);
+(unv_cnt <= 3) ? (
+  gm = max(-50, min(50, (disp_c - disp_t)*100));
+  gfx_set(0.3, 0.85, 0.45, 1);
+  gfx_rect(316 + gm*5.8 - 4, 152, 8, 22);
+);
+
+// formant / throat
+gfx_set(0.7, 0.8, 0.9, 1);
+gfx_x = 330; gfx_y = 126;
+sprintf(#gs, "Formant preserve %d%%   Throat %+.1f st", slider30, slider31);
+(use_psola) ? ( gfx_drawstr(#gs); );
+
+// matra / tala
+gmat = floor(beat_position*lay);
+gfx_set(0.7, 0.8, 0.9, 1);
+gfx_x = 16; gfx_y = 190;
+sprintf(#gs, "Matra %d of %d   |   Tempo %.1f BPM   |   Laya x%.1f", (gmat % tala_len) + 1, tala_len, bpm, lay);
+gfx_drawstr(#gs);
+
+// MIDI mode help
+gfx_x = 16; gfx_y = 215;
+gfx_set(0.95, 0.75, 0.3, 1);
+(mode == 3) ? (
+  gfx_drawstr("MIDI Melody: the voice sings the keys you play (last note wins).");
+  gfx_x = 16; gfx_y = 240; gfx_set(0.7, 0.8, 0.9, 1);
+  (mel_note >= 0) ? (
+    sprintf(#gs, "Keyboard note: %s%d", tnm[mel_note % 12], floor(mel_note/12) - 1);
+    gfx_drawstr(#gs);
+  ) : ( gfx_drawstr("Keyboard note: none"); );
+) : ( (mode == 1) ? (
+  gfx_drawstr("MIDI Follow: the notes you hold (any octave) are the allowed notes.");
+) : ( (mode == 2) ? (
+  gfx_drawstr("MIDI Learn: first note played = Sa, then play the raga notes. Your notes are saved with the project.");
+) : (
+  gfx_set(0.6, 0.65, 0.7, 1);
+  gfx_drawstr("Tip: pick a PRESET (first slider) or toggle the NOTES sliders to make your own scale.");
+); ); );

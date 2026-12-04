@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# release zips made by hand or by the workflow
+*.zip
+
+# private working notes
+Instruction.txt
+
+# editors and Windows
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

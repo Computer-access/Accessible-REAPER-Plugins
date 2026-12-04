@@ -1,0 +1,130 @@
+desc:Accessible Transient Shaper
+tags:accessible dynamics transient vocal
+author:Accessible JS Plugins
+version:5.1
+
+slider1:0<0,20,1{Neutral - No Change,Vocal - Add Presence,Vocal - Soften Harsh Starts,Vocal - Soften Plosive Pops,Narration - Crisp Consonants,Narration - Smooth and Calm,Podcast - Clear and Present,Speech - Reduce Room Echo,Drums - Punchy,Drums - Snappy,Drums - More Room Sustain,Drums - Tighten Up,Guitar or Sitar - Pluck Emphasis,Guitar or Sitar - Longer Sustain,Piano - Soft Hammers,Piano - Bright Attack,Tabla or Percussion - Crisp,Bass - Clearer Notes,Reduce Reverb Tail,Soften Mouth Clicks,Custom}>Preset
+slider2:0<-12,12,0.5>Attack gain (dB)
+slider3:0<-12,12,0.5>Sustain gain (dB)
+slider4:6<3,12,0.5>Sensitivity range (dB)
+slider5:0<-12,12,0.5>Output gain (dB)
+slider6:0<0,24,0.1>Largest change readout (dB)
+
+@init
+ext_noinit = 1;
+prs = 4000000;
+prs[0] = 0;
+prs[1] = 0;
+prs[2] = 6;
+prs[3] = 3;
+prs[4] = 0;
+prs[5] = 6;
+prs[6] = -4;
+prs[7] = 1;
+prs[8] = 6;
+prs[9] = -6;
+prs[10] = 0;
+prs[11] = 4;
+prs[12] = 4;
+prs[13] = -1;
+prs[14] = 6;
+prs[15] = -3;
+prs[16] = 0;
+prs[17] = 6;
+prs[18] = 3;
+prs[19] = -1;
+prs[20] = 6;
+prs[21] = 0;
+prs[22] = -5;
+prs[23] = 6;
+prs[24] = 6;
+prs[25] = -2;
+prs[26] = 6;
+prs[27] = 8;
+prs[28] = -3;
+prs[29] = 8;
+prs[30] = 0;
+prs[31] = 6;
+prs[32] = 6;
+prs[33] = 2;
+prs[34] = -6;
+prs[35] = 6;
+prs[36] = 5;
+prs[37] = 0;
+prs[38] = 6;
+prs[39] = 0;
+prs[40] = 4;
+prs[41] = 6;
+prs[42] = -4;
+prs[43] = 1;
+prs[44] = 6;
+prs[45] = 3;
+prs[46] = 0;
+prs[47] = 6;
+prs[48] = 5;
+prs[49] = -3;
+prs[50] = 6;
+prs[51] = 4;
+prs[52] = -1;
+prs[53] = 6;
+prs[54] = 0;
+prs[55] = -8;
+prs[56] = 6;
+prs[57] = -5;
+prs[58] = 0;
+prs[59] = 4;
+function load_preset(m) local(i) (
+  i = m*3;
+  slider2 = prs[i+0];
+  slider3 = prs[i+1];
+  slider4 = prs[i+2];
+  sliderchange(14);
+);
+
+ef = 0; es = 0; gs = 0;
+
+
+@slider
+loaded ? (
+  slider1 != last_mode ? (
+    slider1 < 20 ? load_preset(slider1);
+    last_mode = slider1;
+  );
+) : (
+  last_mode = slider1;
+  loaded = 1;
+);
+
+ef_a = exp(-1/(0.0003*srate)); ef_r = exp(-1/(0.025*srate));
+es_a = exp(-1/(0.015*srate));  es_r = exp(-1/(0.025*srate));
+sm = 1 - exp(-1/(0.001*srate));
+og = exp(slider5*0.115129254649702);
+
+
+@block
+
+cnt += samplesblock;
+cnt > srate*0.2 ? (
+  slider6 = gm;
+  sliderchange(32);
+  cnt = 0;
+  gm = 0;
+);
+
+
+@sample
+
+d = max(abs(spl0), abs(spl1));
+ef = d > ef ? d + ef_a*(ef - d) : d + ef_r*(ef - d);
+es = d > es ? d + es_a*(es - d) : d + es_r*(es - d);
+df = 20*log10((ef + 0.000001)/(es + 0.000001));
+ak = df/slider4;
+ak < 0 ? ak = 0;
+ak > 1 ? ak = 1;
+tg = slider2*ak + slider3*(1 - ak);
+gs += (tg - gs)*sm;
+abs(gs) > gm ? gm = abs(gs);
+gl = exp(gs*0.115129254649702)*og;
+spl0 *= gl;
+spl1 *= gl;
+

@@ -1,0 +1,207 @@
+desc:Accessible Stereo Widener
+tags:accessible stereo width utility
+author:Accessible JS Plugins
+version:5.1
+
+slider1:0<0,17,1{Natural - No Change,Subtle Wide,Wide,Very Wide,Extra Wide Careful,Narrower,Almost Mono,Mono,Vocal Focus - Strong Center,Center Boost for Voice,Mix Bus - Safe Bass,Keep Bass Mono Only,Wide Pads and Strings,Wide Guitar or Sitar,Tighten Low End Wide Top,Reduce Center Karaoke Style,Sides Only Ambience,Custom}>Preset
+slider2:100<0,200,1>Width (percent)
+slider3:0<-12,12,0.5>Mid level (dB)
+slider4:0<-12,12,0.5>Side level (dB)
+slider5:0<0,500,10>Mono bass below (Hz)
+slider6:0<-100,100,1>Balance (percent)
+slider7:0<0,1,1{Off,On}>Mono check
+slider8:0<0,1,1{Off,On}>Swap left and right
+slider9:0<0,3,1{None,Invert left,Invert right,Invert both}>Polarity invert
+slider10:0<-24,12,0.5>Output gain (dB)
+slider11:1<-1,1,0.01>Stereo correlation readout
+
+@init
+ext_noinit = 1;
+prs = 4000000;
+prs[0] = 100;
+prs[1] = 0;
+prs[2] = 0;
+prs[3] = 0;
+prs[4] = 125;
+prs[5] = 0;
+prs[6] = 0;
+prs[7] = 100;
+prs[8] = 150;
+prs[9] = 0;
+prs[10] = 0;
+prs[11] = 120;
+prs[12] = 180;
+prs[13] = 0;
+prs[14] = -1;
+prs[15] = 150;
+prs[16] = 200;
+prs[17] = 0;
+prs[18] = -2;
+prs[19] = 200;
+prs[20] = 75;
+prs[21] = 0;
+prs[22] = 0;
+prs[23] = 0;
+prs[24] = 30;
+prs[25] = 0;
+prs[26] = 0;
+prs[27] = 0;
+prs[28] = 0;
+prs[29] = 0;
+prs[30] = 0;
+prs[31] = 0;
+prs[32] = 90;
+prs[33] = 2;
+prs[34] = -2;
+prs[35] = 0;
+prs[36] = 100;
+prs[37] = 3;
+prs[38] = -3;
+prs[39] = 0;
+prs[40] = 110;
+prs[41] = 0;
+prs[42] = 0;
+prs[43] = 120;
+prs[44] = 100;
+prs[45] = 0;
+prs[46] = 0;
+prs[47] = 150;
+prs[48] = 170;
+prs[49] = -1;
+prs[50] = 1;
+prs[51] = 150;
+prs[52] = 140;
+prs[53] = 0;
+prs[54] = 0;
+prs[55] = 100;
+prs[56] = 140;
+prs[57] = 0;
+prs[58] = 0;
+prs[59] = 250;
+prs[60] = 110;
+prs[61] = -9;
+prs[62] = 0;
+prs[63] = 0;
+prs[64] = 100;
+prs[65] = -12;
+prs[66] = 0;
+prs[67] = 0;
+function load_preset(m) local(i) (
+  i = m*4;
+  slider2 = prs[i+0];
+  slider3 = prs[i+1];
+  slider4 = prs[i+2];
+  slider5 = prs[i+3];
+  sliderchange(30);
+);
+
+// type 0 peak, 1 low shelf, 2 high shelf
+function bq_set(c, type, f, db, q) local(A,w0,cs,sn,al,a0,sA) (
+  f = min(f, srate*0.45);
+  A = exp(db*0.0575646273248511);
+  w0 = 2*$pi*f/srate; cs = cos(w0); sn = sin(w0);
+  type == 0 ? (
+    al = sn/(2*q);
+    a0 = 1+al/A;
+    c[0] = (1+al*A)/a0; c[1] = -2*cs/a0; c[2] = (1-al*A)/a0; c[3] = -2*cs/a0; c[4] = (1-al/A)/a0;
+  ) : type == 1 ? (
+    sA = sqrt(A)*sn*1.41421356237;
+    a0 = (A+1)+(A-1)*cs+sA;
+    c[0] = A*((A+1)-(A-1)*cs+sA)/a0;
+    c[1] = 2*A*((A-1)-(A+1)*cs)/a0;
+    c[2] = A*((A+1)-(A-1)*cs-sA)/a0;
+    c[3] = -2*((A-1)+(A+1)*cs)/a0;
+    c[4] = ((A+1)+(A-1)*cs-sA)/a0;
+  ) : (
+    sA = sqrt(A)*sn*1.41421356237;
+    a0 = (A+1)-(A-1)*cs+sA;
+    c[0] = A*((A+1)+(A-1)*cs+sA)/a0;
+    c[1] = -2*A*((A-1)+(A+1)*cs)/a0;
+    c[2] = A*((A+1)+(A-1)*cs-sA)/a0;
+    c[3] = 2*((A-1)-(A+1)*cs)/a0;
+    c[4] = ((A+1)-(A-1)*cs-sA)/a0;
+  );
+);
+function bq_lp(c, f, q) local(w0,cs,al,a0) (
+  w0 = 2*$pi*f/srate; cs = cos(w0); al = sin(w0)/(2*q);
+  a0 = 1+al;
+  c[0] = (1-cs)*0.5/a0; c[1] = (1-cs)/a0; c[2] = (1-cs)*0.5/a0; c[3] = -2*cs/a0; c[4] = (1-al)/a0;
+);
+function bq_hp(c, f, q) local(w0,cs,al,a0) (
+  w0 = 2*$pi*f/srate; cs = cos(w0); al = sin(w0)/(2*q);
+  a0 = 1+al;
+  c[0] = (1+cs)*0.5/a0; c[1] = -(1+cs)/a0; c[2] = (1+cs)*0.5/a0; c[3] = -2*cs/a0; c[4] = (1-al)/a0;
+);
+function bq_bp(c, f, q) local(w0,cs,al,a0) (
+  w0 = 2*$pi*f/srate; cs = cos(w0); al = sin(w0)/(2*q);
+  a0 = 1+al;
+  c[0] = al/a0; c[1] = 0; c[2] = -al/a0; c[3] = -2*cs/a0; c[4] = (1-al)/a0;
+);
+function bq_run(c, s, x) local(y) (
+  y = c[0]*x + c[1]*s[0] + c[2]*s[1] - c[3]*s[2] - c[4]*s[3];
+  s[1] = s[0]; s[0] = x; s[3] = s[2]; s[2] = y;
+  y;
+);
+
+
+lpc = 0; lps = 10;
+cc = 1 - exp(-1/(0.3*srate));
+
+
+@slider
+loaded ? (
+  slider1 != last_mode ? (
+    slider1 < 17 ? load_preset(slider1);
+    last_mode = slider1;
+  );
+) : (
+  last_mode = slider1;
+  loaded = 1;
+);
+
+wd = slider2*0.01;
+mg = exp(slider3*0.115129254649702);
+sg = exp(slider4*0.115129254649702);
+bass_on = slider5 > 0;
+bass_on ? bq_lp(lpc, min(slider5, srate*0.45), 0.7071);
+bl = slider6 > 0 ? 1 - slider6*0.01 : 1;
+br = slider6 < 0 ? 1 + slider6*0.01 : 1;
+pol = slider9;
+og = exp(slider10*0.115129254649702);
+
+
+@block
+
+cnt += samplesblock;
+cnt > srate*0.15 ? (
+  den = sqrt(sll*srr);
+  cor = den > 0.0000000001 ? slr/den : 1;
+  abs(cor - slider11) > 0.02 ? (
+    slider11 = cor;
+    sliderchange(1024);
+  );
+  cnt = 0;
+);
+
+
+@sample
+
+l = spl0; r = spl1;
+slider8 > 0.5 ? ( t = l; l = r; r = t; );
+(pol == 1 || pol == 3) ? l = -l;
+(pol == 2 || pol == 3) ? r = -r;
+l *= bl; r *= br;
+m = (l+r)*0.5;
+s = (l-r)*0.5;
+bass_on ? ( lowS = bq_run(lpc, lps, s); s = s - lowS; );
+m *= mg;
+s *= wd*sg;
+l = m+s; r = m-s;
+slider7 > 0.5 ? ( l = (l+r)*0.5; r = l; );
+// correlation of the processed output, so the readout follows the width you set
+slr += cc*(l*r - slr);
+sll += cc*(l*l - sll);
+srr += cc*(r*r - srr);
+spl0 = l*og;
+spl1 = r*og;
+

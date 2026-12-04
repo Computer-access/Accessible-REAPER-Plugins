@@ -1,0 +1,294 @@
+desc:Accessible Noise Gate
+tags:accessible dynamics gate noise
+author:Accessible JS Plugins
+version:5.1
+
+slider1:0<0,23,1{Voice - Speech Standard,Voice - Gentle,Voice - Strong Cleanup,Singing - Natural,Singing - Between Phrases,Singing - Classical Soft Tails,Podcast - Standard,Podcast - Strong,Narration - Studio Quiet,Narration - Noisy Room,Drums - Kick,Drums - Snare,Drums - Toms,Drums - Tight General,Guitar - Noise Between Notes,Guitar - Amp Hiss Cleanup,Sitar or Strings - Long Sustain,Fan or AC Noise Cleanup,Room Noise Light,Live Recording Bleed Reduction,Voice - Natural Soft Close,Tabla or Percussion,Harmonium Bleed Reduction,Custom}>Preset
+slider2:-45<-80,0,0.5>Threshold (dB)
+slider3:4<0,20,0.5>Hysteresis (dB)
+slider4:1<0.1,50,0.1:log>Attack (ms)
+slider5:80<0,1000,1>Hold (ms)
+slider6:150<5,2000,1:log>Release (ms)
+slider7:40<0,80,1>Range (dB)
+slider8:100<20,2000,1:log>Detector low cut (Hz)
+slider9:1<0,3,1{Off,2 ms,5 ms,10 ms}>Lookahead
+slider10:0<0,1,1{Off,Learning - play only the background noise}>Learn noise floor
+slider11:-90<-90,0,0.1>Input level readout (dB)
+slider12:0<0,1,1{Closed,Open}>Gate state readout
+
+@init
+ext_noinit = 1;
+prs = 4000000;
+prs[0] = -45;
+prs[1] = 4;
+prs[2] = 1;
+prs[3] = 80;
+prs[4] = 150;
+prs[5] = 40;
+prs[6] = 100;
+prs[7] = 1;
+prs[8] = -50;
+prs[9] = 5;
+prs[10] = 2;
+prs[11] = 120;
+prs[12] = 200;
+prs[13] = 20;
+prs[14] = 100;
+prs[15] = 1;
+prs[16] = -40;
+prs[17] = 5;
+prs[18] = 1;
+prs[19] = 60;
+prs[20] = 100;
+prs[21] = 60;
+prs[22] = 120;
+prs[23] = 1;
+prs[24] = -50;
+prs[25] = 6;
+prs[26] = 2;
+prs[27] = 150;
+prs[28] = 250;
+prs[29] = 30;
+prs[30] = 80;
+prs[31] = 1;
+prs[32] = -48;
+prs[33] = 6;
+prs[34] = 3;
+prs[35] = 300;
+prs[36] = 400;
+prs[37] = 25;
+prs[38] = 80;
+prs[39] = 1;
+prs[40] = -55;
+prs[41] = 8;
+prs[42] = 5;
+prs[43] = 500;
+prs[44] = 700;
+prs[45] = 15;
+prs[46] = 60;
+prs[47] = 1;
+prs[48] = -48;
+prs[49] = 4;
+prs[50] = 1.5;
+prs[51] = 120;
+prs[52] = 200;
+prs[53] = 35;
+prs[54] = 100;
+prs[55] = 1;
+prs[56] = -42;
+prs[57] = 4;
+prs[58] = 1;
+prs[59] = 80;
+prs[60] = 150;
+prs[61] = 55;
+prs[62] = 120;
+prs[63] = 1;
+prs[64] = -55;
+prs[65] = 5;
+prs[66] = 2;
+prs[67] = 150;
+prs[68] = 250;
+prs[69] = 25;
+prs[70] = 80;
+prs[71] = 1;
+prs[72] = -42;
+prs[73] = 5;
+prs[74] = 1;
+prs[75] = 100;
+prs[76] = 150;
+prs[77] = 50;
+prs[78] = 110;
+prs[79] = 1;
+prs[80] = -28;
+prs[81] = 6;
+prs[82] = 0.3;
+prs[83] = 50;
+prs[84] = 100;
+prs[85] = 60;
+prs[86] = 40;
+prs[87] = 2;
+prs[88] = -32;
+prs[89] = 6;
+prs[90] = 0.3;
+prs[91] = 40;
+prs[92] = 80;
+prs[93] = 60;
+prs[94] = 150;
+prs[95] = 2;
+prs[96] = -34;
+prs[97] = 6;
+prs[98] = 0.5;
+prs[99] = 80;
+prs[100] = 150;
+prs[101] = 50;
+prs[102] = 80;
+prs[103] = 2;
+prs[104] = -35;
+prs[105] = 6;
+prs[106] = 0.3;
+prs[107] = 40;
+prs[108] = 80;
+prs[109] = 60;
+prs[110] = 150;
+prs[111] = 1;
+prs[112] = -50;
+prs[113] = 5;
+prs[114] = 3;
+prs[115] = 200;
+prs[116] = 400;
+prs[117] = 30;
+prs[118] = 60;
+prs[119] = 1;
+prs[120] = -55;
+prs[121] = 4;
+prs[122] = 3;
+prs[123] = 150;
+prs[124] = 300;
+prs[125] = 40;
+prs[126] = 80;
+prs[127] = 1;
+prs[128] = -58;
+prs[129] = 6;
+prs[130] = 5;
+prs[131] = 400;
+prs[132] = 800;
+prs[133] = 18;
+prs[134] = 60;
+prs[135] = 1;
+prs[136] = -38;
+prs[137] = 5;
+prs[138] = 1;
+prs[139] = 100;
+prs[140] = 120;
+prs[141] = 60;
+prs[142] = 120;
+prs[143] = 1;
+prs[144] = -52;
+prs[145] = 5;
+prs[146] = 2;
+prs[147] = 150;
+prs[148] = 250;
+prs[149] = 20;
+prs[150] = 100;
+prs[151] = 1;
+prs[152] = -36;
+prs[153] = 6;
+prs[154] = 0.5;
+prs[155] = 60;
+prs[156] = 100;
+prs[157] = 40;
+prs[158] = 100;
+prs[159] = 1;
+prs[160] = -48;
+prs[161] = 5;
+prs[162] = 2;
+prs[163] = 150;
+prs[164] = 300;
+prs[165] = 15;
+prs[166] = 100;
+prs[167] = 2;
+prs[168] = -36;
+prs[169] = 6;
+prs[170] = 0.5;
+prs[171] = 60;
+prs[172] = 150;
+prs[173] = 35;
+prs[174] = 80;
+prs[175] = 2;
+prs[176] = -40;
+prs[177] = 5;
+prs[178] = 2;
+prs[179] = 120;
+prs[180] = 250;
+prs[181] = 20;
+prs[182] = 100;
+prs[183] = 1;
+function load_preset(m) local(i) (
+  i = m*8;
+  slider2 = prs[i+0];
+  slider3 = prs[i+1];
+  slider4 = prs[i+2];
+  slider5 = prs[i+3];
+  slider6 = prs[i+4];
+  slider7 = prs[i+5];
+  slider8 = prs[i+6];
+  slider9 = prs[i+7];
+  sliderchange(510);
+);
+
+dbl = 100; dbr = 4300;
+gg = 1;
+lmaxblk = -120;
+
+
+@slider
+loaded ? (
+  slider1 != last_mode ? (
+    slider1 < 23 ? load_preset(slider1);
+    last_mode = slider1;
+  );
+) : (
+  last_mode = slider1;
+  loaded = 1;
+);
+
+slider10 > 0.5 ? (
+  !learning ? ( learning = 1; lmax = -120; );
+) : (
+  learning ? (
+    slider2 = max(-80, min(0, lmax + 6));
+    sliderchange(2);
+    learning = 0;
+  );
+);
+thr = slider2;
+hy = slider3;
+att_c = exp(-1/(slider4*0.001*srate));
+rel_c = exp(-1/(slider6*0.001*srate));
+holdn = floor(slider5*0.001*srate);
+flo = exp(-slider7*0.115129254649702);
+hp_a = 1 - exp(-2*$pi*slider8/srate);
+dec = exp(-1/(0.003*srate));
+la = slider9 < 0.5 ? 0 : slider9 < 1.5 ? floor(0.002*srate) : slider9 < 2.5 ? floor(0.005*srate) : floor(0.01*srate);
+pdc_delay = la; pdc_bot_ch = 0; pdc_top_ch = 2;
+
+
+@block
+
+cnt += samplesblock;
+cnt > srate*0.1 ? (
+  slider11 = max(-90, lmaxblk);
+  slider12 = isopen;
+  sliderchange(1024 + 2048);
+  cnt = 0;
+  lmaxblk = -120;
+);
+
+
+@sample
+
+hl += hp_a*(spl0 - hl);
+hr += hp_a*(spl1 - hr);
+d = max(abs(spl0 - hl), abs(spl1 - hr));
+env = d > env ? d : d + dec*(env - d);
+lvl = 20*log10(max(env, 0.000000001));
+lvl > lmaxblk ? lmaxblk = lvl;
+learning && lvl > lmax ? lmax = lvl;
+lvl > thr ? (
+  isopen = 1; hcnt = holdn;
+) : lvl < thr - hy ? (
+  hcnt > 0 ? ( hcnt -= 1; ) : ( isopen = 0; );
+) : (
+  hcnt = holdn;
+);
+// the gain moves in dB, so closing sounds like a natural fade (not a sudden cut at the end)
+tdb = isopen ? 0 : -slider7;
+gdb = tdb > gdb ? tdb + att_c*(gdb - tdb) : tdb + rel_c*(gdb - tdb);
+gg = exp(gdb*0.115129254649702);
+dbl[wp] = spl0;
+dbr[wp] = spl1;
+rp = wp - la; rp < 0 ? rp += 4096;
+spl0 = dbl[rp]*gg;
+spl1 = dbr[rp]*gg;
+wp += 1; wp >= 4096 ? wp = 0;
+

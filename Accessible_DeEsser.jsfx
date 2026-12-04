@@ -1,0 +1,204 @@
+desc:Accessible De-esser
+tags:accessible dynamics deesser vocal
+author:Accessible JS Plugins
+version:5.1
+
+slider1:0<0,15,1{Male Voice - Medium,Male Voice - Light,Male Voice - Strong,Female Voice - Medium,Female Voice - Light,Female Voice - Strong,Child or Bright Voice,Narration - Gentle,Podcast - Standard,Singing - Smooth,Harsh Sibilance Rescue,Wide Band Soft De-Ess,Reduce SH Sounds,Air and Sizzle Control,Close Mic Aggressive,Custom}>Preset
+slider2:5500<2000,12000,10:log>Sibilance frequency (Hz)
+slider3:-30<-60,0,0.5>Threshold (dB)
+slider4:4<1,10,0.1>Ratio (to 1)
+slider5:1.5<0.5,4,0.1>Band width (Q)
+slider6:12<0,24,0.5>Maximum reduction (dB)
+slider7:0<0,1,1{Off,On}>Listen to the detected band
+slider8:0<0,24,0.1>Reduction readout (dB)
+
+@init
+ext_noinit = 1;
+prs = 4000000;
+prs[0] = 5500;
+prs[1] = -30;
+prs[2] = 4;
+prs[3] = 1.5;
+prs[4] = 12;
+prs[5] = 5500;
+prs[6] = -26;
+prs[7] = 3;
+prs[8] = 1.5;
+prs[9] = 8;
+prs[10] = 5500;
+prs[11] = -36;
+prs[12] = 6;
+prs[13] = 1.5;
+prs[14] = 18;
+prs[15] = 7000;
+prs[16] = -30;
+prs[17] = 4;
+prs[18] = 1.5;
+prs[19] = 12;
+prs[20] = 7000;
+prs[21] = -26;
+prs[22] = 3;
+prs[23] = 1.5;
+prs[24] = 8;
+prs[25] = 7000;
+prs[26] = -36;
+prs[27] = 6;
+prs[28] = 1.5;
+prs[29] = 18;
+prs[30] = 8500;
+prs[31] = -32;
+prs[32] = 4;
+prs[33] = 1.5;
+prs[34] = 12;
+prs[35] = 6000;
+prs[36] = -28;
+prs[37] = 3;
+prs[38] = 1.2;
+prs[39] = 8;
+prs[40] = 6500;
+prs[41] = -30;
+prs[42] = 4;
+prs[43] = 1.5;
+prs[44] = 12;
+prs[45] = 6500;
+prs[46] = -27;
+prs[47] = 3;
+prs[48] = 1.2;
+prs[49] = 9;
+prs[50] = 6500;
+prs[51] = -40;
+prs[52] = 8;
+prs[53] = 2;
+prs[54] = 20;
+prs[55] = 6000;
+prs[56] = -28;
+prs[57] = 2.5;
+prs[58] = 0.7;
+prs[59] = 8;
+prs[60] = 4200;
+prs[61] = -30;
+prs[62] = 4;
+prs[63] = 1.5;
+prs[64] = 10;
+prs[65] = 10000;
+prs[66] = -32;
+prs[67] = 4;
+prs[68] = 1.2;
+prs[69] = 10;
+prs[70] = 7500;
+prs[71] = -34;
+prs[72] = 5;
+prs[73] = 1.5;
+prs[74] = 14;
+function load_preset(m) local(i) (
+  i = m*5;
+  slider2 = prs[i+0];
+  slider3 = prs[i+1];
+  slider4 = prs[i+2];
+  slider5 = prs[i+3];
+  slider6 = prs[i+4];
+  sliderchange(62);
+);
+
+// type 0 peak, 1 low shelf, 2 high shelf
+function bq_set(c, type, f, db, q) local(A,w0,cs,sn,al,a0,sA) (
+  f = min(f, srate*0.45);
+  A = exp(db*0.0575646273248511);
+  w0 = 2*$pi*f/srate; cs = cos(w0); sn = sin(w0);
+  type == 0 ? (
+    al = sn/(2*q);
+    a0 = 1+al/A;
+    c[0] = (1+al*A)/a0; c[1] = -2*cs/a0; c[2] = (1-al*A)/a0; c[3] = -2*cs/a0; c[4] = (1-al/A)/a0;
+  ) : type == 1 ? (
+    sA = sqrt(A)*sn*1.41421356237;
+    a0 = (A+1)+(A-1)*cs+sA;
+    c[0] = A*((A+1)-(A-1)*cs+sA)/a0;
+    c[1] = 2*A*((A-1)-(A+1)*cs)/a0;
+    c[2] = A*((A+1)-(A-1)*cs-sA)/a0;
+    c[3] = -2*((A-1)+(A+1)*cs)/a0;
+    c[4] = ((A+1)+(A-1)*cs-sA)/a0;
+  ) : (
+    sA = sqrt(A)*sn*1.41421356237;
+    a0 = (A+1)-(A-1)*cs+sA;
+    c[0] = A*((A+1)+(A-1)*cs+sA)/a0;
+    c[1] = -2*A*((A-1)+(A+1)*cs)/a0;
+    c[2] = A*((A+1)+(A-1)*cs-sA)/a0;
+    c[3] = 2*((A-1)-(A+1)*cs)/a0;
+    c[4] = ((A+1)-(A-1)*cs-sA)/a0;
+  );
+);
+function bq_lp(c, f, q) local(w0,cs,al,a0) (
+  w0 = 2*$pi*f/srate; cs = cos(w0); al = sin(w0)/(2*q);
+  a0 = 1+al;
+  c[0] = (1-cs)*0.5/a0; c[1] = (1-cs)/a0; c[2] = (1-cs)*0.5/a0; c[3] = -2*cs/a0; c[4] = (1-al)/a0;
+);
+function bq_hp(c, f, q) local(w0,cs,al,a0) (
+  w0 = 2*$pi*f/srate; cs = cos(w0); al = sin(w0)/(2*q);
+  a0 = 1+al;
+  c[0] = (1+cs)*0.5/a0; c[1] = -(1+cs)/a0; c[2] = (1+cs)*0.5/a0; c[3] = -2*cs/a0; c[4] = (1-al)/a0;
+);
+function bq_bp(c, f, q) local(w0,cs,al,a0) (
+  w0 = 2*$pi*f/srate; cs = cos(w0); al = sin(w0)/(2*q);
+  a0 = 1+al;
+  c[0] = al/a0; c[1] = 0; c[2] = -al/a0; c[3] = -2*cs/a0; c[4] = (1-al)/a0;
+);
+function bq_run(c, s, x) local(y) (
+  y = c[0]*x + c[1]*s[0] + c[2]*s[1] - c[3]*s[2] - c[4]*s[3];
+  s[1] = s[0]; s[0] = x; s[3] = s[2]; s[2] = y;
+  y;
+);
+
+
+bc = 100; sbL = 120; sbR = 140;
+
+
+@slider
+loaded ? (
+  slider1 != last_mode ? (
+    slider1 < 15 ? load_preset(slider1);
+    last_mode = slider1;
+  );
+) : (
+  last_mode = slider1;
+  loaded = 1;
+);
+
+bq_bp(bc, min(slider2, srate*0.45), slider5);
+thr = slider3;
+ratio = slider4;
+maxr = slider6;
+ac = exp(-1/(0.001*srate));
+rc = exp(-1/(0.04*srate));
+dec = exp(-1/(0.01*srate));
+
+
+@block
+
+cnt += samplesblock;
+cnt > srate*0.2 ? (
+  slider8 = gmax;
+  sliderchange(128);
+  cnt = 0;
+  gmax = 0;
+);
+
+
+@sample
+
+bl = bq_run(bc, sbL, spl0);
+br = bq_run(bc, sbR, spl1);
+d = max(abs(bl), abs(br));
+env = d > env ? d : d + dec*(env - d);
+over = 20*log10(max(env, 0.000000001)) - thr;
+gr = over > 0 ? min(maxr, over*(1 - 1/ratio)) : 0;
+gs = gr > gs ? gr + ac*(gs - gr) : gr + rc*(gs - gr);
+gs > gmax ? gmax = gs;
+gain = exp(-gs*0.115129254649702);
+slider7 > 0.5 ? (
+  spl0 = bl;
+  spl1 = br;
+) : (
+  spl0 = spl0 - bl*(1 - gain);
+  spl1 = spl1 - br*(1 - gain);
+);
+

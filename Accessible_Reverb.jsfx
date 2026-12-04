@@ -1,0 +1,658 @@
+desc:Accessible Reverb
+tags:accessible reverb
+author:Accessible JS Plugins
+version:5.1
+
+slider1:0<0,34,1{Vocal - Natural Room,Vocal - Small Booth,Vocal - Intimate Close,Vocal - Warm Plate,Vocal - Bright Plate,Vocal - Studio Hall,Vocal - Large Hall,Vocal - Cathedral,Narration - Subtle Warmth,Narration - Studio Air,Narration - Audiobook Light,Podcast - Light Room,Podcast - Broadcast Studio,Drums - Tight Room,Drums - Big Room,Drums - Snare Plate,Guitar - Warm Hall,Sitar - Temple Hall,Tabla or Percussion - Small Hall,Flute or Violin - Concert Space,Piano - Concert Hall,Piano - Intimate Room,Choir - Church,Ambient Wash,Slapback Room,Tiled Bathroom,Cave,Bhajan - Temple Hall,Carnatic - Concert Hall,Ghazal - Warm Room,Film Song - Lush Plate,Voice Over - Dry Room,Harmonium or Keys - Room,Natural - Small Studio,Custom}>Preset
+slider2:45<0,100,1>Room size (percent)
+slider3:35<0,100,1>Sustain level (percent)
+slider4:35<0,100,1>Ambience level (percent)
+slider5:100<0,200,1>Stereo level (percent)
+slider6:-1<-12,12,0.5>Bass level (dB)
+slider7:0<-12,12,0.5>Mid level (dB)
+slider8:0<-12,12,0.5>High level (dB)
+slider9:45<0,95,1>Damping (percent)
+slider10:10<0,200,1>Pre-delay (ms)
+slider11:22<0,100,1>Reverb mix (percent)
+slider12:25<0,100,1>Movement (percent)
+slider13:60<0,100,1>Smoothness (percent)
+slider14:0<-12,12,0.5>Reverb output trim (dB)
+
+@init
+ext_noinit = 1;
+prs = 4000000;
+prs[0] = 45;
+prs[1] = 35;
+prs[2] = 35;
+prs[3] = 100;
+prs[4] = -1;
+prs[5] = 0;
+prs[6] = 0;
+prs[7] = 45;
+prs[8] = 10;
+prs[9] = 22;
+prs[10] = 25;
+prs[11] = 60;
+prs[12] = 15;
+prs[13] = 12;
+prs[14] = 30;
+prs[15] = 80;
+prs[16] = -2;
+prs[17] = 0;
+prs[18] = -1;
+prs[19] = 60;
+prs[20] = 3;
+prs[21] = 15;
+prs[22] = 15;
+prs[23] = 55;
+prs[24] = 20;
+prs[25] = 18;
+prs[26] = 25;
+prs[27] = 90;
+prs[28] = -2;
+prs[29] = 1;
+prs[30] = 0;
+prs[31] = 55;
+prs[32] = 2;
+prs[33] = 10;
+prs[34] = 15;
+prs[35] = 55;
+prs[36] = 50;
+prs[37] = 45;
+prs[38] = 10;
+prs[39] = 110;
+prs[40] = -1;
+prs[41] = 0;
+prs[42] = 1;
+prs[43] = 30;
+prs[44] = 12;
+prs[45] = 25;
+prs[46] = 35;
+prs[47] = 75;
+prs[48] = 50;
+prs[49] = 40;
+prs[50] = 8;
+prs[51] = 120;
+prs[52] = -2;
+prs[53] = 0;
+prs[54] = 3;
+prs[55] = 15;
+prs[56] = 10;
+prs[57] = 25;
+prs[58] = 35;
+prs[59] = 75;
+prs[60] = 70;
+prs[61] = 55;
+prs[62] = 25;
+prs[63] = 110;
+prs[64] = 0;
+prs[65] = 0;
+prs[66] = 0;
+prs[67] = 40;
+prs[68] = 25;
+prs[69] = 25;
+prs[70] = 35;
+prs[71] = 65;
+prs[72] = 85;
+prs[73] = 70;
+prs[74] = 22;
+prs[75] = 120;
+prs[76] = 0;
+prs[77] = 0;
+prs[78] = -1;
+prs[79] = 45;
+prs[80] = 35;
+prs[81] = 28;
+prs[82] = 40;
+prs[83] = 65;
+prs[84] = 100;
+prs[85] = 90;
+prs[86] = 15;
+prs[87] = 130;
+prs[88] = 1;
+prs[89] = -1;
+prs[90] = -2;
+prs[91] = 50;
+prs[92] = 45;
+prs[93] = 30;
+prs[94] = 45;
+prs[95] = 70;
+prs[96] = 25;
+prs[97] = 20;
+prs[98] = 30;
+prs[99] = 80;
+prs[100] = -3;
+prs[101] = 0;
+prs[102] = -1;
+prs[103] = 60;
+prs[104] = 5;
+prs[105] = 12;
+prs[106] = 15;
+prs[107] = 55;
+prs[108] = 35;
+prs[109] = 28;
+prs[110] = 30;
+prs[111] = 100;
+prs[112] = -3;
+prs[113] = 0;
+prs[114] = 1;
+prs[115] = 45;
+prs[116] = 8;
+prs[117] = 14;
+prs[118] = 20;
+prs[119] = 60;
+prs[120] = 20;
+prs[121] = 15;
+prs[122] = 25;
+prs[123] = 70;
+prs[124] = -4;
+prs[125] = 0;
+prs[126] = -2;
+prs[127] = 65;
+prs[128] = 4;
+prs[129] = 8;
+prs[130] = 10;
+prs[131] = 55;
+prs[132] = 30;
+prs[133] = 22;
+prs[134] = 35;
+prs[135] = 90;
+prs[136] = -3;
+prs[137] = 0;
+prs[138] = 0;
+prs[139] = 55;
+prs[140] = 5;
+prs[141] = 10;
+prs[142] = 15;
+prs[143] = 55;
+prs[144] = 28;
+prs[145] = 25;
+prs[146] = 30;
+prs[147] = 100;
+prs[148] = -2;
+prs[149] = 0;
+prs[150] = 1;
+prs[151] = 45;
+prs[152] = 6;
+prs[153] = 14;
+prs[154] = 20;
+prs[155] = 60;
+prs[156] = 30;
+prs[157] = 22;
+prs[158] = 45;
+prs[159] = 110;
+prs[160] = 0;
+prs[161] = 0;
+prs[162] = 0;
+prs[163] = 45;
+prs[164] = 3;
+prs[165] = 22;
+prs[166] = 20;
+prs[167] = 60;
+prs[168] = 70;
+prs[169] = 50;
+prs[170] = 45;
+prs[171] = 130;
+prs[172] = 1;
+prs[173] = 0;
+prs[174] = 0;
+prs[175] = 35;
+prs[176] = 12;
+prs[177] = 30;
+prs[178] = 30;
+prs[179] = 65;
+prs[180] = 45;
+prs[181] = 45;
+prs[182] = 5;
+prs[183] = 120;
+prs[184] = -3;
+prs[185] = 0;
+prs[186] = 2;
+prs[187] = 20;
+prs[188] = 5;
+prs[189] = 28;
+prs[190] = 35;
+prs[191] = 75;
+prs[192] = 65;
+prs[193] = 55;
+prs[194] = 20;
+prs[195] = 120;
+prs[196] = 0;
+prs[197] = 0;
+prs[198] = -1;
+prs[199] = 45;
+prs[200] = 20;
+prs[201] = 26;
+prs[202] = 35;
+prs[203] = 65;
+prs[204] = 75;
+prs[205] = 65;
+prs[206] = 18;
+prs[207] = 130;
+prs[208] = 1;
+prs[209] = 0;
+prs[210] = -1;
+prs[211] = 40;
+prs[212] = 25;
+prs[213] = 28;
+prs[214] = 40;
+prs[215] = 70;
+prs[216] = 45;
+prs[217] = 35;
+prs[218] = 40;
+prs[219] = 110;
+prs[220] = 0;
+prs[221] = 0;
+prs[222] = 0;
+prs[223] = 40;
+prs[224] = 6;
+prs[225] = 20;
+prs[226] = 25;
+prs[227] = 60;
+prs[228] = 80;
+prs[229] = 65;
+prs[230] = 20;
+prs[231] = 120;
+prs[232] = -1;
+prs[233] = 0;
+prs[234] = 1;
+prs[235] = 35;
+prs[236] = 25;
+prs[237] = 26;
+prs[238] = 40;
+prs[239] = 70;
+prs[240] = 85;
+prs[241] = 70;
+prs[242] = 20;
+prs[243] = 130;
+prs[244] = 0;
+prs[245] = 0;
+prs[246] = 0;
+prs[247] = 35;
+prs[248] = 30;
+prs[249] = 26;
+prs[250] = 40;
+prs[251] = 70;
+prs[252] = 40;
+prs[253] = 30;
+prs[254] = 35;
+prs[255] = 110;
+prs[256] = 0;
+prs[257] = 0;
+prs[258] = 0;
+prs[259] = 45;
+prs[260] = 8;
+prs[261] = 18;
+prs[262] = 25;
+prs[263] = 60;
+prs[264] = 95;
+prs[265] = 85;
+prs[266] = 15;
+prs[267] = 130;
+prs[268] = 1;
+prs[269] = 0;
+prs[270] = -1;
+prs[271] = 40;
+prs[272] = 40;
+prs[273] = 30;
+prs[274] = 45;
+prs[275] = 70;
+prs[276] = 90;
+prs[277] = 95;
+prs[278] = 10;
+prs[279] = 160;
+prs[280] = 0;
+prs[281] = -2;
+prs[282] = 0;
+prs[283] = 55;
+prs[284] = 50;
+prs[285] = 45;
+prs[286] = 70;
+prs[287] = 85;
+prs[288] = 30;
+prs[289] = 15;
+prs[290] = 45;
+prs[291] = 100;
+prs[292] = 0;
+prs[293] = 0;
+prs[294] = 0;
+prs[295] = 50;
+prs[296] = 35;
+prs[297] = 18;
+prs[298] = 10;
+prs[299] = 50;
+prs[300] = 20;
+prs[301] = 40;
+prs[302] = 55;
+prs[303] = 100;
+prs[304] = -4;
+prs[305] = 1;
+prs[306] = 3;
+prs[307] = 10;
+prs[308] = 0;
+prs[309] = 22;
+prs[310] = 10;
+prs[311] = 40;
+prs[312] = 95;
+prs[313] = 85;
+prs[314] = 50;
+prs[315] = 150;
+prs[316] = 2;
+prs[317] = -2;
+prs[318] = -2;
+prs[319] = 60;
+prs[320] = 30;
+prs[321] = 35;
+prs[322] = 50;
+prs[323] = 70;
+prs[324] = 75;
+prs[325] = 70;
+prs[326] = 45;
+prs[327] = 120;
+prs[328] = -2;
+prs[329] = 0;
+prs[330] = -1;
+prs[331] = 50;
+prs[332] = 25;
+prs[333] = 24;
+prs[334] = 30;
+prs[335] = 75;
+prs[336] = 70;
+prs[337] = 55;
+prs[338] = 40;
+prs[339] = 110;
+prs[340] = -2;
+prs[341] = 0;
+prs[342] = 0;
+prs[343] = 45;
+prs[344] = 20;
+prs[345] = 18;
+prs[346] = 25;
+prs[347] = 70;
+prs[348] = 45;
+prs[349] = 40;
+prs[350] = 40;
+prs[351] = 100;
+prs[352] = -1;
+prs[353] = 0;
+prs[354] = -2;
+prs[355] = 60;
+prs[356] = 12;
+prs[357] = 18;
+prs[358] = 25;
+prs[359] = 65;
+prs[360] = 55;
+prs[361] = 60;
+prs[362] = 20;
+prs[363] = 130;
+prs[364] = -3;
+prs[365] = 0;
+prs[366] = 1;
+prs[367] = 35;
+prs[368] = 30;
+prs[369] = 22;
+prs[370] = 35;
+prs[371] = 85;
+prs[372] = 20;
+prs[373] = 15;
+prs[374] = 30;
+prs[375] = 80;
+prs[376] = -4;
+prs[377] = 0;
+prs[378] = -1;
+prs[379] = 55;
+prs[380] = 2;
+prs[381] = 8;
+prs[382] = 15;
+prs[383] = 55;
+prs[384] = 40;
+prs[385] = 35;
+prs[386] = 35;
+prs[387] = 110;
+prs[388] = -3;
+prs[389] = 0;
+prs[390] = -1;
+prs[391] = 50;
+prs[392] = 8;
+prs[393] = 16;
+prs[394] = 25;
+prs[395] = 65;
+prs[396] = 30;
+prs[397] = 25;
+prs[398] = 40;
+prs[399] = 100;
+prs[400] = -2;
+prs[401] = 0;
+prs[402] = -1;
+prs[403] = 50;
+prs[404] = 5;
+prs[405] = 12;
+prs[406] = 20;
+prs[407] = 60;
+function load_preset(m) local(i) (
+  i = m*12;
+  slider2 = prs[i+0];
+  slider3 = prs[i+1];
+  slider4 = prs[i+2];
+  slider5 = prs[i+3];
+  slider6 = prs[i+4];
+  slider7 = prs[i+5];
+  slider8 = prs[i+6];
+  slider9 = prs[i+7];
+  slider10 = prs[i+8];
+  slider11 = prs[i+9];
+  slider12 = prs[i+10];
+  slider13 = prs[i+11];
+  sliderchange(8190);
+);
+
+// type 0 peak, 1 low shelf, 2 high shelf
+function bq_set(c, type, f, db, q) local(A,w0,cs,sn,al,a0,sA) (
+  f = min(f, srate*0.45);
+  A = exp(db*0.0575646273248511);
+  w0 = 2*$pi*f/srate; cs = cos(w0); sn = sin(w0);
+  type == 0 ? (
+    al = sn/(2*q);
+    a0 = 1+al/A;
+    c[0] = (1+al*A)/a0; c[1] = -2*cs/a0; c[2] = (1-al*A)/a0; c[3] = -2*cs/a0; c[4] = (1-al/A)/a0;
+  ) : type == 1 ? (
+    sA = sqrt(A)*sn*1.41421356237;
+    a0 = (A+1)+(A-1)*cs+sA;
+    c[0] = A*((A+1)-(A-1)*cs+sA)/a0;
+    c[1] = 2*A*((A-1)-(A+1)*cs)/a0;
+    c[2] = A*((A+1)-(A-1)*cs-sA)/a0;
+    c[3] = -2*((A-1)+(A+1)*cs)/a0;
+    c[4] = ((A+1)+(A-1)*cs-sA)/a0;
+  ) : (
+    sA = sqrt(A)*sn*1.41421356237;
+    a0 = (A+1)-(A-1)*cs+sA;
+    c[0] = A*((A+1)+(A-1)*cs+sA)/a0;
+    c[1] = -2*A*((A-1)+(A+1)*cs)/a0;
+    c[2] = A*((A+1)+(A-1)*cs-sA)/a0;
+    c[3] = 2*((A-1)-(A+1)*cs)/a0;
+    c[4] = ((A+1)-(A-1)*cs-sA)/a0;
+  );
+);
+function bq_lp(c, f, q) local(w0,cs,al,a0) (
+  w0 = 2*$pi*f/srate; cs = cos(w0); al = sin(w0)/(2*q);
+  a0 = 1+al;
+  c[0] = (1-cs)*0.5/a0; c[1] = (1-cs)/a0; c[2] = (1-cs)*0.5/a0; c[3] = -2*cs/a0; c[4] = (1-al)/a0;
+);
+function bq_hp(c, f, q) local(w0,cs,al,a0) (
+  w0 = 2*$pi*f/srate; cs = cos(w0); al = sin(w0)/(2*q);
+  a0 = 1+al;
+  c[0] = (1+cs)*0.5/a0; c[1] = -(1+cs)/a0; c[2] = (1+cs)*0.5/a0; c[3] = -2*cs/a0; c[4] = (1-al)/a0;
+);
+function bq_bp(c, f, q) local(w0,cs,al,a0) (
+  w0 = 2*$pi*f/srate; cs = cos(w0); al = sin(w0)/(2*q);
+  a0 = 1+al;
+  c[0] = al/a0; c[1] = 0; c[2] = -al/a0; c[3] = -2*cs/a0; c[4] = (1-al)/a0;
+);
+function bq_run(c, s, x) local(y) (
+  y = c[0]*x + c[1]*s[0] + c[2]*s[1] - c[3]*s[2] - c[4]*s[3];
+  s[1] = s[0]; s[0] = x; s[3] = s[2]; s[2] = y;
+  y;
+);
+
+
+srs = srate/44100;
+pdbL = 384000; pdbR = 424000; erb = 464000;
+cLenT = 500000; cLen = 500010; ph = 500020; rf = 500030; gk = 500040; dst = 500050;
+u = 500060; sg = 500070;
+aLen = 500100; aIdx = 500110; aBase = 500120;
+cBase = 500200;
+erT = 500240; erG = 500260; erD = 500280;
+eqc = 500400; eqL = 500420; eqR = 500440;
+cBase[0]=1031; cBase[1]=1327; cBase[2]=1523; cBase[3]=1801;
+cBase[4]=2111; cBase[5]=2437; cBase[6]=2749; cBase[7]=3083;
+rf[0]=0.31; rf[1]=0.47; rf[2]=0.59; rf[3]=0.71; rf[4]=0.83; rf[5]=0.97; rf[6]=1.09; rf[7]=1.21;
+sg[0]=1; sg[1]=1; sg[2]=-1; sg[3]=1; sg[4]=-1; sg[5]=1; sg[6]=1; sg[7]=-1;
+j = 0;
+loop(8, ph[j] = j*0.8; j += 1;);
+aBase[0]=142; aBase[1]=107; aBase[2]=379; aBase[3]=277;
+aBase[4]=149; aBase[5]=113; aBase[6]=389; aBase[7]=283;
+j = 0;
+loop(8, aLen[j] = floor(aBase[j]*srs); j += 1;);
+erT[0]=7.3; erT[1]=13.1; erT[2]=19.7; erT[3]=29.3; erT[4]=37.9; erT[5]=47.7; erT[6]=61.3; erT[7]=73.1;
+erT[8]=9.1; erT[9]=15.7; erT[10]=23.3; erT[11]=31.7; erT[12]=43.1; erT[13]=53.9; erT[14]=67.7; erT[15]=79.3;
+j = 0;
+loop(2,
+  erG[j*8+0]=0.8;  erG[j*8+1]=-0.7; erG[j*8+2]=0.6;  erG[j*8+3]=-0.55;
+  erG[j*8+4]=0.45; erG[j*8+5]=-0.4; erG[j*8+6]=0.33; erG[j*8+7]=-0.3;
+  j += 1;
+);
+
+
+@slider
+loaded ? (
+  slider1 != last_mode ? (
+    slider1 < 34 ? load_preset(slider1);
+    last_mode = slider1;
+  );
+) : (
+  last_mode = slider1;
+  loaded = 1;
+);
+
+szs = 0.4 + slider2*0.014;
+rt60 = 0.3*exp(3.40119738*slider3*0.01);
+damp = slider9*0.01*0.85;
+k = 0;
+loop(8,
+  cLenT[k] = min(floor(cBase[k]*szs*srs), 38000);
+  gk[k] = min(exp(-6.90775527898*cLenT[k]/(srate*rt60)), 0.995);
+  k += 1;
+);
+cinit ? 0 : (
+  k = 0;
+  loop(8, cLen[k] = cLenT[k]; k += 1;);
+  cinit = 1;
+);
+gsum = 0; k = 0;
+loop(8, gsum += gk[k]; k += 1;);
+nrm = sqrt(max(1 - sqr(gsum/8), 0.0001))*1.8;
+md = slider12*0.01*6*srs;
+dgc = 0.2 + 0.55*slider13*0.01;
+k = 0;
+loop(16,
+  erD[k] = min(29990, max(1, floor(erT[k]*(0.5+slider2*0.01)*0.001*srate)));   // must stay inside the 30000 sample buffer (352.8/384 kHz)
+  k += 1;
+);
+pdlen = min(floor(slider10*0.001*srate), 39000);
+ambg = slider4*0.01*0.35;
+wdt = slider5*0.01;
+mixv = slider11*0.01;
+trimg = exp(slider14*0.115129254649702);
+tk_hp = 1 - exp(-2*$pi*90/srate);
+er_lp = 1 - exp(-2*$pi*min(14000 - 90*slider9, srate*0.45)/srate);
+bq_set(eqc+0,  1,  200, slider6, 0.7);
+bq_set(eqc+5,  0, 1000, slider7, 0.7);
+bq_set(eqc+10, 2, 5000, slider8, 0.7);
+
+
+@sample
+
+// pre-delay (left and right)
+pdbL[pdw] = spl0; pdbR[pdw] = spl1;
+pr = pdw - pdlen; pr < 0 ? pr += 40000;
+xl = pdbL[pr]; xr = pdbR[pr];
+pdw += 1; pdw >= 40000 ? pdw = 0;
+pmono = (xl+xr)*0.5;                      // the early reflections also come after the pre-delay
+// no deep bass into the reverb tail (a real room does not build up rumble; keeps the voice clear)
+thL += tk_hp*(xl - thL); xl -= thL;
+thR += tk_hp*(xr - thR); xr -= thR;
+// input smoothing with series allpass filters
+j = 0;
+loop(4,
+  b = 320000 + j*4000 + aIdx[j];
+  bo = b[0]; w = xl + dgc*bo; b[0] = w; xl = bo - dgc*w;
+  aIdx[j] += 1; aIdx[j] >= aLen[j] ? aIdx[j] = 0;
+  j += 1;
+);
+loop(4,
+  b = 320000 + j*4000 + aIdx[j];
+  bo = b[0]; w = xr + dgc*bo; b[0] = w; xr = bo - dgc*w;
+  aIdx[j] += 1; aIdx[j] >= aLen[j] ? aIdx[j] = 0;
+  j += 1;
+);
+// eight delay lines with slow movement and damping
+k = 0;
+loop(8,
+  cLen[k] += (cLenT[k] - cLen[k])*0.0003;
+  d = cLen[k] + md*sin(ph[k]);
+  ph[k] += rf[k]*6.28318530718/srate; ph[k] > 6.28318530718 ? ph[k] -= 6.28318530718;
+  rp = fw - d; rp < 0 ? rp += 40000;
+  i0 = floor(rp); fr = rp - i0; i1 = i0 + 1; i1 >= 40000 ? i1 = 0;
+  b = k*40000;
+  y = b[i0]*(1-fr) + b[i1]*fr;
+  dst[k] = y*(1-damp) + dst[k]*damp;
+  u[k] = dst[k]*gk[k];
+  k += 1;
+);
+oL = (u[0] - u[2] + u[4] - u[6])*0.5;
+oR = (u[1] - u[3] + u[5] - u[7])*0.5;
+// mix the lines together (Hadamard matrix)
+h = 1;
+loop(3,
+  i = 0;
+  loop(8,
+    (i & h) == 0 ? (
+      a = u[i]; cc = u[i+h]; u[i] = a + cc; u[i+h] = a - cc;
+    );
+    i += 1;
+  );
+  h *= 2;
+);
+k = 0;
+loop(8,
+  b = k*40000;
+  inp = (k & 1) ? xr : xl;
+  b[fw] = u[k]*0.35355339 + inp*sg[k]*0.3;
+  k += 1;
+);
+fw += 1; fw >= 40000 ? fw = 0;
+// early reflections for ambience
+erb[erw] = pmono;
+eL = 0; eR = 0; t = 0;
+loop(8,
+  p = erw - erD[t]; p < 0 ? p += 30000;
+  eL += erG[t]*erb[p];
+  p = erw - erD[t+8]; p < 0 ? p += 30000;
+  eR += erG[t+8]*erb[p];
+  t += 1;
+);
+erw += 1; erw >= 30000 ? erw = 0;
+// walls absorb high frequencies: the reflections are a little darker (follows the damping)
+elL += er_lp*(eL - elL); eL = elL;
+elR += er_lp*(eR - elR); eR = elR;
+wl = oL*nrm*trimg + eL*ambg;
+wr = oR*nrm*trimg + eR*ambg;
+// stereo level
+m = (wl+wr)*0.5; s = (wl-wr)*0.5*wdt;
+wl = m+s; wr = m-s;
+// bass, mid, high level of the reverb
+wl = bq_run(eqc+0, eqL+0, wl); wl = bq_run(eqc+5, eqL+4, wl); wl = bq_run(eqc+10, eqL+8, wl);
+wr = bq_run(eqc+0, eqR+0, wr); wr = bq_run(eqc+5, eqR+4, wr); wr = bq_run(eqc+10, eqR+8, wr);
+spl0 = spl0*(1-mixv*0.5) + wl*mixv;
+spl1 = spl1*(1-mixv*0.5) + wr*mixv;
+

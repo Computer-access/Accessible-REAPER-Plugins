@@ -1,0 +1,395 @@
+desc:Accessible Delay
+tags:accessible delay echo
+author:Accessible JS Plugins
+version:5.1
+
+slider1:0<0,24,1{Vocal - Short Slapback,Vocal - Classic Slapback 120 ms,Vocal - Subtle Echo Eighth Note,Vocal - Quarter Note Echo,Vocal - Dotted Eighth Echo,Vocal - Triplet Echo,Vocal - Ping-Pong Eighth,Vocal - Ping-Pong Quarter,Vocal - Long Ambient Echo,Vocal - Warm Tape Echo,Narration - Very Light Echo,Wide Stereo Doubler,Quick Thickener,Guitar - Rhythmic Echo,Sitar - Gentle Echo,Drums - Snare Echo,Dub Echo,Wide Ping-Pong Long,Robot Echo,Bhajan - Hall Echo,Film Song - Lush Stereo Echo,Ghazal - Soft Echo,Flute - Airy Echo,Speech - Room Thickener,Custom}>Preset
+slider2:0<0,1,1{Normal time in ms,Tempo sync}>Mode
+slider3:90<1,3000,1>Delay time (ms)
+slider4:3<0,11,1{1/16 note,1/16 triplet,1/16 dotted,1/8 note,1/8 triplet,1/8 dotted,1/4 note,1/4 triplet,1/4 dotted,1/2 note,1/2 dotted,1 bar}>Note length
+slider5:0<0,1,1{Off,On}>Ping-pong
+slider6:10<0,95,1>Feedback (percent)
+slider7:0<0,100,1>Right extra delay (percent)
+slider8:150<20,2000,1:log>Repeats low cut (Hz)
+slider9:5000<1000,20000,10:log>Repeats high cut (Hz)
+slider10:18<0,100,1>Delay mix (percent)
+slider11:30<0,100,1>Ducking (percent)
+slider12:0<0,3100,0.1>Delay time readout (ms)
+slider13:0<0,100,1>Tape feel (percent)
+
+@init
+ext_noinit = 1;
+prs = 4000000;
+prs[0] = 0;
+prs[1] = 90;
+prs[2] = 3;
+prs[3] = 0;
+prs[4] = 10;
+prs[5] = 0;
+prs[6] = 150;
+prs[7] = 5000;
+prs[8] = 18;
+prs[9] = 30;
+prs[10] = 0;
+prs[11] = 0;
+prs[12] = 120;
+prs[13] = 3;
+prs[14] = 0;
+prs[15] = 15;
+prs[16] = 0;
+prs[17] = 150;
+prs[18] = 4500;
+prs[19] = 22;
+prs[20] = 20;
+prs[21] = 0;
+prs[22] = 1;
+prs[23] = 350;
+prs[24] = 3;
+prs[25] = 0;
+prs[26] = 25;
+prs[27] = 0;
+prs[28] = 150;
+prs[29] = 6000;
+prs[30] = 15;
+prs[31] = 50;
+prs[32] = 0;
+prs[33] = 1;
+prs[34] = 350;
+prs[35] = 6;
+prs[36] = 0;
+prs[37] = 30;
+prs[38] = 0;
+prs[39] = 150;
+prs[40] = 5500;
+prs[41] = 18;
+prs[42] = 55;
+prs[43] = 0;
+prs[44] = 1;
+prs[45] = 350;
+prs[46] = 5;
+prs[47] = 0;
+prs[48] = 30;
+prs[49] = 0;
+prs[50] = 150;
+prs[51] = 6000;
+prs[52] = 18;
+prs[53] = 50;
+prs[54] = 0;
+prs[55] = 1;
+prs[56] = 350;
+prs[57] = 4;
+prs[58] = 0;
+prs[59] = 28;
+prs[60] = 0;
+prs[61] = 150;
+prs[62] = 6000;
+prs[63] = 16;
+prs[64] = 50;
+prs[65] = 0;
+prs[66] = 1;
+prs[67] = 350;
+prs[68] = 3;
+prs[69] = 1;
+prs[70] = 35;
+prs[71] = 0;
+prs[72] = 150;
+prs[73] = 6000;
+prs[74] = 18;
+prs[75] = 40;
+prs[76] = 0;
+prs[77] = 1;
+prs[78] = 350;
+prs[79] = 6;
+prs[80] = 1;
+prs[81] = 40;
+prs[82] = 0;
+prs[83] = 150;
+prs[84] = 5500;
+prs[85] = 18;
+prs[86] = 45;
+prs[87] = 0;
+prs[88] = 1;
+prs[89] = 350;
+prs[90] = 9;
+prs[91] = 0;
+prs[92] = 45;
+prs[93] = 0;
+prs[94] = 200;
+prs[95] = 4000;
+prs[96] = 20;
+prs[97] = 60;
+prs[98] = 25;
+prs[99] = 0;
+prs[100] = 380;
+prs[101] = 3;
+prs[102] = 0;
+prs[103] = 38;
+prs[104] = 0;
+prs[105] = 180;
+prs[106] = 3500;
+prs[107] = 22;
+prs[108] = 35;
+prs[109] = 60;
+prs[110] = 0;
+prs[111] = 140;
+prs[112] = 3;
+prs[113] = 0;
+prs[114] = 8;
+prs[115] = 0;
+prs[116] = 200;
+prs[117] = 4000;
+prs[118] = 8;
+prs[119] = 60;
+prs[120] = 0;
+prs[121] = 0;
+prs[122] = 28;
+prs[123] = 3;
+prs[124] = 0;
+prs[125] = 0;
+prs[126] = 45;
+prs[127] = 100;
+prs[128] = 12000;
+prs[129] = 40;
+prs[130] = 0;
+prs[131] = 0;
+prs[132] = 0;
+prs[133] = 16;
+prs[134] = 3;
+prs[135] = 0;
+prs[136] = 0;
+prs[137] = 30;
+prs[138] = 100;
+prs[139] = 12000;
+prs[140] = 30;
+prs[141] = 0;
+prs[142] = 0;
+prs[143] = 1;
+prs[144] = 350;
+prs[145] = 5;
+prs[146] = 0;
+prs[147] = 35;
+prs[148] = 0;
+prs[149] = 120;
+prs[150] = 7000;
+prs[151] = 25;
+prs[152] = 20;
+prs[153] = 0;
+prs[154] = 1;
+prs[155] = 350;
+prs[156] = 6;
+prs[157] = 0;
+prs[158] = 28;
+prs[159] = 0;
+prs[160] = 150;
+prs[161] = 7000;
+prs[162] = 18;
+prs[163] = 0;
+prs[164] = 20;
+prs[165] = 1;
+prs[166] = 350;
+prs[167] = 3;
+prs[168] = 0;
+prs[169] = 20;
+prs[170] = 0;
+prs[171] = 200;
+prs[172] = 6000;
+prs[173] = 20;
+prs[174] = 20;
+prs[175] = 0;
+prs[176] = 1;
+prs[177] = 350;
+prs[178] = 8;
+prs[179] = 0;
+prs[180] = 70;
+prs[181] = 0;
+prs[182] = 250;
+prs[183] = 3000;
+prs[184] = 35;
+prs[185] = 20;
+prs[186] = 70;
+prs[187] = 0;
+prs[188] = 500;
+prs[189] = 3;
+prs[190] = 1;
+prs[191] = 45;
+prs[192] = 0;
+prs[193] = 150;
+prs[194] = 5000;
+prs[195] = 22;
+prs[196] = 35;
+prs[197] = 0;
+prs[198] = 0;
+prs[199] = 35;
+prs[200] = 3;
+prs[201] = 0;
+prs[202] = 70;
+prs[203] = 0;
+prs[204] = 100;
+prs[205] = 6000;
+prs[206] = 40;
+prs[207] = 0;
+prs[208] = 0;
+prs[209] = 1;
+prs[210] = 350;
+prs[211] = 6;
+prs[212] = 0;
+prs[213] = 30;
+prs[214] = 0;
+prs[215] = 200;
+prs[216] = 4500;
+prs[217] = 16;
+prs[218] = 45;
+prs[219] = 30;
+prs[220] = 1;
+prs[221] = 350;
+prs[222] = 5;
+prs[223] = 1;
+prs[224] = 35;
+prs[225] = 0;
+prs[226] = 180;
+prs[227] = 5000;
+prs[228] = 18;
+prs[229] = 50;
+prs[230] = 25;
+prs[231] = 1;
+prs[232] = 350;
+prs[233] = 6;
+prs[234] = 0;
+prs[235] = 22;
+prs[236] = 8;
+prs[237] = 220;
+prs[238] = 3800;
+prs[239] = 14;
+prs[240] = 55;
+prs[241] = 35;
+prs[242] = 1;
+prs[243] = 350;
+prs[244] = 4;
+prs[245] = 1;
+prs[246] = 30;
+prs[247] = 0;
+prs[248] = 300;
+prs[249] = 6500;
+prs[250] = 16;
+prs[251] = 40;
+prs[252] = 15;
+prs[253] = 0;
+prs[254] = 22;
+prs[255] = 3;
+prs[256] = 0;
+prs[257] = 0;
+prs[258] = 40;
+prs[259] = 200;
+prs[260] = 8000;
+prs[261] = 10;
+prs[262] = 0;
+prs[263] = 0;
+function load_preset(m) local(i) (
+  i = m*11;
+  slider2 = prs[i+0];
+  slider3 = prs[i+1];
+  slider4 = prs[i+2];
+  slider5 = prs[i+3];
+  slider6 = prs[i+4];
+  slider7 = prs[i+5];
+  slider8 = prs[i+6];
+  slider9 = prs[i+7];
+  slider10 = prs[i+8];
+  slider11 = prs[i+9];
+  slider13 = prs[i+10];
+  sliderchange(2046 + 4096);
+);
+
+bs = ceil(srate*3.1) + 8;
+bufL = 0; bufR = bs;
+bt = 3000000; fsL = 3000100; fsR = 3000110;
+bt[0]=0.25; bt[1]=0.1666667; bt[2]=0.375; bt[3]=0.5; bt[4]=0.3333333; bt[5]=0.75;
+bt[6]=1; bt[7]=0.6666667; bt[8]=1.5; bt[9]=2; bt[10]=3; bt[11]=4;
+sL = srate*0.35; sR = srate*0.35;
+function fbfilt(x, s) (
+  s[0] += lpa*(x - s[0]);
+  s[1] += hpa*(s[0] - s[1]);
+  s[0] - s[1];
+);
+
+
+@slider
+loaded ? (
+  slider1 != last_mode ? (
+    slider1 < 24 ? load_preset(slider1);
+    last_mode = slider1;
+  );
+) : (
+  last_mode = slider1;
+  loaded = 1;
+);
+
+tape = slider13*0.01;
+lpa = 1 - exp(-2*$pi*min(slider9*(1 - 0.45*tape), srate*0.45)/srate);   // tape is a little darker
+wow_d = tape*0.0012*srate;                                                 // up to 1.2 ms of slow wobble
+wow_w = 2*$pi*0.55/srate; flt_w = 2*$pi*6.3/srate;
+hpa = 1 - exp(-2*$pi*slider8/srate);
+fb = slider6*0.01;
+mixv = slider10*0.01;
+pp = slider5 > 0.5;
+ea = 1 - exp(-1/(0.005*srate));
+er = 1 - exp(-1/(0.15*srate));
+
+
+@block
+
+tp = tempo > 0 ? tempo : 120;
+ms = slider2 > 0.5 ? bt[slider4]*60000/tp : slider3;
+dtL = ms*0.001*srate;
+dtL > bs-4 ? ( dtL = bs-4; ms = dtL*1000/srate; );   // long note values at slow tempo are limited to the buffer; show the real time
+dtR = dtL*(1 + slider7*0.01);
+dtR > bs-4 ? dtR = bs-4;
+abs(slider12 - ms) > 0.05 ? (
+  slider12 = ms;
+  sliderchange(2048);
+);
+
+
+@sample
+
+sL += (dtL - sL)*0.001;
+sR += (dtR - sR)*0.001;
+// tape feel: slow wow plus a little flutter (left and right move a little differently)
+wp_ph += wow_w; wp_ph > 2*$pi ? wp_ph -= 2*$pi;
+fl_ph += flt_w; fl_ph > 2*$pi ? fl_ph -= 2*$pi;
+md = wow_d*(sin(wp_ph) + 0.15*sin(fl_ph));
+mdr = wow_d*(sin(wp_ph + 0.9) + 0.15*sin(fl_ph + 1.7));
+rp = wp - min(max(sL + md, 2), bs-4); rp < 0 ? rp += bs;
+i0 = floor(rp); fr = rp - i0; i1 = i0 + 1; i1 >= bs ? i1 = 0;
+oL = bufL[i0]*(1-fr) + bufL[i1]*fr;
+rp = wp - min(max(sR + mdr, 2), bs-4); rp < 0 ? rp += bs;
+i0 = floor(rp); fr = rp - i0; i1 = i0 + 1; i1 >= bs ? i1 = 0;
+oR = bufR[i0]*(1-fr) + bufR[i1]*fr;
+fL = oL*fb;
+fR = oR*fb;
+pp ? (
+  wl = (spl0+spl1)*0.5 + fR;
+  wr = fL;
+) : (
+  wl = spl0 + fL;
+  wr = spl1 + fR;
+);
+// every echo (also the first one) gets the low cut and high cut, like a real echo
+wl = fbfilt(wl, fsL); wr = fbfilt(wr, fsR);
+tape > 0 ? (
+  // soft tape saturation: loud repeats are gently rounded instead of building up harshly
+  wl = wl/(1 + tape*0.6*abs(wl));
+  wr = wr/(1 + tape*0.6*abs(wr));
+);
+bufL[wp] = wl;
+bufR[wp] = wr;
+wp += 1; wp >= bs ? wp = 0;
+e = max(abs(spl0), abs(spl1));
+ev += (e > ev ? ea : er)*(e - ev);
+dk = (20*log10(ev + 0.000000001) + 40)/20;
+dk < 0 ? dk = 0;
+dk > 1 ? dk = 1;
+dg = 1 - dk*slider11*0.01;
+spl0 += oL*mixv*dg;
+spl1 += oR*mixv*dg;
+

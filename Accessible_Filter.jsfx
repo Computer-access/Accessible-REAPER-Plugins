@@ -1,0 +1,238 @@
+desc:Accessible Filter (High-pass and Low-pass)
+tags:accessible filter highpass lowpass
+author:Accessible JS Plugins
+version:5.1
+
+slider1:0<0,22,1{Vocal - Low Cut 80 Hz,Vocal - Low Cut and Soft Top,Speech - Low Cut 100 Hz,Narration - Rumble Cut 70 Hz,Podcast - Low Cut 120 Hz,Gentle Low Cut 60 Hz,Remove Deep Rumble 40 Hz Steep,Remove Plosives 150 Hz,Remove Wind Noise 200 Hz,Remove Hiss Above 10 kHz,Soften Harshness Above 8 kHz,Warm and Dark Above 5 kHz,Voice Band Focus,Telephone Voice,Old Radio,Walkie Talkie,Lo-Fi Muffled,Mid Band Only,Keep Only Bass Below 150 Hz,Keep Only Highs Above 5 kHz,Resonant Low-Pass Sweep Sound,Resonant High-Pass Sweep Sound,Custom}>Preset
+slider2:0<0,2,1{High-pass only,Low-pass only,Both high-pass and low-pass}>Mode
+slider3:80<20,5000,1:log>High-pass cutoff (Hz)
+slider4:12000<100,20000,1:log>Low-pass cutoff (Hz)
+slider5:1<0,3,1{12 dB per octave gentle,24 dB per octave medium,36 dB per octave steep,48 dB per octave very steep}>Slope
+slider6:0<0,18,0.5>Resonance (dB)
+slider7:0<-24,12,0.5>Output gain (dB)
+
+@init
+ext_noinit = 1;
+prs = 4000000;
+prs[0] = 0;
+prs[1] = 80;
+prs[2] = 12000;
+prs[3] = 1;
+prs[4] = 0;
+prs[5] = 2;
+prs[6] = 80;
+prs[7] = 14000;
+prs[8] = 0;
+prs[9] = 0;
+prs[10] = 0;
+prs[11] = 100;
+prs[12] = 12000;
+prs[13] = 1;
+prs[14] = 0;
+prs[15] = 0;
+prs[16] = 70;
+prs[17] = 12000;
+prs[18] = 1;
+prs[19] = 0;
+prs[20] = 0;
+prs[21] = 120;
+prs[22] = 12000;
+prs[23] = 1;
+prs[24] = 0;
+prs[25] = 0;
+prs[26] = 60;
+prs[27] = 12000;
+prs[28] = 0;
+prs[29] = 0;
+prs[30] = 0;
+prs[31] = 40;
+prs[32] = 12000;
+prs[33] = 3;
+prs[34] = 0;
+prs[35] = 0;
+prs[36] = 150;
+prs[37] = 12000;
+prs[38] = 2;
+prs[39] = 0;
+prs[40] = 0;
+prs[41] = 200;
+prs[42] = 12000;
+prs[43] = 2;
+prs[44] = 0;
+prs[45] = 1;
+prs[46] = 80;
+prs[47] = 10000;
+prs[48] = 1;
+prs[49] = 0;
+prs[50] = 1;
+prs[51] = 80;
+prs[52] = 8000;
+prs[53] = 0;
+prs[54] = 0;
+prs[55] = 1;
+prs[56] = 80;
+prs[57] = 5000;
+prs[58] = 0;
+prs[59] = 0;
+prs[60] = 2;
+prs[61] = 100;
+prs[62] = 8000;
+prs[63] = 1;
+prs[64] = 0;
+prs[65] = 2;
+prs[66] = 400;
+prs[67] = 3400;
+prs[68] = 3;
+prs[69] = 0;
+prs[70] = 2;
+prs[71] = 250;
+prs[72] = 5000;
+prs[73] = 2;
+prs[74] = 2;
+prs[75] = 2;
+prs[76] = 500;
+prs[77] = 3000;
+prs[78] = 3;
+prs[79] = 4;
+prs[80] = 1;
+prs[81] = 80;
+prs[82] = 2500;
+prs[83] = 1;
+prs[84] = 3;
+prs[85] = 2;
+prs[86] = 500;
+prs[87] = 2000;
+prs[88] = 2;
+prs[89] = 0;
+prs[90] = 1;
+prs[91] = 80;
+prs[92] = 150;
+prs[93] = 3;
+prs[94] = 0;
+prs[95] = 0;
+prs[96] = 5000;
+prs[97] = 12000;
+prs[98] = 1;
+prs[99] = 0;
+prs[100] = 1;
+prs[101] = 80;
+prs[102] = 1200;
+prs[103] = 1;
+prs[104] = 10;
+prs[105] = 0;
+prs[106] = 800;
+prs[107] = 12000;
+prs[108] = 1;
+prs[109] = 8;
+function load_preset(m) local(i) (
+  i = m*5;
+  slider2 = prs[i+0];
+  slider3 = prs[i+1];
+  slider4 = prs[i+2];
+  slider5 = prs[i+3];
+  slider6 = prs[i+4];
+  sliderchange(62);
+);
+
+// type 0 peak, 1 low shelf, 2 high shelf
+function bq_set(c, type, f, db, q) local(A,w0,cs,sn,al,a0,sA) (
+  f = min(f, srate*0.45);
+  A = exp(db*0.0575646273248511);
+  w0 = 2*$pi*f/srate; cs = cos(w0); sn = sin(w0);
+  type == 0 ? (
+    al = sn/(2*q);
+    a0 = 1+al/A;
+    c[0] = (1+al*A)/a0; c[1] = -2*cs/a0; c[2] = (1-al*A)/a0; c[3] = -2*cs/a0; c[4] = (1-al/A)/a0;
+  ) : type == 1 ? (
+    sA = sqrt(A)*sn*1.41421356237;
+    a0 = (A+1)+(A-1)*cs+sA;
+    c[0] = A*((A+1)-(A-1)*cs+sA)/a0;
+    c[1] = 2*A*((A-1)-(A+1)*cs)/a0;
+    c[2] = A*((A+1)-(A-1)*cs-sA)/a0;
+    c[3] = -2*((A-1)+(A+1)*cs)/a0;
+    c[4] = ((A+1)+(A-1)*cs-sA)/a0;
+  ) : (
+    sA = sqrt(A)*sn*1.41421356237;
+    a0 = (A+1)-(A-1)*cs+sA;
+    c[0] = A*((A+1)+(A-1)*cs+sA)/a0;
+    c[1] = -2*A*((A-1)+(A+1)*cs)/a0;
+    c[2] = A*((A+1)+(A-1)*cs-sA)/a0;
+    c[3] = 2*((A-1)-(A+1)*cs)/a0;
+    c[4] = ((A+1)-(A-1)*cs-sA)/a0;
+  );
+);
+function bq_lp(c, f, q) local(w0,cs,al,a0) (
+  w0 = 2*$pi*f/srate; cs = cos(w0); al = sin(w0)/(2*q);
+  a0 = 1+al;
+  c[0] = (1-cs)*0.5/a0; c[1] = (1-cs)/a0; c[2] = (1-cs)*0.5/a0; c[3] = -2*cs/a0; c[4] = (1-al)/a0;
+);
+function bq_hp(c, f, q) local(w0,cs,al,a0) (
+  w0 = 2*$pi*f/srate; cs = cos(w0); al = sin(w0)/(2*q);
+  a0 = 1+al;
+  c[0] = (1+cs)*0.5/a0; c[1] = -(1+cs)/a0; c[2] = (1+cs)*0.5/a0; c[3] = -2*cs/a0; c[4] = (1-al)/a0;
+);
+function bq_bp(c, f, q) local(w0,cs,al,a0) (
+  w0 = 2*$pi*f/srate; cs = cos(w0); al = sin(w0)/(2*q);
+  a0 = 1+al;
+  c[0] = al/a0; c[1] = 0; c[2] = -al/a0; c[3] = -2*cs/a0; c[4] = (1-al)/a0;
+);
+function bq_run(c, s, x) local(y) (
+  y = c[0]*x + c[1]*s[0] + c[2]*s[1] - c[3]*s[2] - c[4]*s[3];
+  s[1] = s[0]; s[0] = x; s[3] = s[2]; s[2] = y;
+  y;
+);
+
+
+hc = 0; lc = 100; shL = 200; shR = 300; slL = 400; slR = 500;
+
+
+@slider
+loaded ? (
+  slider1 != last_mode ? (
+    slider1 < 22 ? load_preset(slider1);
+    last_mode = slider1;
+  );
+) : (
+  last_mode = slider1;
+  loaded = 1;
+);
+
+st = slider5 + 1;
+n2 = st*2;
+fh = min(slider3, srate*0.45);
+fl = min(slider4, srate*0.45);
+rm = exp(slider6*0.115129254649702);
+k = 0;
+loop(st,
+  q = 1/(2*sin($pi*(2*k+1)/(2*n2)));
+  k == 0 ? q *= rm;
+  q > 30 ? q = 30;
+  bq_hp(hc + k*5, fh, q);
+  bq_lp(lc + k*5, fl, q);
+  k += 1;
+);
+og = exp(slider7*0.115129254649702);
+
+
+@sample
+
+l = spl0; r = spl1;
+slider2 != 1 ? (
+  k = 0;
+  loop(st,
+    l = bq_run(hc + k*5, shL + k*4, l);
+    r = bq_run(hc + k*5, shR + k*4, r);
+    k += 1;
+  );
+);
+slider2 != 0 ? (
+  k = 0;
+  loop(st,
+    l = bq_run(lc + k*5, slL + k*4, l);
+    r = bq_run(lc + k*5, slR + k*4, r);
+    k += 1;
+  );
+);
+spl0 = l*og;
+spl1 = r*og;
+

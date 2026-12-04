@@ -1,0 +1,72 @@
+6.18  ACCESSIBLE LOOP AND CHORD BUILDER (MIDI) - DRUM AND CHORD PATTERNS
+Files: Accessible_LoopChordBuilder.jsfx, Accessible_LoopChordBuilder_TimeSignature_Sync.lua and PATTERN_LIST.txt
+
+What it does: Plays drum patterns and chord patterns for you. There are two lists: Drums (3086 patterns) and
+Chords (2613 patterns). Every name starts with the time signature, then the tala or grouping, then the style:
+  "4/4 - Rock", "8/4 Keherwa - Theka", "16/4 Teentaal / Tilwada - Theka fast", "7/8 3+2+2 - Rock",
+  "6/8 Dadra - Garba", "10/4 Jhaptal - Tala claps", "3/4 - Arp up", "8/4 Keherwa - Strum DDU".
+The lists are in time signature order, so first find your tala, then step through the styles.
+PATTERN_LIST.txt has both lists with their numbers (you can type the number into the slider).
+
+Drum styles (43): Pulse, Rock, Rock push, Pop, Disco, Funk, Hip-hop, Trap, Reggae, Shuffle, Blues, Jazz, Half time,
+  Fast hats, Open hats, Tresillo, Clave, Bossa, Ballad, Breakbeat, Dance, Samba, Reggaeton, Afrobeat, Country, Metal,
+  Lo-fi, Theka, Theka fast, Dholak, Bhangra, Dhol tasha, Garba, Bhajan, Qawwali, Tala claps, Tisra nadai,
+  Chatusra nadai, Khanda nadai, Misra nadai, Mridangam, Sparse, Percussion.
+Chord styles (37): Pad, Pad groups, Harmonium, Block, Oom-pah, Pulse, Pump, Skank, Arp up, Arp down, Arp up-down,
+  Arp 1-5-8, Arp fast, Arp fast up-down, Arp triplet, Alberti, Alberti fast, Rolling, Strum, Strum DDU, Folk strum,
+  Tanpura, Veena, Root-fifth, Gospel, Funk stabs, Ballad arp, Piano ballad, Bossa, Charleston, Tresillo, Reggaeton,
+  Sync pop, Sparkle, Pedal, Bass only, Octave bass.
+
+WHERE TO PUT IT: on a track with your drum plugin (drums play on MIDI channel 10 with GM notes) or a GM sound
+plugin that plays drums on channel 10 and chords on channel 1. Put it in the Input FX chain if you want REAPER to
+record the pattern notes. Arm the track for MIDI input.
+Drums and chords on two different sound plugins: use two tracks, each with its own copy of this plugin -
+Drums only on the drum track, Chords only on the piano track. Both follow REAPER's grid, so they stay together.
+
+QUICK START
+  1. Drums: choose a pattern (default "4/4 - Rock"). Chords: Off, or choose a pattern.
+  2. Play or record in REAPER.
+  3. Press any key: the pattern starts at once, in time with REAPER's grid.
+  4. Chords: hold one key for a major chord. Add the minor third for minor (C and E flat = C minor),
+     add the seventh for a seventh chord (C and B flat = C7). The chord changes as soon as you play a new one.
+     Letting go of the keys keeps the chord playing.
+  5. Stop REAPER to stop.
+
+SETTINGS (in order)
+  Drums - the drum pattern list (Off = no drums). The drums decide the time signature.
+  Chords - the chord pattern list (Off = no chords). With drums, the chord style follows the drum time signature.
+  Start [On key, With play] - On key (default): the pattern starts when you press a key. With play: it starts
+    with REAPER.
+  Fill [Off, Every 2, Every 4, Every 8] - a drum fill at the end of every 2, 4 or 8 cycles, with a crash after it.
+  Feel [Soft, Normal, Strong] - how hard the pattern plays.
+  Swing [0 to 100] - 0 straight, 100 full triplet swing (patterns with 2 or 4 steps per beat).
+  Humanize [0 to 100] - small changes of timing and loudness, so it sounds played by a person (default 20).
+  Split key [0 to 127] - 0 = off. Keys from this note up play normally (for example 60: left hand chords,
+    right hand melody).
+  Drum sounds [GM kit, My sounds] - GM kit: kick 36, snare 38, hi-hat 42, open hat 46, clap 39, crash 49.
+  Learn sound [Off, Kick or bayan, Snare or dayan, Hi-hat, Open hat, Clap, Crash] - if a drum sound is wrong:
+    choose the sound here, then press the key that plays the right sound on your drum or tabla plugin.
+    You hear it, Drum sounds switches to My sounds, and Learn sound goes back to Off. Do it for each wrong sound.
+  Chord now (display only) - the chord that is playing, for example "C", "A minor", "G 7".
+
+GOOD TO KNOW
+  - The crash on the first beat plays when the pattern starts and after a fill, not in every cycle.
+  - When REAPER is stopped, the keys play normally.
+  - The Tabla style names: Theka = Dha (kick / bayan) and Ta (snare / dayan) with khali; Theka fast adds Tirakita.
+
+PROJECT TIME SIGNATURE
+  A JSFX plugin cannot change REAPER's time signature by itself. The script does it:
+    1. Actions > Show action list > New action > Load ReaScript, choose Accessible_LoopChordBuilder_TimeSignature_Sync.lua.
+       Do this once.
+    2. Run the action to start it. Run it again to stop it. OSARA speaks a short message when the time signature changes.
+  It reads the time signature from the start of the Drums name (or the Chords name when Drums is Off).
+
+KANNADA QUICK START / ಕನ್ನಡ ಸಂಕ್ಷಿಪ್ತ ಮಾರ್ಗದರ್ಶಿ
+  1. Drums ಪಟ್ಟಿಯಲ್ಲಿ ಪ್ಯಾಟರ್ನ್ ಆರಿಸಿ (ಉದಾ: "8/4 Keherwa - Theka"). ಹೆಸರಿನ ಮೊದಲಲ್ಲೇ ಟೈಮ್ ಸಿಗ್ನೇಚರ್ ಇದೆ.
+  2. ಕೋರ್ಡ್ ಬೇಕಾದರೆ Chords ಪಟ್ಟಿಯಲ್ಲಿ ಆರಿಸಿ (ಉದಾ: "8/4 Keherwa - Strum DDU").
+  3. REAPER ನಲ್ಲಿ Play ಅಥವಾ Record ಒತ್ತಿ, ಯಾವುದಾದರೂ ಕೀ ಒತ್ತಿ - ಪ್ಯಾಟರ್ನ್ ತಕ್ಷಣ ಶುರುವಾಗುತ್ತದೆ.
+  4. ಕೋರ್ಡ್: ಒಂದು ಕೀ = ಮೇಜರ್. ಮೈನರ್‌ಗೆ ಮೈನರ್ ಥರ್ಡ್ ಸೇರಿಸಿ (C ಮತ್ತು E flat = C minor). ಹೊಸ ಕೋರ್ಡ್ ನುಡಿಸಿದ ತಕ್ಷಣ ಬದಲಾಗುತ್ತದೆ.
+  5. ಡ್ರಮ್ ಸೌಂಡ್ ತಪ್ಪಾದರೆ: Learn sound ನಲ್ಲಿ ಆ ಸೌಂಡ್ ಆರಿಸಿ, ನಿಮ್ಮ ಡ್ರಮ್/ತಬಲಾ ಪ್ಲಗಿನ್‌ನಲ್ಲಿ ಸರಿಯಾದ ಸೌಂಡ್ ಬರುವ ಕೀ ಒತ್ತಿ.
+  6. Fill, Feel, Swing, Humanize ಗಳಿಂದ ಸಹಜತೆ ಹೆಚ್ಚಿಸಿ. REAPER ನಿಲ್ಲಿಸಿದರೆ ಪ್ಯಾಟರ್ನ್ ನಿಲ್ಲುತ್ತದೆ.
+  7. ಟೈಮ್ ಸಿಗ್ನೇಚರ್ ತಾನಾಗಿ ಬದಲಾಗಲು Accessible_LoopChordBuilder_TimeSignature_Sync.lua ಸ್ಕ್ರಿಪ್ಟ್ ಅನ್ನು ಒಮ್ಮೆ ಲೋಡ್ ಮಾಡಿ, ರನ್ ಮಾಡಿ.
+

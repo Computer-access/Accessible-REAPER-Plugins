@@ -1,0 +1,173 @@
+desc:Accessible Breath Reducer
+tags:accessible restoration breath vocal
+author:Accessible JS Plugins
+version:5.1
+
+slider1:0<0,9,1{Natural - Light Breath Reduction,Medium Breath Reduction,Strong Breath Reduction,Narration - Subtle,Audiobook - Quiet Breaths,Podcast - Standard,Close Mic Heavy Breathing,Singing - Very Gentle,Aggressive Cleanup,Custom}>Preset
+slider2:-32<-60,-10,0.5>Breath ceiling (dB)
+slider3:50<0,100,1>Sensitivity (percent)
+slider4:2500<1000,6000,10:log>Airy sound from (Hz)
+slider5:8<0,24,0.5>Reduction amount (dB)
+slider6:0<0,1,1{Off,On}>Listen to the removed breaths
+slider7:0<0,24,0.1>Reduction readout (dB)
+
+@init
+ext_noinit = 1;
+prs = 4000000;
+prs[0] = -32;
+prs[1] = 50;
+prs[2] = 2500;
+prs[3] = 8;
+prs[4] = -30;
+prs[5] = 55;
+prs[6] = 2500;
+prs[7] = 12;
+prs[8] = -28;
+prs[9] = 60;
+prs[10] = 2500;
+prs[11] = 18;
+prs[12] = -34;
+prs[13] = 45;
+prs[14] = 2500;
+prs[15] = 8;
+prs[16] = -36;
+prs[17] = 50;
+prs[18] = 2200;
+prs[19] = 10;
+prs[20] = -30;
+prs[21] = 55;
+prs[22] = 2500;
+prs[23] = 12;
+prs[24] = -26;
+prs[25] = 65;
+prs[26] = 2000;
+prs[27] = 16;
+prs[28] = -34;
+prs[29] = 40;
+prs[30] = 3000;
+prs[31] = 6;
+prs[32] = -24;
+prs[33] = 70;
+prs[34] = 2000;
+prs[35] = 22;
+function load_preset(m) local(i) (
+  i = m*4;
+  slider2 = prs[i+0];
+  slider3 = prs[i+1];
+  slider4 = prs[i+2];
+  slider5 = prs[i+3];
+  sliderchange(30);
+);
+
+// type 0 peak, 1 low shelf, 2 high shelf
+function bq_set(c, type, f, db, q) local(A,w0,cs,sn,al,a0,sA) (
+  f = min(f, srate*0.45);
+  A = exp(db*0.0575646273248511);
+  w0 = 2*$pi*f/srate; cs = cos(w0); sn = sin(w0);
+  type == 0 ? (
+    al = sn/(2*q);
+    a0 = 1+al/A;
+    c[0] = (1+al*A)/a0; c[1] = -2*cs/a0; c[2] = (1-al*A)/a0; c[3] = -2*cs/a0; c[4] = (1-al/A)/a0;
+  ) : type == 1 ? (
+    sA = sqrt(A)*sn*1.41421356237;
+    a0 = (A+1)+(A-1)*cs+sA;
+    c[0] = A*((A+1)-(A-1)*cs+sA)/a0;
+    c[1] = 2*A*((A-1)-(A+1)*cs)/a0;
+    c[2] = A*((A+1)-(A-1)*cs-sA)/a0;
+    c[3] = -2*((A-1)+(A+1)*cs)/a0;
+    c[4] = ((A+1)+(A-1)*cs-sA)/a0;
+  ) : (
+    sA = sqrt(A)*sn*1.41421356237;
+    a0 = (A+1)-(A-1)*cs+sA;
+    c[0] = A*((A+1)+(A-1)*cs+sA)/a0;
+    c[1] = -2*A*((A-1)+(A+1)*cs)/a0;
+    c[2] = A*((A+1)+(A-1)*cs-sA)/a0;
+    c[3] = 2*((A-1)-(A+1)*cs)/a0;
+    c[4] = ((A+1)-(A-1)*cs-sA)/a0;
+  );
+);
+function bq_lp(c, f, q) local(w0,cs,al,a0) (
+  w0 = 2*$pi*f/srate; cs = cos(w0); al = sin(w0)/(2*q);
+  a0 = 1+al;
+  c[0] = (1-cs)*0.5/a0; c[1] = (1-cs)/a0; c[2] = (1-cs)*0.5/a0; c[3] = -2*cs/a0; c[4] = (1-al)/a0;
+);
+function bq_hp(c, f, q) local(w0,cs,al,a0) (
+  w0 = 2*$pi*f/srate; cs = cos(w0); al = sin(w0)/(2*q);
+  a0 = 1+al;
+  c[0] = (1+cs)*0.5/a0; c[1] = -(1+cs)/a0; c[2] = (1+cs)*0.5/a0; c[3] = -2*cs/a0; c[4] = (1-al)/a0;
+);
+function bq_bp(c, f, q) local(w0,cs,al,a0) (
+  w0 = 2*$pi*f/srate; cs = cos(w0); al = sin(w0)/(2*q);
+  a0 = 1+al;
+  c[0] = al/a0; c[1] = 0; c[2] = -al/a0; c[3] = -2*cs/a0; c[4] = (1-al)/a0;
+);
+function bq_run(c, s, x) local(y) (
+  y = c[0]*x + c[1]*s[0] + c[2]*s[1] - c[3]*s[2] - c[4]*s[3];
+  s[1] = s[0]; s[0] = x; s[3] = s[2]; s[2] = y;
+  y;
+);
+
+
+hc = 0; sbL = 20; sbR = 40; dbl = 100; dbr = 2300;
+
+
+@slider
+loaded ? (
+  slider1 != last_mode ? (
+    slider1 < 9 ? load_preset(slider1);
+    last_mode = slider1;
+  );
+) : (
+  last_mode = slider1;
+  loaded = 1;
+);
+
+bq_hp(hc, min(slider4, srate*0.45), 0.7071);
+ceil_ = slider2;
+need = -(4 + slider3*0.1);
+dp = slider5;
+cf_ = 1 - exp(-1/(0.02*srate));
+ac = exp(-1/(0.025*srate));
+rc = exp(-1/(0.04*srate));
+la = floor(0.008*srate);
+la > 2000 ? la = 2000;
+pdc_delay = la; pdc_bot_ch = 0; pdc_top_ch = 2;
+
+
+@block
+
+cnt += samplesblock;
+cnt > srate*0.2 ? (
+  slider7 = gmax;
+  sliderchange(64);
+  cnt = 0;
+  gmax = 0;
+);
+
+
+@sample
+
+hl = bq_run(hc, sbL, spl0);
+hr = bq_run(hc, sbR, spl1);
+fm += ((spl0*spl0 + spl1*spl1)*0.5 - fm)*cf_;
+hm += ((hl*hl + hr*hr)*0.5 - hm)*cf_;
+lf = 10*log10(fm + 0.0000000000001);
+lh = 10*log10(hm + 0.0000000000001);
+cond = (lf < ceil_) && (lf > -85) && ((lh - lf) > need);
+tgt = cond ? dp : 0;
+gs = tgt > gs ? tgt + ac*(gs - tgt) : tgt + rc*(gs - tgt);
+gs > gmax ? gmax = gs;
+gain = exp(-gs*0.115129254649702);
+dbl[wp] = spl0;
+dbr[wp] = spl1;
+rp = wp - la; rp < 0 ? rp += 2048;
+xl = dbl[rp]; xr = dbr[rp];
+wp += 1; wp >= 2048 ? wp = 0;
+slider6 > 0.5 ? (
+  spl0 = xl*(1 - gain);
+  spl1 = xr*(1 - gain);
+) : (
+  spl0 = xl*gain;
+  spl1 = xr*gain;
+);
+

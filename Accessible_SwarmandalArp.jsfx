@@ -1,0 +1,274 @@
+desc:Accessible Swarmandal Arpeggiator (MIDI FX)
+tags:accessible midi arpeggiator swarmandal raga sequencer indian
+author:Accessible JS Plugins
+version:5.1
+about:
+  MIDI FX for REAPER. Place it before your virtual instrument. Hold keys on your MIDI keyboard.
+  Sliders are in this order: Mode, Speed and tempo, Note settings, Arpeggiator, Swarmandal.
+
+  ARPEGGIATOR: plays the held keys one by one. Cycle length 4 with C D E held gives C D E C (or C D E D, C D E E,
+  C D E random, depending on "Arp fill"). Latch keeps the notes after you let go of the keys.
+  SWARMANDAL: press one key; the selected raga / scale is played upwards from that key over 1-3 octaves.
+  It has its own tempo source, BPM and speed, so it can run at its own speed whatever the project tempo is.
+  SEQUENCER: repeats the latest held key on every step.
+
+slider1:0<0,2,1{Arpeggiator,Swarmandal,Sequencer (repeat held key)}>Mode
+slider2:1<0,4,1{3,4,5,7,9}>Jathi (steps per beat)
+slider3:3<0,6,1{Eighth speed,Quarter speed,Half speed,Single speed,Double speed,4x speed,8x speed}>Speed
+slider4:0<0,1,1{Project tempo,Own BPM}>Tempo
+slider5:120<20,300,0.1>Own BPM
+slider6:80<5,100,1>Gate (percent)
+slider7:100<1,127,1>Velocity (percent)
+slider8:0<-12,12,1>Transpose (semitones)
+slider9:0<0,3,1{Up,Down,Up-Down,Random}>Arp direction
+slider10:4<0,16,1>Arp cycle (steps)
+slider11:0<0,3,1{Wrap - C D E C,Bounce - C D E D,Hold last - C D E E,Random fill}>Arp fill
+slider12:0<0,2,1{1 octave,2 octaves,3 octaves}>Arp octaves
+slider13:0<0,1,1{Off,On}>Arp latch
+slider14:0<0,60,1>Arp accent
+slider15:0<0,10,1{Bilawal,Kalyan,Khamaj,Bhairav,Poorvi,Marwa,Kafi,Asavari,Bhairavi,Todi,Custom}>Raga
+slider16:0<0,2,1{1 octave,2 octaves,3 octaves}>Swarmandal octaves
+slider17:0<0,3,1{Up,Down,Up-Down,Random}>Swarmandal direction
+slider18:0<0,1,1{Project tempo,Own BPM}>Swarmandal tempo
+slider19:90<20,300,0.1>Swarmandal BPM
+slider20:3<0,6,1{Eighth speed,Quarter speed,Half speed,Single speed,Double speed,4x speed,8x speed}>Swarmandal speed
+slider21:60<0,127,1>Custom note 1
+slider22:62<0,127,1>Custom note 2
+slider23:64<0,127,1>Custom note 3
+slider24:65<0,127,1>Custom note 4
+slider25:67<0,127,1>Custom note 5
+slider26:69<0,127,1>Custom note 6
+slider27:71<0,127,1>Custom note 7
+slider28:72<0,127,1>Custom note 8
+
+@init
+  ext_noinit=1; // do not wipe held keys when transport starts
+  held=1000; held_velocity=1200; held_channel=1400;
+  custom_notes=1700; generated=2000; generated_channel=2200;
+  off_pos=2600; phys=3300; seq=4000; seq_src=4500;
+  raga_mask=9900; ch_scale=9920;
+  i=0;
+  loop(128,
+    held[i]=0; held_velocity[i]=100; held_channel[i]=0; phys[i]=0;
+    generated[i]=0; generated_channel[i]=0; off_pos[i]=-1;
+    i+=1;
+  );
+  i=0; loop(8, custom_notes[i]=60+i*2; i+=1;);
+  // Scale table (one bit per semitone) used by Swarmandal.
+  raga_mask[0]=2741; raga_mask[1]=2773; raga_mask[2]=1717; raga_mask[3]=2483; raga_mask[4]=2515;
+  raga_mask[5]=2771; raga_mask[6]=1709; raga_mask[7]=1453; raga_mask[8]=1451; raga_mask[9]=2507;
+  active_note=-1; active_channel=0; active_velocity=100;
+  step_clock=0; step_index=0; arp_step=0;
+  swarm_running=0; last_input_note=-1; last_input_velocity=100; last_input_channel=0;
+  previous_mode=-1; emit_n=0;
+
+@slider
+  mode=floor(slider1);
+  ji=floor(slider2);
+  ji==0 ? jathi=3 : ji==1 ? jathi=4 : ji==2 ? jathi=5 : ji==3 ? jathi=7 : jathi=9;
+  speed_mult=pow(2,floor(slider3)-3);
+  own_tempo=floor(slider4); own_bpm=slider5;
+  gate_pct=slider6/100; vel_scale=slider7/100; root=floor(slider8);
+  arp_pat=floor(slider9); cycle_len=floor(slider10); cycle_fill=floor(slider11);
+  arp_octs=floor(slider12)+1; latch=floor(slider13); cycle_accent=floor(slider14);
+  raga=floor(slider15); octaves=floor(slider16)+1; sw_pat=floor(slider17);
+  sw_own=floor(slider18); sw_bpm=slider19; sw_mult=pow(2,floor(slider20)-3);
+  custom_notes[0]=slider21; custom_notes[1]=slider22; custom_notes[2]=slider23; custom_notes[3]=slider24;
+  custom_notes[4]=slider25; custom_notes[5]=slider26; custom_notes[6]=slider27; custom_notes[7]=slider28;
+
+  // Scale used by Swarmandal (semitone offsets of 7 degrees).
+  raga<10 ? (
+    sc_m=raga_mask[raga]; sc_k=0; sc_b=0;
+    loop(12,
+      (sc_m & (1<<sc_b)) ? (ch_scale[sc_k]=sc_b; sc_k+=1;);
+      sc_b+=1;
+    );
+  ) : (
+    sc_b=0; loop(7, ch_scale[sc_b]=max(0,custom_notes[sc_b]-custom_notes[0]); sc_b+=1;);
+  );
+
+  // Latch turned off: held keys follow the physically pressed keys again.
+  latch==0 ? (
+    i=0; loop(128, held[i]=phys[i]; i+=1;);
+  );
+  mode!=previous_mode ? (
+    swarm_running=0; step_index=0; step_clock=0; arp_step=0;
+    previous_mode=mode;
+  );
+
+@block
+  // ---- Tempo and step length for the current mode ----
+  mode==1 ? (
+    eff_tempo=sw_own ? sw_bpm : tempo;
+    step_beats=1/(jathi*sw_mult);
+  ) : (
+    eff_tempo=own_tempo ? own_bpm : tempo;
+    step_beats=1/(jathi*speed_mult);
+  );
+  eff_tempo>0 ? beat_samples=srate*60/eff_tempo : beat_samples=srate*0.5;
+  step_samples=max(1,beat_samples*step_beats);
+  gate_samples=max(1,step_samples*gate_pct);
+
+  // ---- MIDI input: note events are used as performance input; everything else passes through ----
+  while(midirecv(offset,msg1,msg2,msg3)) (
+    status=msg1 & 240; channel=msg1 & 15;
+    (status==144 && msg3>0) ? (
+      note=msg2; vel=min(127,max(1,floor(msg3*vel_scale)));
+      // Latch: the first key of a new chord replaces the old latched chord.
+      pc=0; i=0; loop(128, pc+=phys[i]; i+=1;);
+      latch && pc==0 ? (
+        i=0; loop(128, held[i]=0; i+=1;);
+        mode==0 ? (arp_step=0; step_clock=0;);
+      );
+      phys[note]=1;
+      held[note]=1; held_velocity[note]=vel; held_channel[note]=channel;
+      last_input_note=note; last_input_velocity=vel; last_input_channel=channel;
+      mode==1 ? (swarm_running=1; step_index=0; step_clock=0;);
+    ) : (status==128 || (status==144 && msg3==0)) ? (
+      note=msg2;
+      phys[note]=0;
+      latch==0 ? (held[note]=0;);
+    ) : (
+      midisend(offset,msg1,msg2,msg3);
+    );
+  );
+
+  // Pending note-offs that fall in this block (off_pos = sample position in the block, -1 = none).
+  i=0;
+  loop(128,
+    off_pos[i]>=0 ? (
+      off_pos[i]<samplesblock ? (
+        generated[i] ? midisend(off_pos[i],128+generated_channel[i],i,0);
+        generated[i]=0; off_pos[i]=-1;
+      ) : off_pos[i]-=samplesblock;
+    );
+    i+=1;
+  );
+
+  held_count=0; i=0;
+  loop(128, held[i] ? held_count+=1; i+=1;);
+
+  active_clock=0;
+  mode==0 && held_count>0 ? active_clock=1;
+  mode==1 && swarm_running ? active_clock=1;
+  mode==2 && held_count>0 ? active_clock=1;
+  mode==0 && held_count==0 ? (arp_step=0; step_clock=0;);
+
+  active_clock ? (
+    step_clock-=samplesblock;
+    tick_off=samplesblock+step_clock;
+
+    while(tick_off<samplesblock) (
+      event_offset=floor(max(0,tick_off));
+      emit_n=0;
+      pattern=(mode==0) ? arp_pat : sw_pat;
+
+      // All three modes are monophonic: close the previous generated note first.
+      active_note>=0 ? (
+        generated[active_note] ? midisend(event_offset,128+active_channel,active_note,0);
+        generated[active_note]=0; off_pos[active_note]=-1;
+        active_note=-1;
+      );
+
+      mode==0 ? (
+        // ---- Cycle arpeggiator ----
+        seq_len=0; o=0;
+        loop(arp_octs,
+          i=0;
+          loop(128,
+            held[i] && i+o*12<=127 ? (
+              seq[seq_len]=i+o*12; seq_src[seq_len]=i; seq_len+=1;
+            );
+            i+=1;
+          );
+          o+=1;
+        );
+        seq_len>0 ? (
+          dir_len=(pattern==2 && seq_len>1) ? seq_len*2-2 : seq_len;
+          cyc=cycle_len>0 ? cycle_len : dir_len;
+          c=arp_step%cyc;
+
+          cycle_fill==0 ? (
+            k=c%dir_len;                                   // C D E C
+          ) : cycle_fill==1 ? (
+            bl=dir_len>1 ? dir_len*2-2 : 1;                // C D E D
+            p=c%bl;
+            k=(p<dir_len ? p : bl-p);
+          ) : cycle_fill==2 ? (
+            k=min(c,dir_len-1);                            // C D E E
+          ) : (
+            k=(c<dir_len ? c : floor(rand(dir_len)));      // C D E ?
+          );
+
+          pattern==3 ? (
+            idx=floor(rand(seq_len));
+          ) : pattern==1 ? (
+            idx=seq_len-1-k;
+          ) : pattern==2 ? (
+            idx=(k<seq_len ? k : dir_len-k);
+          ) : (
+            idx=k;
+          );
+          idx=min(max(idx,0),seq_len-1);
+
+          out_vel=held_velocity[seq_src[idx]];
+          c==0 && cycle_accent>0 ? out_vel=min(127,out_vel+cycle_accent);
+          out_note=min(127,max(0,seq[idx]+root));
+          out_ch=held_channel[seq_src[idx]];
+          emit_n=1;
+          arp_step+=1;
+        );
+      ) : mode==1 ? (
+        // ---- Swarmandal: the raga / scale played upwards from the pressed key ----
+        swarm_up_last=octaves*7;
+        swarm_total=pattern==2 ? (swarm_up_last*2+1) : (swarm_up_last+1);
+        step_index<swarm_total ? (
+          pattern==3 ? (
+            scale_pos=floor(rand(swarm_up_last+1));
+          ) : (
+            pattern==1 ? scale_pos=swarm_up_last-step_index : (
+              pattern==2 ? scale_pos=(step_index<=swarm_up_last ? step_index : swarm_total-1-step_index) :
+                           scale_pos=step_index;
+            );
+          );
+          degree=scale_pos%7;
+          octave_offset=floor(scale_pos/7)*12;
+          raga==10 ? (
+            out_note=min(127,max(0,
+              ((scale_pos>0 && degree==0) ? custom_notes[7]+(floor(scale_pos/7)-1)*12 : custom_notes[degree]+octave_offset)
+              +(last_input_note-60)+root));
+          ) : (
+            out_note=min(127,max(0,last_input_note+ch_scale[degree]+octave_offset+root));
+          );
+          out_ch=last_input_channel; out_vel=last_input_velocity;
+          emit_n=1;
+          step_index+=1;
+          step_index>=swarm_total ? swarm_running=0;
+        ) : swarm_running=0;
+      ) : (
+        // ---- Sequencer: repeat the most recently pressed key at each step ----
+        held_count>0 && last_input_note>=0 ? (
+          out_note=min(127,max(0,last_input_note+root));
+          out_ch=last_input_channel; out_vel=last_input_velocity;
+          emit_n=1;
+        );
+      );
+
+      emit_n>0 ? (
+        generated[out_note] ? midisend(event_offset,128+generated_channel[out_note],out_note,0);
+        midisend(event_offset,144+out_ch,out_note,out_vel);
+        generated[out_note]=1; generated_channel[out_note]=out_ch;
+        end_pos=floor(event_offset+gate_samples);
+        end_pos<samplesblock ? (
+          midisend(end_pos,128+out_ch,out_note,0);
+          generated[out_note]=0; off_pos[out_note]=-1;
+        ) : off_pos[out_note]=end_pos-samplesblock;
+        active_note=out_note; active_channel=out_ch; active_velocity=out_vel;
+      );
+
+      tick_off+=step_samples;
+      step_clock=tick_off-samplesblock;
+    );
+  ) : (
+    step_clock=0;
+  );

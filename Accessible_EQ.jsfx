@@ -1,0 +1,312 @@
+desc:Accessible Equalizer (7 band)
+tags:accessible eq equalizer
+author:Accessible JS Plugins
+version:5.1
+
+slider1:0<0,28,1{Flat - No Change,Vocal - Clarity,Vocal - Warm and Full,Vocal - Bright and Airy,Vocal - Remove Mud,Vocal - Thin Voice Fuller,Vocal - Radio Voice,Vocal - Reduce Harshness,Vocal - Reduce Nasal Sound,Vocal - Soften Sibilance Broad,Narration - Clarity,Narration - Warm Audiobook,Narration - Crisp and Bright,Podcast - Standard,Podcast - Rich Deep Voice,Speech - Intelligibility,Speech - Telephone,Reduce Boxiness,Add Air,Bass Boost,Bass Cut for Rumble,Loudness Smile,Acoustic Guitar - Body and Shine,Sitar - Brightness,Tabla - Body and Snap,Piano - Natural Bright,Drums - Punch and Snap,Mix - Gentle Cleanup,Custom}>Preset
+slider2:0<-15,15,0.5>Sub bass 60 Hz (dB)
+slider3:0<-15,15,0.5>Bass 150 Hz (dB)
+slider4:0<-15,15,0.5>Low mid 400 Hz (dB)
+slider5:0<-15,15,0.5>Mid 1 kHz (dB)
+slider6:0<-15,15,0.5>Upper mid 3 kHz (dB)
+slider7:0<-15,15,0.5>Presence 6 kHz (dB)
+slider8:0<-15,15,0.5>High 10 kHz (dB)
+slider9:1<0.3,4,0.05>Band width (Q)
+slider10:0<-24,12,0.5>Output gain (dB)
+
+@init
+ext_noinit = 1;
+prs = 4000000;
+prs[0] = 0;
+prs[1] = 0;
+prs[2] = 0;
+prs[3] = 0;
+prs[4] = 0;
+prs[5] = 0;
+prs[6] = 0;
+prs[7] = -3;
+prs[8] = -1;
+prs[9] = -2;
+prs[10] = 0;
+prs[11] = 2;
+prs[12] = 2.5;
+prs[13] = 2;
+prs[14] = 2;
+prs[15] = 3;
+prs[16] = 1;
+prs[17] = 0;
+prs[18] = -1;
+prs[19] = -1.5;
+prs[20] = -2;
+prs[21] = 0;
+prs[22] = -1;
+prs[23] = 0;
+prs[24] = 0;
+prs[25] = 2;
+prs[26] = 3;
+prs[27] = 4;
+prs[28] = -1;
+prs[29] = -1;
+prs[30] = -4;
+prs[31] = 0;
+prs[32] = 1;
+prs[33] = 1;
+prs[34] = 0;
+prs[35] = 0;
+prs[36] = 4;
+prs[37] = 2;
+prs[38] = 0;
+prs[39] = 0;
+prs[40] = -1;
+prs[41] = -1;
+prs[42] = -4;
+prs[43] = 3;
+prs[44] = 2;
+prs[45] = 1;
+prs[46] = 2;
+prs[47] = 1;
+prs[48] = -1;
+prs[49] = 0;
+prs[50] = 0;
+prs[51] = 0;
+prs[52] = -1;
+prs[53] = -4;
+prs[54] = -2;
+prs[55] = -1;
+prs[56] = 0;
+prs[57] = 0;
+prs[58] = -1;
+prs[59] = -4;
+prs[60] = 0;
+prs[61] = 0;
+prs[62] = 0;
+prs[63] = 0;
+prs[64] = 0;
+prs[65] = 0;
+prs[66] = 0;
+prs[67] = 0;
+prs[68] = -4;
+prs[69] = -2;
+prs[70] = -8;
+prs[71] = -3;
+prs[72] = -2;
+prs[73] = 0;
+prs[74] = 3;
+prs[75] = 2;
+prs[76] = 1;
+prs[77] = -6;
+prs[78] = 1;
+prs[79] = 1;
+prs[80] = 0;
+prs[81] = 1;
+prs[82] = 0;
+prs[83] = -1;
+prs[84] = -6;
+prs[85] = -2;
+prs[86] = -2;
+prs[87] = 0;
+prs[88] = 3;
+prs[89] = 4;
+prs[90] = 3;
+prs[91] = -6;
+prs[92] = 0;
+prs[93] = -1;
+prs[94] = 0;
+prs[95] = 2;
+prs[96] = 2;
+prs[97] = 1;
+prs[98] = -4;
+prs[99] = 4;
+prs[100] = 1;
+prs[101] = -1;
+prs[102] = 1;
+prs[103] = 1;
+prs[104] = 0;
+prs[105] = -6;
+prs[106] = -3;
+prs[107] = -2;
+prs[108] = 1;
+prs[109] = 3;
+prs[110] = 2;
+prs[111] = 0;
+prs[112] = -15;
+prs[113] = -15;
+prs[114] = -6;
+prs[115] = 3;
+prs[116] = 2;
+prs[117] = -12;
+prs[118] = -15;
+prs[119] = 0;
+prs[120] = -1;
+prs[121] = -4;
+prs[122] = -2;
+prs[123] = 0;
+prs[124] = 0;
+prs[125] = 0;
+prs[126] = 0;
+prs[127] = 0;
+prs[128] = 0;
+prs[129] = 0;
+prs[130] = 0;
+prs[131] = 1;
+prs[132] = 5;
+prs[133] = 6;
+prs[134] = 5;
+prs[135] = 1;
+prs[136] = 0;
+prs[137] = 0;
+prs[138] = 0;
+prs[139] = 0;
+prs[140] = -15;
+prs[141] = -6;
+prs[142] = 0;
+prs[143] = 0;
+prs[144] = 0;
+prs[145] = 0;
+prs[146] = 0;
+prs[147] = 4;
+prs[148] = 2;
+prs[149] = -1;
+prs[150] = -1;
+prs[151] = 0;
+prs[152] = 2;
+prs[153] = 4;
+prs[154] = 2;
+prs[155] = 2;
+prs[156] = -2;
+prs[157] = 0;
+prs[158] = 1;
+prs[159] = 2;
+prs[160] = 2;
+prs[161] = -3;
+prs[162] = -2;
+prs[163] = 0;
+prs[164] = 1;
+prs[165] = 3;
+prs[166] = 4;
+prs[167] = 3;
+prs[168] = 2;
+prs[169] = 4;
+prs[170] = 0;
+prs[171] = 0;
+prs[172] = 2;
+prs[173] = 1;
+prs[174] = 0;
+prs[175] = 0;
+prs[176] = 0;
+prs[177] = -1;
+prs[178] = 0;
+prs[179] = 1;
+prs[180] = 2;
+prs[181] = 2;
+prs[182] = 3;
+prs[183] = 3;
+prs[184] = -3;
+prs[185] = 0;
+prs[186] = 2;
+prs[187] = 1;
+prs[188] = 0;
+prs[189] = -3;
+prs[190] = -1;
+prs[191] = -2;
+prs[192] = 0;
+prs[193] = 0;
+prs[194] = 0;
+prs[195] = 1;
+function load_preset(m) local(i) (
+  i = m*7;
+  slider2 = prs[i+0];
+  slider3 = prs[i+1];
+  slider4 = prs[i+2];
+  slider5 = prs[i+3];
+  slider6 = prs[i+4];
+  slider7 = prs[i+5];
+  slider8 = prs[i+6];
+  sliderchange(254);
+);
+
+// type 0 peak, 1 low shelf, 2 high shelf
+function bq_set(c, type, f, db, q) local(A,w0,cs,sn,al,a0,sA) (
+  f = min(f, srate*0.45);
+  A = exp(db*0.0575646273248511);
+  w0 = 2*$pi*f/srate; cs = cos(w0); sn = sin(w0);
+  type == 0 ? (
+    al = sn/(2*q);
+    a0 = 1+al/A;
+    c[0] = (1+al*A)/a0; c[1] = -2*cs/a0; c[2] = (1-al*A)/a0; c[3] = -2*cs/a0; c[4] = (1-al/A)/a0;
+  ) : type == 1 ? (
+    sA = sqrt(A)*sn*1.41421356237;
+    a0 = (A+1)+(A-1)*cs+sA;
+    c[0] = A*((A+1)-(A-1)*cs+sA)/a0;
+    c[1] = 2*A*((A-1)-(A+1)*cs)/a0;
+    c[2] = A*((A+1)-(A-1)*cs-sA)/a0;
+    c[3] = -2*((A-1)+(A+1)*cs)/a0;
+    c[4] = ((A+1)+(A-1)*cs-sA)/a0;
+  ) : (
+    sA = sqrt(A)*sn*1.41421356237;
+    a0 = (A+1)-(A-1)*cs+sA;
+    c[0] = A*((A+1)+(A-1)*cs+sA)/a0;
+    c[1] = -2*A*((A-1)+(A+1)*cs)/a0;
+    c[2] = A*((A+1)+(A-1)*cs-sA)/a0;
+    c[3] = 2*((A-1)-(A+1)*cs)/a0;
+    c[4] = ((A+1)-(A-1)*cs-sA)/a0;
+  );
+);
+function bq_lp(c, f, q) local(w0,cs,al,a0) (
+  w0 = 2*$pi*f/srate; cs = cos(w0); al = sin(w0)/(2*q);
+  a0 = 1+al;
+  c[0] = (1-cs)*0.5/a0; c[1] = (1-cs)/a0; c[2] = (1-cs)*0.5/a0; c[3] = -2*cs/a0; c[4] = (1-al)/a0;
+);
+function bq_hp(c, f, q) local(w0,cs,al,a0) (
+  w0 = 2*$pi*f/srate; cs = cos(w0); al = sin(w0)/(2*q);
+  a0 = 1+al;
+  c[0] = (1+cs)*0.5/a0; c[1] = -(1+cs)/a0; c[2] = (1+cs)*0.5/a0; c[3] = -2*cs/a0; c[4] = (1-al)/a0;
+);
+function bq_bp(c, f, q) local(w0,cs,al,a0) (
+  w0 = 2*$pi*f/srate; cs = cos(w0); al = sin(w0)/(2*q);
+  a0 = 1+al;
+  c[0] = al/a0; c[1] = 0; c[2] = -al/a0; c[3] = -2*cs/a0; c[4] = (1-al)/a0;
+);
+function bq_run(c, s, x) local(y) (
+  y = c[0]*x + c[1]*s[0] + c[2]*s[1] - c[3]*s[2] - c[4]*s[3];
+  s[1] = s[0]; s[0] = x; s[3] = s[2]; s[2] = y;
+  y;
+);
+
+
+cf = 1000; sbL = 1100; sbR = 1200;
+
+
+@slider
+loaded ? (
+  slider1 != last_mode ? (
+    slider1 < 28 ? load_preset(slider1);
+    last_mode = slider1;
+  );
+) : (
+  last_mode = slider1;
+  loaded = 1;
+);
+
+bq_set(cf+0,  1,   60, slider2, 0.7);
+bq_set(cf+5,  0,  150, slider3, slider9);
+bq_set(cf+10, 0,  400, slider4, slider9);
+bq_set(cf+15, 0, 1000, slider5, slider9);
+bq_set(cf+20, 0, 3000, slider6, slider9);
+bq_set(cf+25, 0, 6000, slider7, slider9);
+bq_set(cf+30, 2,10000, slider8, 0.7);
+og = exp(slider10*0.115129254649702);
+
+
+@sample
+
+l = spl0; r = spl1; b = 0;
+loop(7,
+  c = cf + b*5;
+  l = bq_run(c, sbL + b*4, l);
+  r = bq_run(c, sbR + b*4, r);
+  b += 1;
+);
+spl0 = l*og;
+spl1 = r*og;
+
