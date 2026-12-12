@@ -1,7 +1,7 @@
 desc:Accessible Equalizer (7 band)
 tags:accessible eq equalizer
 author:Accessible JS Plugins
-version:5.1
+version:5.1.1
 
 slider1:0<0,28,1{Flat - No Change,Vocal - Clarity,Vocal - Warm and Full,Vocal - Bright and Airy,Vocal - Remove Mud,Vocal - Thin Voice Fuller,Vocal - Radio Voice,Vocal - Reduce Harshness,Vocal - Reduce Nasal Sound,Vocal - Soften Sibilance Broad,Narration - Clarity,Narration - Warm Audiobook,Narration - Crisp and Bright,Podcast - Standard,Podcast - Rich Deep Voice,Speech - Intelligibility,Speech - Telephone,Reduce Boxiness,Add Air,Bass Boost,Bass Cut for Rumble,Loudness Smile,Acoustic Guitar - Body and Shine,Sitar - Brightness,Tabla - Body and Snap,Piano - Natural Bright,Drums - Punch and Snap,Mix - Gentle Cleanup,Custom}>Preset
 slider2:0<-15,15,0.5>Sub bass 60 Hz (dB)

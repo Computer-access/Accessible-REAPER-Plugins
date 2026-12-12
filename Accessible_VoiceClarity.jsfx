@@ -1,7 +1,7 @@
 desc:Accessible Voice Clarity (Presence and Air)
 tags:accessible exciter clarity vocal
 author:Accessible JS Plugins
-version:5.1
+version:5.1.1
 
 slider1:0<0,14,1{Vocal - Gentle Presence,Vocal - Clear and Forward,Vocal - Airy Shine,Vocal - Radio Presence,Narration - Crisp Clarity,Narration - Audiobook Subtle,Podcast - Intelligibility,Dull Recording Rescue,Phone Recording Enhance,Subtle Sparkle,Acoustic Guitar Shine,Sitar Sparkle,Flute or Violin Air,Strong Enhance,Custom}>Preset
 slider2:3500<1500,8000,10:log>Presence frequency (Hz)

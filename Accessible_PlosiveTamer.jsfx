@@ -1,7 +1,7 @@
 desc:Accessible Plosive Tamer (Pop Reducer)
 tags:accessible dynamics plosive pop vocal
 author:Accessible JS Plugins
-version:5.1
+version:5.1.1
 
 slider1:0<0,11,1{Vocal - Light Pop Control,Vocal - Medium Pop Control,Vocal - Strong Pop Control,Podcast - Close Mic,Narration - Close Mic,Male Deep Voice,Female Voice,Singing - Gentle,Wind Gust Reduction,Mic Handling Thump,Extreme Pops Rescue,Custom}>Preset
 slider2:120<60,300,5>Pop frequency (Hz)

@@ -1,7 +1,7 @@
 desc:Accessible Hiss Reducer
 tags:accessible restoration noise hiss vocal
 author:Accessible JS Plugins
-version:5.1
+version:5.1.1
 
 slider1:0<0,15,1{Light Hiss,Medium Hiss,Strong Hiss,Narration - Quiet Room Hiss,Podcast - Fan Hiss,Old Recording Cleanup,Tape Hiss,Preserve Air - Gentle,Between Words - Aggressive,Microphone Self-Noise,Vocal - Subtle,Heavy Cleanup,Phone Recording,Laptop Microphone,Natural - Very Gentle,Custom}>Preset
 slider2:6000<2000,12000,10:log>Hiss band from (Hz)

@@ -1,7 +1,7 @@
 desc:Accessible Noise Gate
 tags:accessible dynamics gate noise
 author:Accessible JS Plugins
-version:5.1
+version:5.1.1
 
 slider1:0<0,23,1{Voice - Speech Standard,Voice - Gentle,Voice - Strong Cleanup,Singing - Natural,Singing - Between Phrases,Singing - Classical Soft Tails,Podcast - Standard,Podcast - Strong,Narration - Studio Quiet,Narration - Noisy Room,Drums - Kick,Drums - Snare,Drums - Toms,Drums - Tight General,Guitar - Noise Between Notes,Guitar - Amp Hiss Cleanup,Sitar or Strings - Long Sustain,Fan or AC Noise Cleanup,Room Noise Light,Live Recording Bleed Reduction,Voice - Natural Soft Close,Tabla or Percussion,Harmonium Bleed Reduction,Custom}>Preset
 slider2:-45<-80,0,0.5>Threshold (dB)

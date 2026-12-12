@@ -1,7 +1,7 @@
 desc:Accessible Loop and Chord Builder (MIDI FX)
 tags:accessible midi loop beat drum chord tala rhythm arpeggio strum pattern
 author:Accessible JS Plugins
-version:5.1
+version:5.1.1
 about:
   LOOP AND CHORD BUILDER - two lists: 3086 drum patterns and 2613 chord patterns.
   Every name starts with the time signature, for example "8/4 Keherwa - Theka" or "7/8 3+2+2 - Rock".

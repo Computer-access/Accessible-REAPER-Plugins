@@ -28,8 +28,8 @@ and the pattern numbers in [PATTERN_LIST.txt](PATTERN_LIST.txt).
 
 ## Making a release
 
-Give the version a tag and send it (for example `git tag v5.1` and `git push origin v5.1`).
-GitHub then makes `AccessibleJSPlugins-v5.1.zip` and attaches it to the release.
+Give the version a tag and send it (for example `git tag v5.1.1` and `git push origin v5.1.1`).
+GitHub then makes `AccessibleJSPlugins-v5.1.1.zip` and attaches it to the release.
 
 ## Licence
 

@@ -1,7 +1,7 @@
 desc:Accessible Breath Reducer
 tags:accessible restoration breath vocal
 author:Accessible JS Plugins
-version:5.1
+version:5.1.1
 
 slider1:0<0,9,1{Natural - Light Breath Reduction,Medium Breath Reduction,Strong Breath Reduction,Narration - Subtle,Audiobook - Quiet Breaths,Podcast - Standard,Close Mic Heavy Breathing,Singing - Very Gentle,Aggressive Cleanup,Custom}>Preset
 slider2:-32<-60,-10,0.5>Breath ceiling (dB)

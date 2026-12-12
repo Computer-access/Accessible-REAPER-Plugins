@@ -1,4 +1,4 @@
-ACCESSIBLE JS PLUGINS FOR REAPER - VERSION 5.1
+ACCESSIBLE JS PLUGINS FOR REAPER - VERSION 5.1.1
 ==================================================
 
 Contents (24 files):
@@ -22,6 +22,12 @@ Install:
   Upgrading: delete these old files from the AccessibleJSPlugins folder if they are still there:
   Indian_Swarmandal_Arp_Sequencer.jsfx, Raga_AutoTune.jsfx, Indian_Beat_Chord_Builder.jsfx,
   Accessible_RealtimeLoopBuilder.jsfx and Accessible_LoopBuilder_TimeSignature_Sync.lua.
+
+Changes in version 5.1.1:
+  - Limiter: the gain now waits for the lookahead time before it starts to rise again. Before this, a short
+    loud peak could reach the output while the gain was already rising, so it went past the ceiling and was cut
+    hard (a small click or crackle). Now short peaks stay under the ceiling without that hard cut.
+  - Every plugin header says version 5.1.1.
 
 Changes in version 5.1:
   - One naming scheme for every plugin: file names begin with "Accessible_", plugin names with "Accessible".

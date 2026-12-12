@@ -1,7 +1,7 @@
 desc:Accessible Stereo Widener
 tags:accessible stereo width utility
 author:Accessible JS Plugins
-version:5.1
+version:5.1.1
 
 slider1:0<0,17,1{Natural - No Change,Subtle Wide,Wide,Very Wide,Extra Wide Careful,Narrower,Almost Mono,Mono,Vocal Focus - Strong Center,Center Boost for Voice,Mix Bus - Safe Bass,Keep Bass Mono Only,Wide Pads and Strings,Wide Guitar or Sitar,Tighten Low End Wide Top,Reduce Center Karaoke Style,Sides Only Ambience,Custom}>Preset
 slider2:100<0,200,1>Width (percent)

@@ -1,7 +1,7 @@
 desc:Accessible Delay
 tags:accessible delay echo
 author:Accessible JS Plugins
-version:5.1
+version:5.1.1
 
 slider1:0<0,24,1{Vocal - Short Slapback,Vocal - Classic Slapback 120 ms,Vocal - Subtle Echo Eighth Note,Vocal - Quarter Note Echo,Vocal - Dotted Eighth Echo,Vocal - Triplet Echo,Vocal - Ping-Pong Eighth,Vocal - Ping-Pong Quarter,Vocal - Long Ambient Echo,Vocal - Warm Tape Echo,Narration - Very Light Echo,Wide Stereo Doubler,Quick Thickener,Guitar - Rhythmic Echo,Sitar - Gentle Echo,Drums - Snare Echo,Dub Echo,Wide Ping-Pong Long,Robot Echo,Bhajan - Hall Echo,Film Song - Lush Stereo Echo,Ghazal - Soft Echo,Flute - Airy Echo,Speech - Room Thickener,Custom}>Preset
 slider2:0<0,1,1{Normal time in ms,Tempo sync}>Mode

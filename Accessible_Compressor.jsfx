@@ -1,7 +1,7 @@
 desc:Accessible Compressor
 tags:accessible dynamics compressor
 author:Accessible JS Plugins
-version:5.1
+version:5.1.1
 
 slider1:0<0,24,1{Vocal - Natural,Vocal - Gentle Smooth,Vocal - Tight Pop,Vocal - Loud Radio,Vocal - Parallel Thickness,Vocal - Classical Singing Gentle,Vocal - Rap Controlled,Drums - Punchy,Drums - Tight Snappy,Drums - Parallel Smash,Tabla or Mridangam - Even,Speech - Natural,Speech - Strong Clarity,Podcast - Standard,Podcast - Heavy Broadcast,Narration - Audiobook Smooth,Narration - Even Phrases,Guitar or Sitar - Gentle,Guitar or Sitar - Long Sustain,Bass Guitar - Even,Piano - Natural,Piano - Even Out,Flute or Violin - Smooth,Mix Bus - Gentle Glue,Custom}>Preset
 slider2:-18<-60,0,0.5>Threshold (dB)

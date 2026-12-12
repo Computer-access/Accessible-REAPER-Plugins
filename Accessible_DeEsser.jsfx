@@ -1,7 +1,7 @@
 desc:Accessible De-esser
 tags:accessible dynamics deesser vocal
 author:Accessible JS Plugins
-version:5.1
+version:5.1.1
 
 slider1:0<0,15,1{Male Voice - Medium,Male Voice - Light,Male Voice - Strong,Female Voice - Medium,Female Voice - Light,Female Voice - Strong,Child or Bright Voice,Narration - Gentle,Podcast - Standard,Singing - Smooth,Harsh Sibilance Rescue,Wide Band Soft De-Ess,Reduce SH Sounds,Air and Sizzle Control,Close Mic Aggressive,Custom}>Preset
 slider2:5500<2000,12000,10:log>Sibilance frequency (Hz)
