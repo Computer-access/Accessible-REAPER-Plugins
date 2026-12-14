@@ -1,6 +1,6 @@
 # One naming scheme for the whole pack (version 5.1).
 #   file:    Accessible_<Name>.jsfx
-#   header:  desc:Accessible <Name> ... / tags / author:Accessible JS Plugins / version:5.1
+#   header:  desc:Accessible <Name> ... / tags / author:Accessible JS Plugins / version:5.1.1
 #   sliders: short name plus unit, for example "Threshold (dB)". The explanation lives in USER_MANUAL.txt.
 # Run once:  python -I finalize_names.py   (safe to run again: it only rewrites names)
 import os, re, sys

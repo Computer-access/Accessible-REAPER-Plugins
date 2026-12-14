@@ -1,7 +1,7 @@
 desc:Accessible Filter (High-pass and Low-pass)
 tags:accessible filter highpass lowpass
 author:Accessible JS Plugins
-version:5.1
+version:5.1.1
 
 slider1:0<0,22,1{Vocal - Low Cut 80 Hz,Vocal - Low Cut and Soft Top,Speech - Low Cut 100 Hz,Narration - Rumble Cut 70 Hz,Podcast - Low Cut 120 Hz,Gentle Low Cut 60 Hz,Remove Deep Rumble 40 Hz Steep,Remove Plosives 150 Hz,Remove Wind Noise 200 Hz,Remove Hiss Above 10 kHz,Soften Harshness Above 8 kHz,Warm and Dark Above 5 kHz,Voice Band Focus,Telephone Voice,Old Radio,Walkie Talkie,Lo-Fi Muffled,Mid Band Only,Keep Only Bass Below 150 Hz,Keep Only Highs Above 5 kHz,Resonant Low-Pass Sweep Sound,Resonant High-Pass Sweep Sound,Custom}>Preset
 slider2:0<0,2,1{High-pass only,Low-pass only,Both high-pass and low-pass}>Mode

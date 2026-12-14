@@ -1,7 +1,7 @@
 desc:Accessible Warmth Saturator
 tags:accessible saturation warmth vocal
 author:Accessible JS Plugins
-version:5.1
+version:5.1.1
 
 slider1:0<0,15,1{Subtle Warmth,Vocal - Gentle Warmth,Vocal - Tape Glow,Vocal - Tube Presence,Narration - Slight Warmth,Podcast - Rich Voice,Drums - Tape Punch,Drums - Crunch,Guitar - Warm Break-up,Sitar - Rich Overtones,Bass - Thickener,Piano - Soft Warmth,Mix - Tape Glue,Heavy Saturation,Lo-Fi Dirty,Custom}>Preset
 slider2:0<0,2,1{Soft tube,Tape,Warm even harmonics}>Type
