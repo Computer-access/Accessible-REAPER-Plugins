@@ -1,7 +1,7 @@
 desc:Accessible Limiter
 tags:accessible dynamics limiter mastering
 author:Accessible JS Plugins
-version:5.1
+version:5.1.1
 
 slider1:0<0,14,1{Safety - Ceiling -1 dB,Safety - Ceiling -3 dB,Vocal Safety,Speech Safety,Podcast - Loudness Boost,Narration - Audiobook Peak -3 dB,Streaming Safe,Broadcast Standard,Gentle Master - Boost 3 dB,Loud Master - Boost 6 dB,Very Loud - Boost 9 dB,Fast and Transparent,Smooth and Slow,Drum Bus Catch,Custom}>Preset
 slider2:-1<-12,0,0.1>Ceiling (dB)
@@ -63,7 +63,7 @@ function load_preset(m) local(i) (
 );
 
 dL = 0; dR = 2048;
-g = 1; gmin = 1;
+g = 1; gmin = 1; ht = 1; hc = 0;
 
 
 @slider
@@ -103,7 +103,9 @@ xl = spl0*ing;
 xr = spl1*ing;
 pk = max(abs(xl), abs(xr));
 gt = pk > ceil_ ? ceil_/pk : 1;
-g = gt < g ? gt + att_c*(g - gt) : gt + rel_c*(g - gt);
+// hold the lowest gain for the lookahead time, so the release starts only after the delayed peak has left the output
+gt <= ht ? (ht = gt; hc = la;) : (hc > 0 ? (hc -= 1;) : (ht = gt;););
+g = ht < g ? ht + att_c*(g - ht) : ht + rel_c*(g - ht);
 g < gmin ? gmin = g;
 dL[wp] = xl;
 dR[wp] = xr;

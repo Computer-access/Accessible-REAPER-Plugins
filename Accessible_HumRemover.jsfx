@@ -1,7 +1,7 @@
 desc:Accessible Hum Remover
 tags:accessible restoration hum notch vocal
 author:Accessible JS Plugins
-version:5.1
+version:5.1.1
 
 slider1:0<0,12,1{50 Hz - Standard,50 Hz - Gentle,50 Hz - Strong,50 Hz - Heavy Buzz Wide,50 Hz - Base Hum Only Narrow,60 Hz - Standard,60 Hz - Gentle,60 Hz - Strong,60 Hz - Heavy Buzz Wide,60 Hz - Base Hum Only Narrow,Custom Frequency - Single Tone,Custom Frequency - With Harmonics,Custom}>Preset
 slider2:0<0,2,1{50 Hz mains,60 Hz mains,Custom frequency}>Mains frequency

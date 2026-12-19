@@ -1,7 +1,7 @@
 desc:Accessible Reverb
 tags:accessible reverb
 author:Accessible JS Plugins
-version:5.1
+version:5.1.1
 
 slider1:0<0,34,1{Vocal - Natural Room,Vocal - Small Booth,Vocal - Intimate Close,Vocal - Warm Plate,Vocal - Bright Plate,Vocal - Studio Hall,Vocal - Large Hall,Vocal - Cathedral,Narration - Subtle Warmth,Narration - Studio Air,Narration - Audiobook Light,Podcast - Light Room,Podcast - Broadcast Studio,Drums - Tight Room,Drums - Big Room,Drums - Snare Plate,Guitar - Warm Hall,Sitar - Temple Hall,Tabla or Percussion - Small Hall,Flute or Violin - Concert Space,Piano - Concert Hall,Piano - Intimate Room,Choir - Church,Ambient Wash,Slapback Room,Tiled Bathroom,Cave,Bhajan - Temple Hall,Carnatic - Concert Hall,Ghazal - Warm Room,Film Song - Lush Plate,Voice Over - Dry Room,Harmonium or Keys - Room,Natural - Small Studio,Custom}>Preset
 slider2:45<0,100,1>Room size (percent)

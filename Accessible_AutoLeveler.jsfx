@@ -1,7 +1,7 @@
 desc:Accessible Auto Leveler (Voice Rider)
 tags:accessible dynamics leveler vocal
 author:Accessible JS Plugins
-version:5.1
+version:5.1.1
 
 slider1:0<0,13,1{Voice - Gentle,Voice - Medium,Voice - Strong Even,Narration - Audiobook Smooth,Narration - Even Phrases,Podcast - Single Speaker,Podcast - Multiple Speakers,Interview - Quiet and Loud Guests,Lecture - Distance Changes,Presentation - Fast Leveler,Singing - Very Gentle,Quiet Recording Lift,Loud Recording Tame,Custom}>Preset
 slider2:-20<-40,-6,0.5>Target level (dB)

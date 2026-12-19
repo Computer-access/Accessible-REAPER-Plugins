@@ -1,7 +1,7 @@
 desc:Accessible Swarmandal Arpeggiator (MIDI FX)
 tags:accessible midi arpeggiator swarmandal raga sequencer indian
 author:Accessible JS Plugins
-version:5.1
+version:5.1.1
 about:
   MIDI FX for REAPER. Place it before your virtual instrument. Hold keys on your MIDI keyboard.
   Sliders are in this order: Mode, Speed and tempo, Note settings, Arpeggiator, Swarmandal.

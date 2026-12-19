@@ -1,7 +1,7 @@
 desc:Accessible Transient Shaper
 tags:accessible dynamics transient vocal
 author:Accessible JS Plugins
-version:5.1
+version:5.1.1
 
 slider1:0<0,20,1{Neutral - No Change,Vocal - Add Presence,Vocal - Soften Harsh Starts,Vocal - Soften Plosive Pops,Narration - Crisp Consonants,Narration - Smooth and Calm,Podcast - Clear and Present,Speech - Reduce Room Echo,Drums - Punchy,Drums - Snappy,Drums - More Room Sustain,Drums - Tighten Up,Guitar or Sitar - Pluck Emphasis,Guitar or Sitar - Longer Sustain,Piano - Soft Hammers,Piano - Bright Attack,Tabla or Percussion - Crisp,Bass - Clearer Notes,Reduce Reverb Tail,Soften Mouth Clicks,Custom}>Preset
 slider2:0<-12,12,0.5>Attack gain (dB)
