@@ -1,0 +1,362 @@
+desc:Accessible Envelope Shaper
+tags:accessible envelope fade volume filter pan
+author:Accessible JS Plugins
+version:5.2
+
+slider1:0<0,19,1{Fade In and Out - Each Clip,Fade In - Each Clip,Fade Out - Each Clip,Long Fade In and Out - Each Clip,Quick Clean Edges - Each Clip,Come Out From Inside - Each Clip,Go Inside at the End - Each Clip,Come Out and Go Back Inside - Each Clip,Go Inside and Come Back - Marked Place,Come From Far and Go Far - Each Clip,Thin to Full - Each Clip,Fade In and Out - Marked Place,Lower the Volume and Come Back - Marked Place,Swell Every Bar,Pulse Every Beat,Tremolo Every Half Beat,Inside and Out Every 2 Bars,Pan Left to Right - Each Clip,Pan Side to Side Every 2 Bars,Custom}>Preset
+slider2:0<0,5,1{Volume,Low-pass (sound goes inside),High-pass (sound goes thin),Volume and low-pass (sound goes far),Pan left to right,Pan right to left}>What to shape
+slider3:2<0,4,1{Come in,Go out,Come in and go out,Go in and come back,Pulse on and off}>Shape
+slider4:0<0,2,1{Each clip,Marked place,Repeat with the beat}>Timing
+slider5:1<0,30,0.05>In time (s)
+slider6:1<0,30,0.05>Out time (s)
+slider7:3<0,3,1{Straight,Slow start,Fast start,Smooth}>Curve
+slider8:100<0,100,1>Depth (percent)
+slider9:0<0,3,1{Ready,Mark start here,Mark end here,Clear marks}>Mark
+slider10:0<0,36000,0.01>Start (s)
+slider11:0<0,36000,0.01>End (s)
+slider12:3<0,5,1{Half beat,1 beat,2 beats,1 bar,2 bars,4 bars}>Repeat every
+slider13:0.3<0.05,5,0.05>Clip gap (s)
+slider14:-80<-120,-20,1>Silence level (dB)
+slider15:0<-24,12,0.5>Output gain (dB)
+slider16:100<0,100,1>Envelope readout (percent)
+
+@init
+prs = 4000000;
+prs[0] = 0;
+prs[1] = 2;
+prs[2] = 0;
+prs[3] = 1;
+prs[4] = 1;
+prs[5] = 3;
+prs[6] = 100;
+prs[7] = 3;
+prs[8] = 0;
+prs[9] = 0;
+prs[10] = 0;
+prs[11] = 1;
+prs[12] = 1;
+prs[13] = 3;
+prs[14] = 100;
+prs[15] = 3;
+prs[16] = 0;
+prs[17] = 1;
+prs[18] = 0;
+prs[19] = 1;
+prs[20] = 2;
+prs[21] = 3;
+prs[22] = 100;
+prs[23] = 3;
+prs[24] = 0;
+prs[25] = 2;
+prs[26] = 0;
+prs[27] = 4;
+prs[28] = 4;
+prs[29] = 3;
+prs[30] = 100;
+prs[31] = 3;
+prs[32] = 0;
+prs[33] = 2;
+prs[34] = 0;
+prs[35] = 0.05;
+prs[36] = 0.1;
+prs[37] = 3;
+prs[38] = 100;
+prs[39] = 3;
+prs[40] = 1;
+prs[41] = 0;
+prs[42] = 0;
+prs[43] = 3;
+prs[44] = 3;
+prs[45] = 0;
+prs[46] = 100;
+prs[47] = 3;
+prs[48] = 1;
+prs[49] = 1;
+prs[50] = 0;
+prs[51] = 3;
+prs[52] = 3;
+prs[53] = 0;
+prs[54] = 100;
+prs[55] = 3;
+prs[56] = 1;
+prs[57] = 2;
+prs[58] = 0;
+prs[59] = 3;
+prs[60] = 3;
+prs[61] = 0;
+prs[62] = 100;
+prs[63] = 3;
+prs[64] = 1;
+prs[65] = 3;
+prs[66] = 1;
+prs[67] = 1.5;
+prs[68] = 1.5;
+prs[69] = 0;
+prs[70] = 100;
+prs[71] = 3;
+prs[72] = 3;
+prs[73] = 2;
+prs[74] = 0;
+prs[75] = 4;
+prs[76] = 4;
+prs[77] = 0;
+prs[78] = 100;
+prs[79] = 3;
+prs[80] = 2;
+prs[81] = 0;
+prs[82] = 0;
+prs[83] = 3;
+prs[84] = 3;
+prs[85] = 0;
+prs[86] = 100;
+prs[87] = 3;
+prs[88] = 0;
+prs[89] = 2;
+prs[90] = 1;
+prs[91] = 1;
+prs[92] = 1;
+prs[93] = 3;
+prs[94] = 100;
+prs[95] = 3;
+prs[96] = 0;
+prs[97] = 3;
+prs[98] = 1;
+prs[99] = 0.5;
+prs[100] = 0.5;
+prs[101] = 3;
+prs[102] = 70;
+prs[103] = 3;
+prs[104] = 0;
+prs[105] = 2;
+prs[106] = 2;
+prs[107] = 10;
+prs[108] = 10;
+prs[109] = 3;
+prs[110] = 80;
+prs[111] = 3;
+prs[112] = 0;
+prs[113] = 4;
+prs[114] = 2;
+prs[115] = 0.01;
+prs[116] = 0.05;
+prs[117] = 0;
+prs[118] = 100;
+prs[119] = 1;
+prs[120] = 0;
+prs[121] = 2;
+prs[122] = 2;
+prs[123] = 10;
+prs[124] = 10;
+prs[125] = 3;
+prs[126] = 60;
+prs[127] = 0;
+prs[128] = 1;
+prs[129] = 2;
+prs[130] = 2;
+prs[131] = 10;
+prs[132] = 10;
+prs[133] = 0;
+prs[134] = 80;
+prs[135] = 4;
+prs[136] = 4;
+prs[137] = 0;
+prs[138] = 0;
+prs[139] = 3;
+prs[140] = 3;
+prs[141] = 0;
+prs[142] = 100;
+prs[143] = 3;
+prs[144] = 4;
+prs[145] = 2;
+prs[146] = 2;
+prs[147] = 10;
+prs[148] = 10;
+prs[149] = 3;
+prs[150] = 80;
+prs[151] = 4;
+
+function load_preset(m) local(i) (
+  i = m*8;
+  slider2 = prs[i+0];
+  slider3 = prs[i+1];
+  slider4 = prs[i+2];
+  slider5 = prs[i+3];
+  slider6 = prs[i+4];
+  slider7 = prs[i+5];
+  slider8 = prs[i+6];
+  slider12 = prs[i+7];
+  sliderchange(2302);
+);
+
+function bq_lp(c, f, q) local(w0,cs,al,a0) (
+  w0 = 2*$pi*f/srate; cs = cos(w0); al = sin(w0)/(2*q);
+  a0 = 1+al;
+  c[0] = (1-cs)*0.5/a0; c[1] = (1-cs)/a0; c[2] = (1-cs)*0.5/a0; c[3] = -2*cs/a0; c[4] = (1-al)/a0;
+);
+function bq_hp(c, f, q) local(w0,cs,al,a0) (
+  w0 = 2*$pi*f/srate; cs = cos(w0); al = sin(w0)/(2*q);
+  a0 = 1+al;
+  c[0] = (1+cs)*0.5/a0; c[1] = -(1+cs)/a0; c[2] = (1+cs)*0.5/a0; c[3] = -2*cs/a0; c[4] = (1-al)/a0;
+);
+function bq_run(c, s, x) local(y) (
+  y = c[0]*x + c[1]*s[0] + c[2]*s[1] - c[3]*s[2] - c[4]*s[3];
+  s[1] = s[0]; s[0] = x; s[3] = s[2]; s[2] = y;
+  y;
+);
+
+fc = 0; fsL = 100; fsR = 120;          // filter coefficients and states
+con = 1000; cen = 2000;                // start and end of the last 512 clips, in samples since play
+ring = 4100000; maxd = 1900000;        // the sound waiting for its turn (stereo)
+loaded = 0; was = 0; bfree = 0; v = 1; ctr = 0; aw = 0; dl = -1;
+
+// Forget the old sound and the old clips: used when playing starts.
+function fresh() (
+  memset(ring, 0, dl*2 + 2);
+  n = 0; wp = 0; inclip = 0; loud = 0; qh = 0; qr = 0;
+  e = slider3 == 1 || slider3 == 3;
+);
+
+function clamp01(x) ( min(max(x, 0), 1); );
+
+// The shape, 0 to 1. t: seconds since the place began, len: its length (very long when not known yet).
+// fit makes the times shorter, so that both have room in a short place.
+// 1 is the sound as it is, 0 is silent, inside or thin. For pan 0 and 1 are the two sides.
+function shape(s, t, len, fit) local(ti, to, a, b) (
+  ti = s == 1 ? 0 : slider5*fit;
+  to = s == 0 ? 0 : slider6*fit;
+  a = ti > 0 ? clamp01(t/ti) : 1;
+  b = to > 0 ? clamp01((len - t)/to) : 1;
+  a = min(a, b);
+  a = slider7 == 1 ? a*a : slider7 == 2 ? a*(2 - a) : slider7 == 3 ? a*a*(3 - 2*a) : a;
+  s == 3 ? 1 - a : a;
+);
+
+function fit_in(s, len) local(x) (
+  x = (s == 1 ? 0 : slider5) + (s == 0 ? 0 : slider6);
+  x > len ? len/x : 1;
+);
+
+
+@slider
+loaded ? (
+  slider1 != last_mode ? (
+    slider1 < 19 ? load_preset(slider1);
+    last_mode = slider1;
+  );
+) : (
+  last_mode = slider1;
+  loaded = 1;
+);
+
+slider9 > 0 ? (
+  slider9 == 1 ? ( slider10 = play_position; slider11 <= slider10 ? slider11 = 0; );
+  slider9 == 2 ? (
+    // the end was marked before the start: the two places change over
+    play_position < slider10 ? ( slider11 = slider10; slider10 = play_position; ) : slider11 = play_position;
+  );
+  slider9 == 3 ? ( slider10 = 0; slider11 = 0; );
+  slider9 = 0;
+  sliderchange(1792);
+);
+
+// To start going out before a clip ends, the sound waits (REAPER moves it back into time).
+gapn = floor(slider13*srate);
+nd = slider4 == 0 && slider3 != 0 ? min(floor((min(slider6, 10) + slider13)*srate), maxd) : 0;
+nd != dl ? ( dl = nd; fresh(); );
+pdc_delay = dl; pdc_bot_ch = 0; pdc_top_ch = 2;
+thr = slider14 <= -120 ? 0 : exp(slider14*0.115129254649702);
+og = exp(slider15*0.115129254649702);
+dep = slider8*0.01;
+sh = slider3 == 4 ? 2 : slider3;                 // Pulse needs Repeat, else it is Come in and go out
+rl = slider12 == 0 ? 0.5 : slider12 == 1 ? 1 : slider12 == 2 ? 2 : slider12 == 3 ? 0 : slider12 == 4 ? -2 : -4;
+filt = slider2 == 1 || slider2 == 2 || slider2 == 3;
+slew = 1/(0.004*srate);
+
+
+@block
+playing = play_state & 1;
+bps = max(tempo, 1)/60*ts_denom*0.25/srate;     // beats in one sample
+playing && !was ? fresh();
+pr = 1/srate; br = bps;
+was && playing ? (
+  d = play_position - lastp;
+  d < -0.02 || d > lastn/srate*5 + 0.05 ? (
+    // the play position jumped (a loop, or a new place): the old clip ends here
+    inclip ? cen[(qh - 1) & 511] = n;
+    inclip = 0; loud = 0;
+  ) : d > 0 ? (
+    pr = d/lastn;
+    d = beat_position - lastb;
+    d > 0 && d < lastn*bps*5 ? br = d/lastn;
+  );
+);
+was = playing; lastp = play_position; lastb = beat_position; lastn = samplesblock;
+tp = play_position; bt = playing ? beat_position : bfree;
+rlen = rl > 0 ? rl : rl == 0 ? max(ts_num, 1) : -rl*max(ts_num, 1);   // repeat length in beats
+rsec = rlen*pr/max(br, 0.000000001);                                   // and in seconds
+cntr += samplesblock;
+cntr > srate*0.2 ? ( cntr = 0; slider16 = floor(max(min(e, 1), 0)*100 + 0.5); sliderchange(32768); );
+
+
+@sample
+l = spl0; r = spl1;
+on = 1;
+slider4 == 0 ? (
+  // Each clip: a clip begins with the first sound, and ends when it is silent for the clip gap
+  max(abs(l), abs(r)) > thr ? (
+    !inclip ? ( con[qh & 511] = n; cen[qh & 511] = 1000000000000000; qh += 1; inclip = 1; );
+    loud = n + 1;
+  ) : inclip && n - loud >= gapn ? ( cen[(qh - 1) & 511] = loud; inclip = 0; );
+  dl > 0 ? (
+    k = ring + wp*2;
+    a = k[0]; b = k[1]; k[0] = l; k[1] = r; l = a; r = b;
+    wp += 1; wp >= dl ? wp = 0;
+  );
+  p = n - dl;
+  while (qr + 1 < qh && p >= con[(qr + 1) & 511]) ( qr += 1; );
+  qr < qh && p >= con[qr & 511] ? (
+    k = (cen[qr & 511] - con[qr & 511])/srate;
+    p == con[qr & 511] ? fit = fit_in(sh, k);
+    p < cen[qr & 511] ? e = shape(sh, (p - con[qr & 511])/srate, k, fit);
+  );
+  n += 1;
+) : slider4 == 1 ? (
+  // Marked place: outside it the sound is not changed
+  on = playing && tp >= slider10 && (slider11 <= 0 || tp < slider11) && (slider10 > 0 || slider11 > 0);
+  k = slider11 > 0 ? slider11 - slider10 : 1000000000;
+  on ? e = shape(sh, tp - slider10, k, fit_in(sh, k));
+  tp += pr;
+) : (
+  k = bt/rlen; k = (k - floor(k))*rsec;
+  slider3 == 4 ? ( e = k < rsec*0.5 ? shape(2, k, rsec*0.5, fit_in(2, rsec*0.5)) : 0; ) : e = shape(slider3, k, rsec, fit_in(slider3, rsec));
+  bt += br; bfree = bt;
+);
+!on ? e = 1;
+
+// v is the value in use. It jumps only where a clip starts, else it moves in 4 ms or more: no clicks.
+slider2 > 3 ? ( w = on ? (2*e - 1)*dep : 0; slider2 == 5 ? w = -w; ) : w = 1 - dep*(1 - e);
+v = slider4 == 0 ? w : v < w ? min(v + slew, w) : max(v - slew, w);
+
+filt ? (
+  ctr <= 0 ? (
+    ctr = 16;
+    aw == 0 && v < 1 ? memset(fsL, 0, 40);
+    // 20000 Hz down to 150 Hz, or 20 Hz up to 5000 Hz
+    f = slider2 == 2 ? 20*exp((1 - v)*5.52146091786225) : 20000*exp(-(1 - v)*4.89285225843987);
+    f = min(f, srate*0.45);
+    slider2 == 2 ? ( bq_hp(fc, f, 0.541196100146197); bq_hp(fc + 5, f, 1.30656296487638); )
+                 : ( bq_lp(fc, f, 0.541196100146197); bq_lp(fc + 5, f, 1.30656296487638); );
+    aw = min((1 - v)*20, 1);
+  );
+  ctr -= 1;
+  aw > 0 ? (
+    a = bq_run(fc + 5, fsL + 4, bq_run(fc, fsL, l));
+    b = bq_run(fc + 5, fsR + 4, bq_run(fc, fsR, r));
+    l += (a - l)*aw;
+    r += (b - r)*aw;
+  );
+);
+slider2 == 0 || slider2 == 3 ? ( l *= v; r *= v; );
+slider2 > 3 ? ( v > 0 ? l *= 1 - v : r *= 1 + v; );
+spl0 = l*og;
+spl1 = r*og;

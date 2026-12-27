@@ -1,12 +1,12 @@
 # One naming scheme for the whole pack (version 5.1).
 #   file:    Accessible_<Name>.jsfx
-#   header:  desc:Accessible <Name> ... / tags / author:Accessible JS Plugins / version:5.1.1
+#   header:  desc:Accessible <Name> ... / tags / author:Accessible JS Plugins / version:5.2
 #   sliders: short name plus unit, for example "Threshold (dB)". The explanation lives in USER_MANUAL.txt.
 # Run once:  python -I finalize_names.py   (safe to run again: it only rewrites names)
 import os, re, sys
 
 PACK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-VERSION = "5.1"
+VERSION = "5.2"
 
 RENAME = {"Indian_Swarmandal_Arp_Sequencer.jsfx": "Accessible_SwarmandalArp.jsfx",
           "Raga_AutoTune.jsfx": "Accessible_RagaAutoTune.jsfx"}
