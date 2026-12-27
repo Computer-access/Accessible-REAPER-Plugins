@@ -1,15 +1,20 @@
 desc:Accessible Filter (High-pass and Low-pass)
 tags:accessible filter highpass lowpass
 author:Accessible JS Plugins
-version:5.1.1
+version:5.2
 
-slider1:0<0,22,1{Vocal - Low Cut 80 Hz,Vocal - Low Cut and Soft Top,Speech - Low Cut 100 Hz,Narration - Rumble Cut 70 Hz,Podcast - Low Cut 120 Hz,Gentle Low Cut 60 Hz,Remove Deep Rumble 40 Hz Steep,Remove Plosives 150 Hz,Remove Wind Noise 200 Hz,Remove Hiss Above 10 kHz,Soften Harshness Above 8 kHz,Warm and Dark Above 5 kHz,Voice Band Focus,Telephone Voice,Old Radio,Walkie Talkie,Lo-Fi Muffled,Mid Band Only,Keep Only Bass Below 150 Hz,Keep Only Highs Above 5 kHz,Resonant Low-Pass Sweep Sound,Resonant High-Pass Sweep Sound,Custom}>Preset
+slider1:0<0,27,1{Vocal - Low Cut 80 Hz,Vocal - Low Cut and Soft Top,Speech - Low Cut 100 Hz,Narration - Rumble Cut 70 Hz,Podcast - Low Cut 120 Hz,Gentle Low Cut 60 Hz,Remove Deep Rumble 40 Hz Steep,Remove Plosives 150 Hz,Remove Wind Noise 200 Hz,Remove Hiss Above 10 kHz,Soften Harshness Above 8 kHz,Warm and Dark Above 5 kHz,Voice Band Focus,Telephone Voice,Old Radio,Walkie Talkie,Lo-Fi Muffled,Mid Band Only,Keep Only Bass Below 150 Hz,Keep Only Highs Above 5 kHz,Resonant Low-Pass Sweep Sound,Resonant High-Pass Sweep Sound,Custom,Inside and Out - Low-pass,Inside and Out - High-pass,Inside and Out - Both,Inside and Out - Deep Inside,Inside and Out - Next Room}>Preset
 slider2:0<0,2,1{High-pass only,Low-pass only,Both high-pass and low-pass}>Mode
 slider3:80<20,5000,1:log>High-pass cutoff (Hz)
 slider4:12000<100,20000,1:log>Low-pass cutoff (Hz)
 slider5:1<0,3,1{12 dB per octave gentle,24 dB per octave medium,36 dB per octave steep,48 dB per octave very steep}>Slope
 slider6:0<0,18,0.5>Resonance (dB)
 slider7:0<-24,12,0.5>Output gain (dB)
+slider8:0<0,100,1>Low-pass inside (percent)
+slider9:0<0,100,1>High-pass inside (percent)
+slider10:200<60,2000,1:log>Low-pass inside cutoff (Hz)
+slider11:4000<500,12000,1:log>High-pass inside cutoff (Hz)
+slider12:0<0,20,0.1>Inside move time (s)
 
 @init
 ext_noinit = 1;
@@ -124,6 +129,43 @@ prs[106] = 800;
 prs[107] = 12000;
 prs[108] = 1;
 prs[109] = 8;
+// presets 23 to 27, made for envelopes: mode, high-pass, low-pass, slope, resonance, low-pass inside, high-pass inside
+pr2 = 4000200;
+pr2[0] = 1;
+pr2[1] = 20;
+pr2[2] = 20000;
+pr2[3] = 2;
+pr2[4] = 0;
+pr2[5] = 200;
+pr2[6] = 4000;
+pr2[7] = 0;
+pr2[8] = 20;
+pr2[9] = 20000;
+pr2[10] = 2;
+pr2[11] = 0;
+pr2[12] = 200;
+pr2[13] = 4000;
+pr2[14] = 2;
+pr2[15] = 20;
+pr2[16] = 20000;
+pr2[17] = 2;
+pr2[18] = 0;
+pr2[19] = 200;
+pr2[20] = 4000;
+pr2[21] = 1;
+pr2[22] = 20;
+pr2[23] = 20000;
+pr2[24] = 3;
+pr2[25] = 0;
+pr2[26] = 100;
+pr2[27] = 8000;
+pr2[28] = 1;
+pr2[29] = 20;
+pr2[30] = 20000;
+pr2[31] = 1;
+pr2[32] = 0;
+pr2[33] = 600;
+pr2[34] = 1500;
 function load_preset(m) local(i) (
   i = m*5;
   slider2 = prs[i+0];
@@ -132,6 +174,17 @@ function load_preset(m) local(i) (
   slider5 = prs[i+3];
   slider6 = prs[i+4];
   sliderchange(62);
+);
+function load_preset2(m) local(i) (
+  i = m*7;
+  slider2 = pr2[i+0];
+  slider3 = pr2[i+1];
+  slider4 = pr2[i+2];
+  slider5 = pr2[i+3];
+  slider6 = pr2[i+4];
+  slider10 = pr2[i+5];
+  slider11 = pr2[i+6];
+  sliderchange(1598);
 );
 
 // type 0 peak, 1 low shelf, 2 high shelf
@@ -185,54 +238,101 @@ function bq_run(c, s, x) local(y) (
 
 hc = 0; lc = 100; shL = 200; shR = 300; slL = 400; slR = 500;
 
+// Coefficients of one filter: c is the place of the coefficients, hp is 1 for high-pass, lf is log(cutoff in Hz).
+function set_filter(c, hp, lf) local(k, q, f) (
+  f = min(exp(lf), srate*0.45);
+  k = 0;
+  loop(st,
+    q = 1/(2*sin($pi*(2*k+1)/(4*st)));
+    k == 0 ? q *= rm;
+    q > 30 ? q = 30;
+    hp ? bq_hp(c + k*5, f, q) : bq_lp(c + k*5, f, q);
+    k += 1;
+  );
+);
+// Moves x towards the target t: a glide for small steps, exactly t at the end.
+function glide(x, t) ( abs(t - x) < 0.0005 ? t : x + (t - x)*gc; );
+function remember() ( pm = slider2; p3 = slider3; p4 = slider4; p5 = slider5; p6 = slider6; );
+
 
 @slider
 loaded ? (
   slider1 != last_mode ? (
     slider1 < 22 ? load_preset(slider1);
+    slider1 > 22 ? load_preset2(slider1 - 23);
     last_mode = slider1;
+  ) : ran && slider2 == pm && slider5 == p5 && slider6 == p6 ? (
+    // A cutoff was moved while its filter was off (by hand or by an envelope): switch that filter on.
+    // Both cutoffs at once is one step of two envelopes, or a saved preset: wait until it happens again.
+    slider4 != p4 && slider3 != p3 ? both += 1;
+    (slider2 == 0 && slider4 != p4 && (slider3 == p3 || both > 2)) ||
+    (slider2 == 1 && slider3 != p3 && (slider4 == p4 || both > 2)) ? ( slider2 = 2; both = 0; sliderchange(2); );
   );
 ) : (
   last_mode = slider1;
-  loaded = 1;
 );
+remember();
 
 st = slider5 + 1;
-n2 = st*2;
-fh = min(slider3, srate*0.45);
-fl = min(slider4, srate*0.45);
 rm = exp(slider6*0.115129254649702);
-k = 0;
-loop(st,
-  q = 1/(2*sin($pi*(2*k+1)/(2*n2)));
-  k == 0 ? q *= rm;
-  q > 30 ? q = 30;
-  bq_hp(hc + k*5, fh, q);
-  bq_lp(lc + k*5, fl, q);
-  k += 1;
-);
 og = exp(slider7*0.115129254649702);
+ws = 16/(0.02*srate);
+hpon = slider2 != 1; lpon = slider2 != 0;
+gc = 1 - exp(-16/(0.008*srate));                    // cutoff glide, 8 ms
+as = 16/(max(slider12, 0.02)*srate);                // inside amount: 0 to 100 percent in the move time
+hpt = log(hpon ? slider3 : 20); lpt = log(lpon ? slider4 : 20000);
+hpi = log(slider11); lpi = log(slider10);
+!loaded ? (
+  hpa = slider9*0.01; lpa = slider8*0.01; hpb = hpt; lpb = lpt;
+  hpw = hpon ? 1 : min(hpa*20, 1); lpw = lpon ? 1 : min(lpa*20, 1);
+  loaded = 1;
+);
+redo = 1; ctr = 0;
 
 
 @sample
 
-l = spl0; r = spl1;
-slider2 != 1 ? (
-  k = 0;
-  loop(st,
-    l = bq_run(hc + k*5, shL + k*4, l);
-    r = bq_run(hc + k*5, shR + k*4, r);
-    k += 1;
-  );
+// Every 16 samples: move the cutoffs a little, so an envelope sounds smooth.
+ctr <= 0 ? (
+  ctr = 16; ran = 1;
+  hpb = glide(hpb, hpt); lpb = glide(lpb, lpt);
+  t = slider9*0.01; hpa = hpa < t ? min(hpa + as, t) : max(hpa - as, t);
+  t = slider8*0.01; lpa = lpa < t ? min(lpa + as, t) : max(lpa - as, t);
+  // inside never opens a filter further than its own cutoff
+  hpf = hpb + max(hpi - hpb, 0)*hpa;
+  lpf = lpb + min(lpi - lpb, 0)*lpa;
+  (redo || hpf != hpc) ? ( set_filter(hc, 1, hpf); hpc = hpf; );
+  (redo || lpf != lpc) ? ( set_filter(lc, 0, lpf); lpc = lpf; );
+  redo = 0;
+  // a filter that Mode leaves off comes in softly as soon as its inside amount leaves 0
+  // and a filter that is switched on or off fades over 20 ms
+  t = hpon ? 1 : min(hpa*20, 1); hpw == 0 && t > 0 ? memset(shL, 0, 200);
+  hpw = hpw < t ? min(hpw + ws, t) : max(hpw - ws, t);
+  t = lpon ? 1 : min(lpa*20, 1); lpw == 0 && t > 0 ? memset(slL, 0, 200);
+  lpw = lpw < t ? min(lpw + ws, t) : max(lpw - ws, t);
 );
-slider2 != 0 ? (
-  k = 0;
+ctr -= 1;
+
+l = spl0; r = spl1;
+hpw > 0 ? (
+  a = l; b = r; k = 0;
   loop(st,
-    l = bq_run(lc + k*5, slL + k*4, l);
-    r = bq_run(lc + k*5, slR + k*4, r);
+    a = bq_run(hc + k*5, shL + k*4, a);
+    b = bq_run(hc + k*5, shR + k*4, b);
     k += 1;
   );
+  l = hpw == 1 ? a : l + (a - l)*hpw;
+  r = hpw == 1 ? b : r + (b - r)*hpw;
+);
+lpw > 0 ? (
+  a = l; b = r; k = 0;
+  loop(st,
+    a = bq_run(lc + k*5, slL + k*4, a);
+    b = bq_run(lc + k*5, slR + k*4, b);
+    k += 1;
+  );
+  l = lpw == 1 ? a : l + (a - l)*lpw;
+  r = lpw == 1 ? b : r + (b - r)*lpw;
 );
 spl0 = l*og;
 spl1 = r*og;
-

@@ -1,7 +1,7 @@
 desc:Accessible Limiter
 tags:accessible dynamics limiter mastering
 author:Accessible JS Plugins
-version:5.1.1
+version:5.2
 
 slider1:0<0,14,1{Safety - Ceiling -1 dB,Safety - Ceiling -3 dB,Vocal Safety,Speech Safety,Podcast - Loudness Boost,Narration - Audiobook Peak -3 dB,Streaming Safe,Broadcast Standard,Gentle Master - Boost 3 dB,Loud Master - Boost 6 dB,Very Loud - Boost 9 dB,Fast and Transparent,Smooth and Slow,Drum Bus Catch,Custom}>Preset
 slider2:-1<-12,0,0.1>Ceiling (dB)

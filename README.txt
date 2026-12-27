@@ -1,9 +1,9 @@
-ACCESSIBLE JS PLUGINS FOR REAPER - VERSION 5.1.1
+ACCESSIBLE JS PLUGINS FOR REAPER - VERSION 5.2
 ==================================================
 
-Contents (24 files):
-  17 audio effects          Accessible_*.jsfx (AutoLeveler, BreathReducer, Compressor, DeEsser, Delay, EQ, Filter,
-                            HissReducer, HumRemover, Limiter, NoiseGate, PlosiveTamer, Reverb, StereoWidener,
+Contents (25 files):
+  18 audio effects          Accessible_*.jsfx (AutoLeveler, BreathReducer, Compressor, DeEsser, Delay, EnvelopeShaper,
+                            EQ, Filter, HissReducer, HumRemover, Limiter, NoiseGate, PlosiveTamer, Reverb, StereoWidener,
                             TransientShaper, VoiceClarity, WarmthSaturator)
   3 music tools             Accessible_LoopChordBuilder.jsfx (drum and chord patterns),
                             Accessible_SwarmandalArp.jsfx (Swarmandal, arpeggiator, sequencer),
@@ -17,11 +17,25 @@ Contents (24 files):
 Install:
   1. In REAPER: Options > Show REAPER resource path in explorer/finder.
   2. Copy the folder "AccessibleJSPlugins" into the "Effects" folder.
-  3. Restart REAPER (or press F5 in the FX browser). Type "Accessible" in the FX search box: all 20 plugins are listed.
+  3. Restart REAPER (or press F5 in the FX browser). Type "Accessible" in the FX search box: all 21 plugins are listed.
   4. Script: Actions > Show action list > New action > Load ReaScript > choose the .lua file. Run it once to start, again to stop.
   Upgrading: delete these old files from the AccessibleJSPlugins folder if they are still there:
   Indian_Swarmandal_Arp_Sequencer.jsfx, Raga_AutoTune.jsfx, Indian_Beat_Chord_Builder.jsfx,
   Accessible_RealtimeLoopBuilder.jsfx and Accessible_LoopBuilder_TimeSignature_Sync.lua.
+
+Changes in version 5.2:
+  - New plugin: Accessible Envelope Shaper. Fades, "the sound goes inside and comes back out", far and near, pan and
+    pulses, without drawing an envelope. Choose a preset, and every clip on the track gets the shape. It can also work
+    on one marked place, or repeat with the beat. See section 6.21 of the manual.
+  - Filter: an envelope on the Low-pass cutoff did nothing while Mode was "High-pass only" (the setting of a new Filter),
+    and the same for the High-pass cutoff in "Low-pass only". Now moving a cutoff switches its filter on.
+    If an old project has such an envelope, you will hear it now; delete the envelope if you do not want it.
+  - Filter: two new sliders for envelopes, Low-pass inside (percent) and High-pass inside (percent). 0 is the normal sound,
+    100 is fully inside. They work in every Mode. Two more sliders set how far inside goes, and Inside move time makes the
+    movement for you, so the envelope needs no slopes. 5 new presets, "Inside and Out", after Custom.
+  - Filter: moving a cutoff is smooth now. Before, it moved in small steps that could be heard.
+  - EQ: every band name now begins with Bass, Mid or High. The bands, their order and values are the same.
+  - Saved projects and presets keep their settings.
 
 Changes in version 5.1.1:
   - Limiter: the gain now waits for the lookahead time before it starts to rise again. Before this, a short

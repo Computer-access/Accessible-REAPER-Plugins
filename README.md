@@ -3,8 +3,8 @@
 Audio effects and music tools for REAPER (JSFX), made to be used fully from the keyboard with a
 screen reader such as NVDA or JAWS.
 
-- 17 audio effects: AutoLeveler, BreathReducer, Compressor, DeEsser, Delay, EQ, Filter, HissReducer,
-  HumRemover, Limiter, NoiseGate, PlosiveTamer, Reverb, StereoWidener, TransientShaper, VoiceClarity,
+- 18 audio effects: AutoLeveler, BreathReducer, Compressor, DeEsser, Delay, EnvelopeShaper (fades, filter
+  and pan movements without drawing an envelope), EQ, Filter, HissReducer, HumRemover, Limiter, NoiseGate, PlosiveTamer, Reverb, StereoWidener, TransientShaper, VoiceClarity,
   WarmthSaturator
 - 3 music tools: Loop and Chord Builder (drum and chord patterns), Swarmandal Arp (arpeggiator and
   sequencer), Raga AutoTune (pitch correction)
@@ -28,8 +28,8 @@ and the pattern numbers in [PATTERN_LIST.txt](PATTERN_LIST.txt).
 
 ## Making a release
 
-Give the version a tag and send it (for example `git tag v5.1.1` and `git push origin v5.1.1`).
-GitHub then makes `AccessibleJSPlugins-v5.1.1.zip` and attaches it to the release.
+Give the version a tag and send it (for example `git tag v5.2` and `git push origin v5.2`).
+GitHub then makes `AccessibleJSPlugins-v5.2.zip` and attaches it to the release.
 
 ## Licence
 

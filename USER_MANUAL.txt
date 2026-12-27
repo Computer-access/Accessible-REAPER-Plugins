@@ -7,19 +7,19 @@ CONTENTS
 3. Using a plugin for the first time
 4. How presets work
 5. Display-only sliders (readouts)
-6. Plugin guide (20 plugins and 1 script)
+6. Plugin guide (21 plugins and 1 script)
 7. Suggested chains
 8. Troubleshooting
 9. Short glossary
 
 1. WHAT THIS IS
 --------------------------------------------------
-This is a set of 20 plugins (JSFX) for REAPER: 17 audio effects and 3 music tools for Indian and Western music (Raga AutoTune pitch correction, Swarmandal arpeggiator, and the Loop and Chord Builder: drum and chord patterns). One small Lua script is included for the Loop and Chord Builder. They are designed to be easy to use with a screen reader:
+This is a set of 21 plugins (JSFX) for REAPER: 18 audio effects and 3 music tools for Indian and Western music (Raga AutoTune pitch correction, Swarmandal arpeggiator, and the Loop and Chord Builder: drum and chord patterns). One small Lua script is included for the Loop and Chord Builder. They are designed to be easy to use with a screen reader:
 - There are no pictures, graphs or knobs to look at. Every control is a normal slider with a clear name and a unit.
 - Every plugin starts with a Preset list. Choose a preset first and the sliders below it are set for you. Then you can adjust them.
 - Choices such as On/Off or Peak/RMS are shown as words, not numbers.
 - Some sliders are readouts. They tell you what the plugin is doing, for example how much it is compressing.
-- Every plugin name begins with "Accessible", and every file name begins with "Accessible_". Type "Accessible" in the REAPER FX search box to see all 20.
+- Every plugin name begins with "Accessible", and every file name begins with "Accessible_". Type "Accessible" in the REAPER FX search box to see all 21.
 - Slider names are short: a name and a unit, for example "Threshold (dB)". This manual explains each slider.
 
 2. INSTALLING
@@ -28,7 +28,7 @@ This is a set of 20 plugins (JSFX) for REAPER: 17 audio effects and 3 music tool
 2. Open the folder called "Effects".
 3. Copy the whole folder "AccessibleJSPlugins" (the one that contains the .jsfx files and the .lua script) into the Effects folder.
 4. Go back to REAPER. If the plugins do not appear, close and reopen REAPER (or press F5 in the FX browser).
-5. When you add an effect to a track, type "Accessible" in the search box. All 20 plugins will be listed.
+5. When you add an effect to a track, type "Accessible" in the search box. All 21 plugins will be listed.
 6. For the Loop and Chord Builder time signature script: see section 6.18.
 7. Upgrading from an older version: delete these old files from the AccessibleJSPlugins folder if they are still there:
    Indian_Swarmandal_Arp_Sequencer.jsfx and Raga_AutoTune.jsfx (now Accessible_SwarmandalArp.jsfx and Accessible_RagaAutoTune.jsfx),
@@ -49,7 +49,7 @@ This is a set of 20 plugins (JSFX) for REAPER: 17 audio effects and 3 music tool
 --------------------------------------------------
 - Choosing a preset moves the main sliders to ready-made values. You will hear the sliders change.
 - After that you can move any slider. The preset name stays selected, but your own changes are kept and saved with the project.
-- The last choice in every Preset list is "Custom". It does nothing by itself. Use it to remember that you have your own settings.
+- "Custom" is the last choice in every Preset list (in the Filter, the "Inside and Out" presets come after it). It does nothing by itself. Use it to remember that you have your own settings.
 - To go back to the original values of a preset, choose another preset and then choose the first one again.
 - Preset names tell you what they are for. For example: "Vocal - Natural", "Narration - Audiobook Smooth", "Drums - Punchy".
 - Presets are starting points. Every voice and room is different, so fine tune by listening.
@@ -63,6 +63,7 @@ Sliders whose name ends with "readout" (and "Chord now" in the Loop and Chord Bu
 - Delay: current delay time in milliseconds.
 - Transient Shaper: largest change in dB. Auto Leveler: current gain change in dB.
 - Loop and Chord Builder: the chord now playing.
+- Envelope Shaper: where the shape is now, in percent.
 
 6. PLUGIN GUIDE
 --------------------------------------------------
@@ -136,20 +137,20 @@ deep bass to high air.
 
 Sliders (in order):
   Preset - choose a ready-made setting, then adjust.
-  Sub bass 60 Hz (dB)
+  Bass deep 60 Hz (dB)
   Bass 150 Hz (dB)
-  Low mid 400 Hz (dB)
+  Mid low 400 Hz (dB)
   Mid 1 kHz (dB)
-  Upper mid 3 kHz (dB)
-  Presence 6 kHz (dB)
-  High 10 kHz (dB)
-  Band width (Q) - for the bass to presence bands; higher is narrower
+  Mid upper 3 kHz (dB)
+  High presence 6 kHz (dB)
+  High air 10 kHz (dB)
+  Band width (Q) - for the five bands from Bass 150 Hz to High presence; higher is narrower
   Output gain (dB)
 
 Tips:
   - Cuts are usually safer than boosts. Try cutting 2 to 3 dB first.
-  - Muddy voice: lower Low mid 400 Hz. Dull voice: raise Presence 6 kHz or High 10 kHz.
-    Boomy voice: lower Bass 150 Hz.
+  - Muddy voice: lower Mid low 400 Hz. Dull voice: raise High presence 6 kHz or High air
+    10 kHz. Boomy voice: lower Bass 150 Hz.
   - Band width (Q): a low number affects a wide area, a high number only a narrow area.
 
 Presets (28):
@@ -336,14 +337,27 @@ Sliders (in order):
   Slope - how steeply the filter cuts [choices: 12 dB per octave gentle, 24 dB per octave medium, 36 dB per octave steep, 48 dB per octave very steep]
   Resonance (dB) - boost at the cutoff frequency
   Output gain (dB)
+  Low-pass inside (percent) - 0 is the normal sound, 100 is fully inside (muffled). Made for envelopes, works in every Mode
+  High-pass inside (percent) - 0 is the normal sound, 100 is fully inside (thin). Made for envelopes, works in every Mode
+  Low-pass inside cutoff (Hz) - where the low-pass stands at 100 percent; lower is deeper inside
+  High-pass inside cutoff (Hz) - where the high-pass stands at 100 percent; higher is thinner
+  Inside move time (s) - how long a change from 0 to 100 percent takes; 0 follows your envelope exactly
 
 Tips:
   - Low cut (high-pass) at 70 to 100 Hz removes rumble from most voices.
   - Slope: higher dB per octave is a steeper, more obvious cut.
+  - To make the sound go inside and come back out, put an envelope on Low-pass inside: 0, then up to 100, then
+    back to 0. That one envelope is enough. Do not draw it on Mode or Preset.
+  - Without drawing slopes: set Inside move time to 2 seconds and use only points with the shape Square. A point at
+    100 then takes the sound inside in 2 seconds, and a point at 0 brings it back out in 2 seconds.
+  - Not strong enough: choose the preset "Inside and Out - Deep Inside", or lower Low-pass inside cutoff.
+  - High-pass inside makes the sound thin and small. Use both together for a small far sound.
+  - To do this at the start and end of every clip without an envelope, use the Envelope Shaper (section 6.21).
+  - If you move a cutoff while Mode leaves its filter off, Mode changes to Both by itself.
   - Resonance adds a boost right at the cutoff. Keep it at 0 for clean filtering, raise it
     only for special effects.
 
-Presets (22):
+Presets (27):
   - Vocal - Low Cut 80 Hz
   - Vocal - Low Cut and Soft Top
   - Speech - Low Cut 100 Hz
@@ -367,6 +381,12 @@ Presets (22):
   - Resonant Low-Pass Sweep Sound
   - Resonant High-Pass Sweep Sound
   - Custom
+  For envelopes (these set how it sounds outside and inside; then move the inside sliders):
+  - Inside and Out - Low-pass
+  - Inside and Out - High-pass
+  - Inside and Out - Both
+  - Inside and Out - Deep Inside
+  - Inside and Out - Next Room
 
 6.6  ACCESSIBLE STEREO WIDENER
 File: Accessible_StereoWidener.jsfx
@@ -1056,6 +1076,81 @@ Tips:
   - This plugin works on one voice or one instrument at a time (mono).
   - It also draws a small picture. You do not need it, all controls are normal sliders.
 
+6.21  ACCESSIBLE ENVELOPE SHAPER
+File: Accessible_EnvelopeShaper.jsfx
+
+What it does: Makes the shapes that people draw with envelopes, without drawing. The sound can fade in and out, go
+inside (muffled) and come back out, come from far away, move from left to right, or pulse with the beat.
+
+When to use it: Use it when you want a movement quickly. You choose a preset and set two times. The plugin changes the
+sound itself; it does not write points into REAPER's envelope lanes.
+
+QUICK START
+  1. Put the plugin first in the FX chain of the track, or on one item.
+  2. Choose a preset, for example "Fade In and Out - Each Clip" or "Come Out and Go Back Inside - Each Clip".
+  3. Play from before the clip. Every clip on the track gets the shape at its start and its end.
+  4. Set In time and Out time to the seconds you want.
+
+FOR ONE PLACE ONLY (MARKED PLACE)
+  1. Choose a preset with "Marked Place", for example "Go Inside and Come Back - Marked Place".
+  2. Play. When you hear the start, set Mark to "Mark start here". When you hear the end, set Mark to "Mark end here".
+     Mark goes back to Ready by itself, and Start (s) and End (s) show the two places.
+  3. Play again from before the start. Outside the marked place the sound is not changed.
+  Marks made while playing can be a little early or late: correct Start (s) and End (s), or type the times there.
+
+Sliders (in order):
+  Preset - choose a ready-made shape, then adjust.
+  What to shape [choices: Volume, Low-pass (sound goes inside), High-pass (sound goes thin),
+    Volume and low-pass (sound goes far), Pan left to right, Pan right to left]
+  Shape:
+    Come in - starts silent (or inside, or on one side) and comes to the normal sound
+    Go out - goes from the normal sound to silent (or inside)
+    Come in and go out - both
+    Go in and come back - normal at both ends, silent or inside in the middle
+    Pulse on and off - with Repeat with the beat; otherwise the same as Come in and go out
+  Timing [choices: Each clip, Marked place, Repeat with the beat]
+  In time (s) - how long the first movement takes
+  Out time (s) - how long the last movement takes. With Each clip it is 10 seconds at most
+  Curve - how the movement feels [choices: Straight, Slow start, Fast start, Smooth]
+  Depth (percent) - 100 goes all the way (silent, or fully inside), 50 goes half way
+  Mark - for Marked place [choices: Ready, Mark start here, Mark end here, Clear marks]
+  Start (s) and End (s) - the marked place in seconds from the start of the project. End 0 means no end
+  Repeat every - for Repeat with the beat [choices: Half beat, 1 beat, 2 beats, 1 bar, 2 bars, 4 bars]
+  Clip gap (s) - for Each clip: a clip ends when it is silent for this long. Raise it if a clip with pauses is cut into parts
+  Silence level (dB) - for Each clip: sound below this counts as silence
+  Output gain (dB)
+  Envelope readout (percent) - display only: where the shape is now
+
+Tips:
+  - In a short place, for example one beat, long times are made shorter by themselves. For a smooth wave set both to 10.
+  - With Each clip, a clip a little longer than the Out time but shorter than In time plus Out time does not come up to
+    full level. Use shorter times for short clips.
+  - Two clips that touch each other count as one clip. Use Marked place, or put the plugin on the item.
+  - If you start playing in the middle of a clip, the shape starts there. Play from before the clip to hear it as it will be.
+  - Add the plugin twice to combine two shapes, for example a filter movement and a fade.
+
+Presets (19):
+  - Fade In and Out - Each Clip
+  - Fade In - Each Clip
+  - Fade Out - Each Clip
+  - Long Fade In and Out - Each Clip
+  - Quick Clean Edges - Each Clip
+  - Come Out From Inside - Each Clip
+  - Go Inside at the End - Each Clip
+  - Come Out and Go Back Inside - Each Clip
+  - Go Inside and Come Back - Marked Place
+  - Come From Far and Go Far - Each Clip
+  - Thin to Full - Each Clip
+  - Fade In and Out - Marked Place
+  - Lower the Volume and Come Back - Marked Place
+  - Swell Every Bar
+  - Pulse Every Beat
+  - Tremolo Every Half Beat
+  - Inside and Out Every 2 Bars
+  - Pan Left to Right - Each Clip
+  - Pan Side to Side Every 2 Bars
+  - Custom
+
 7. SUGGESTED CHAINS
 --------------------------------------------------
 Vocal (singing):
@@ -1081,6 +1176,9 @@ Tuning a vocal to a raga:
 
 General advice: fix problems first (noise, hum, pops), then even out the level, then shape the tone, then add effects such as reverb, and finish with the Limiter.
 
+Clips that go inside and come back out:
+  Envelope Shaper (Come Out and Go Back Inside - Each Clip) > Compressor > EQ > Reverb > Limiter
+
 8. TROUBLESHOOTING
 --------------------------------------------------
 - A plugin does not appear in the list: check it is inside REAPER's Effects folder, then restart REAPER.
@@ -1099,6 +1197,10 @@ General advice: fix problems first (noise, hum, pops), then even out the level, 
 - Voice sounds dull (Hiss Reducer, De-esser, Breath Reducer): lower the amount, or check with the Listen switch what is being removed.
 - Reverb or Delay is too loud: lower the Mix. The Reverb also has an Output trim slider.
 - Plugins with lookahead (Noise Gate, Limiter, Breath Reducer) delay the sound by a few milliseconds. REAPER compensates for this automatically.
+- Envelope Shaper with Timing = Each clip waits for the Out time plus the Clip gap, so that it can go out before the clip ends. REAPER compensates for this too, but do not use it on a live microphone, and playing may start a little later.
+- Envelope Shaper does nothing: with Timing = Marked place, mark the start or the end first. REAPER must be playing.
+- Envelope Shaper does not go out at the end of a clip: the clip never becomes silent for the Clip gap. Put the plugin first in the FX chain, raise the Silence level, or use Marked place.
+- Filter does nothing when you move an envelope: update to version 5.2, or set Mode to Both.
 - Every Preset list changes sliders only when you choose a preset. Moving a slider yourself never changes the preset list.
 
 9. SHORT GLOSSARY
